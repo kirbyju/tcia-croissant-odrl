@@ -110,6 +110,21 @@ python3 scripts/generate_tcia_croissant.py \
   --out croissant-output
 ```
 
+Analysis Result source references (`isBasedOn` Dataset entries) are resolved
+against visible Collection records in that same snapshot. Unique matches carry
+the canonical Collection short title, DOI URL in `@id` and `identifier`, and TCIA
+page URL. The original display label is retained as `alternateName` when it
+differs. Resolution uses exact DOI/page/name evidence and unique punctuation
+normalization, so `ACRIN-HNSCC-FDG-PET/CT` can resolve to
+`ACRIN-HNSCC-FDG-PET-CT` without a network lookup.
+
+Structured source relationships determine membership when supplied. Summary
+text is a fallback for membership and may supplement matching sources with
+explicitly inferred series counts. Ambiguous, conflicting, missing, or hidden
+source identities remain labeled and are not assigned guessed DOI identifiers.
+The output also identifies the matched snapshot Collection record. Existing
+checked-in examples are historical; regenerate exports to obtain these links.
+
 The recordset pilot additionally requires the official `.tcia`, CSV, and XLSX
 source artifacts named by the generator's `--help` output, plus the query-skill
 public non-DICOM SQLite artifact. Generation records source hashes and refuses

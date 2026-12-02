@@ -18,6 +18,7 @@ from pathlib import Path
 from typing import Any
 
 from fair_metadata import add_metadata_provenance
+from source_collections import CollectionResolver, doi_key, resolve_collections
 
 
 DEFAULT_DB = Path("cache/tcia_snapshot.sqlite")
@@ -773,16 +774,18 @@ def source_collections_from_summary(text: str) -> list[dict[str, Any]]:
     return collections
 
 
-def dataset_source_collections(normalized: dict[str, Any], raw: dict[str, Any]) -> list[dict[str, Any]]:
+def dataset_source_collections(normalized: dict[str, Any], raw: dict[str, Any], resolver: CollectionResolver | None = None) -> list[dict[str, Any]]:
     collections: list[dict[str, Any]] = []
     for value in (normalized.get("source_collections"), raw.get("source_collections"), raw.get("collections")):
         if isinstance(value, list):
             for item in value:
                 if isinstance(item, dict):
-                    name = clean_text(item.get("title") or item.get("name") or item.get("short_title") or item.get("label"))
+                    name = clean_text(item.get("short_title") or item.get("name") or item.get("title") or item.get("label"))
                     if name:
                         entry: dict[str, Any] = {"name": name}
                         add_if_present(entry, "url", clean_text(item.get("url") or item.get("link")))
+                        add_if_present(entry, "short_title", clean_text(item.get("short_title")))
+                        add_if_present(entry, "doi", clean_text(item.get("doi")) or doi_key(item.get("@id")))
                         collections.append(entry)
                 else:
                     name = clean_text(item)
@@ -791,10 +794,13 @@ def dataset_source_collections(normalized: dict[str, Any], raw: dict[str, Any]) 
         else:
             for name in as_list(value):
                 collections.append({"name": name})
+    summary_items = source_collections_from_summary(
+        clean_text(normalized.get("summary") or raw.get("result_summary") or raw.get("summary"))
+    )
     if not collections:
-        collections = source_collections_from_summary(
-            clean_text(normalized.get("summary") or raw.get("result_summary") or raw.get("summary"))
-        )
+        collections = summary_items
+    if resolver is not None:
+        return resolve_collections(collections, summary_items, resolver)
     seen: set[str] = set()
     output: list[dict[str, Any]] = []
     for item in collections:
@@ -811,9 +817,19 @@ def source_collection_refs(source_collections: list[dict[str, Any]]) -> list[dic
     for item in source_collections:
         ref: dict[str, Any] = {"@type": "Dataset", "name": item["name"]}
         add_if_present(ref, "url", item.get("url"))
+        if item.get("source_record"):
+            source_doi = doi_key(item.get("doi"))
+            if source_doi:
+                ref["@id"] = doi_url(source_doi)
+                ref["identifier"] = doi_url(source_doi)
+            add_if_present(ref, "alternateName", item.get("original_name"))
         additional = [
             property_value("TCIA source CT series count", item.get("series_count")),
             property_value("TCIA source collection inference", item.get("inference")),
+            property_value("TCIA source CT series count inference", item.get("count_inference")),
+            property_value("TCIA conflicting source CT series counts", item.get("count_conflicts")),
+            property_value("TCIA source collection identity resolution", item.get("resolution")),
+            property_value("TCIA source collection snapshot record", item.get("source_record")),
         ]
         properties = [entry for entry in additional if entry]
         if properties:
@@ -871,7 +887,7 @@ def source_image_access_object(download: dict[str, Any], access_id: str, fallbac
     return item
 
 
-def build_document(row: sqlite3.Row, datacite_by_short_title: dict[str, dict[str, Any]]) -> tuple[dict[str, Any], dict[str, Any]]:
+def build_document(row: sqlite3.Row, datacite_by_short_title: dict[str, dict[str, Any]], source_resolver: CollectionResolver | None = None) -> tuple[dict[str, Any], dict[str, Any]]:
     source = row["source"]
     raw = parse_json(row["raw_json"], {})
     normalized = parse_json(row["normalized_json"], {})
@@ -889,7 +905,7 @@ def build_document(row: sqlite3.Row, datacite_by_short_title: dict[str, dict[str
     external_resources = dataset_external_resources(normalized, raw)
     downstream_systems = dataset_downstream_access_systems(downloads)
     search_systems = dataset_search_systems(downloads)
-    source_collections = dataset_source_collections(normalized, raw) if source == "analysis-results" else []
+    source_collections = dataset_source_collections(normalized, raw, source_resolver) if source == "analysis-results" else []
     source_downloads = source_image_downloads(raw, source)
     source_downstream_systems = dataset_downstream_access_systems(source_downloads)
     source_access_levels = dedupe([download["access_level"] for download in source_downloads])
@@ -1032,6 +1048,7 @@ def generate(db_path: Path, output_dir: Path, include_hidden: bool = False, limi
     finally:
         conn.close()
 
+    source_resolver = CollectionResolver(rows)
     output_dir.mkdir(parents=True, exist_ok=True)
     index_entries: list[dict[str, Any]] = []
     file_entries: list[dict[str, Any]] = []
@@ -1039,7 +1056,7 @@ def generate(db_path: Path, output_dir: Path, include_hidden: bool = False, limi
     for row in rows:
         if row["hidden"] and not include_hidden:
             continue
-        doc, index_entry = build_document(row, datacite_by_short_title)
+        doc, index_entry = build_document(row, datacite_by_short_title, source_resolver)
         source_dir = "collections" if row["source"] == "collections" else "analysis-results"
         slug = slugify(row["slug"] or index_entry["short_title"])
         relative = Path(source_dir) / slug / "croissant.jsonld"
