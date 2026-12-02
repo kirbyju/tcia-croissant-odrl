@@ -122,8 +122,10 @@ Structured source relationships determine membership when supplied. Summary
 text is a fallback for membership and may supplement matching sources with
 explicitly inferred series counts. Ambiguous, conflicting, missing, or hidden
 source identities remain labeled and are not assigned guessed DOI identifiers.
-The output also identifies the matched snapshot Collection record. Existing
-checked-in examples are historical; regenerate exports to obtain these links.
+The output also identifies the matched snapshot Collection record. The
+access-summary examples and SAROS pilot source references were refreshed on
+December 2, 2026; see `examples/refresh-provenance.json`. The pilot inventories
+retain their original generation dates.
 
 The recordset pilot additionally requires the official `.tcia`, CSV, and XLSX
 source artifacts named by the generator's `--help` output, plus the query-skill
@@ -167,15 +169,14 @@ mlcroissant validate \
 Validate all examples:
 
 ```bash
-python3 - <<'PY'
-from pathlib import Path
-import mlcroissant as mlc
-
-for path in sorted(Path("examples").glob("**/*.jsonld")):
-    mlc.Dataset(str(path))
-    print(f"ok {path}")
-PY
+python3 scripts/validate_croissant.py examples --report /tmp/croissant-validation.json
 ```
+
+The report separates full JSON-LD graph/root-projection checks from unmodified
+`mlcroissant` reader compatibility. The pinned reader can select a referenced
+Dataset instead of the main SAROS dataset; a constructor that does not raise
+is not sufficient evidence. Add `--require-stock-reader` to make those
+compatibility findings fail the validation command.
 
 Run the recordset invariants:
 

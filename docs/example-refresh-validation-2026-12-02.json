@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-02",
+  "source_bundle_release_fingerprint": "ed076126214e007ade3135878b7f31eb81eadcc55ca1b3477b78345efbe7b88d",
+  "unit_tests": {
+    "passed": 26
+  },
+  "examples": {
+    "count": 9,
+    "graph_and_root_projection_passed": 9,
+    "stock_reader_compatibility": [
+      {
+        "file": "examples/4d-lung.open-manifest.croissant.jsonld",
+        "root_correct": true,
+        "recordset_count_correct": true
+      },
+      {
+        "file": "examples/breast-cancer-screening-dbt.noncommercial.croissant.jsonld",
+        "root_correct": true,
+        "recordset_count_correct": true
+      },
+      {
+        "file": "examples/cmb-aml.radiology-pathology-external-clinical.croissant.jsonld",
+        "root_correct": true,
+        "recordset_count_correct": true
+      },
+      {
+        "file": "examples/hnscc.mixed-access.croissant.jsonld",
+        "root_correct": true,
+        "recordset_count_correct": true
+      },
+      {
+        "file": "examples/recordset-manifests/analysis-results/saros/croissant.jsonld",
+        "root_correct": false,
+        "recordset_count_correct": false
+      },
+      {
+        "file": "examples/recordset-manifests/collections/4d-lung/croissant.jsonld",
+        "root_correct": true,
+        "recordset_count_correct": true
+      },
+      {
+        "file": "examples/recordset-manifests/collections/cmb-aml/croissant.jsonld",
+        "root_correct": true,
+        "recordset_count_correct": true
+      },
+      {
+        "file": "examples/recordset-manifests/collections/hnscc-mif-mihc-comparison/croissant.jsonld",
+        "root_correct": true,
+        "recordset_count_correct": true
+      },
+      {
+        "file": "examples/saros.analysis-result-nifti-derived.croissant.jsonld",
+        "root_correct": false,
+        "recordset_count_correct": false
+      }
+    ]
+  },
+  "full_catalog_assessment": {
+    "dataset_count": 293,
+    "rdf_graphs_passed": 293,
+    "root_projections_passed": 293,
+    "stock_reader_root_problems_in_observed_run": [
+      "analysis-results/saros/croissant.jsonld"
+    ]
+  },
+  "reader_limit": "mlcroissant 1.1.0 selects the first Dataset in the expanded graph; a referenced source can be chosen instead of the JSON root. Root selection can vary between runs. Scoped validation is not an unmodified whole-file reader pass.",
+  "tdr_metadata_only_saros": {
+    "references": 29,
+    "doi_apa_bibtex_present": true,
+    "doi_set_matches_refreshed_example": true,
+    "imaging_payload_transfers": false,
+    "outcome": "completed"
+  },
+  "pilot_inventory_refresh": false
+}

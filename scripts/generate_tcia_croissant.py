@@ -561,6 +561,8 @@ def search_system(download: dict[str, Any]) -> str:
         return "PathDB"
     if "nbia.cancerimagingarchive.net" in text:
         return "NBIA Search"
+    if "imaging.datacommons.cancer.gov" in text:
+        return "Imaging Data Commons (IDC)"
     if "clinical.datacommons.cancer.gov" in text:
         return "Clinical Translational Data Commons (CTDC)"
     if "general.datacommons.cancer.gov" in text:
@@ -836,6 +838,21 @@ def source_collection_refs(source_collections: list[dict[str, Any]]) -> list[dic
             ref["additionalProperty"] = properties
         refs.append(ref)
     return refs
+
+
+def snapshot_source_references(snapshot_db: Path, short_title: str) -> list[dict[str, Any]]:
+    """Resolve an Analysis Result's source references for external-CSV exporters."""
+    with sqlite3.connect(snapshot_db.resolve().as_uri() + "?mode=ro", uri=True) as conn:
+        conn.row_factory = sqlite3.Row
+        rows = list(conn.execute("SELECT * FROM wordpress_records WHERE hidden=0"))
+    matches = [row for row in rows if row["source"] == "analysis-results"
+               and row["short_title"].casefold() == short_title.casefold()]
+    if len(matches) != 1:
+        raise ValueError(f"Expected one visible Analysis Result for {short_title}")
+    row = matches[0]
+    sources = dataset_source_collections(parse_json(row["normalized_json"], {}),
+                                         parse_json(row["raw_json"], {}), CollectionResolver(rows))
+    return source_collection_refs(sources)
 
 
 def source_image_downloads(raw: dict[str, Any], source: str) -> list[dict[str, Any]]:

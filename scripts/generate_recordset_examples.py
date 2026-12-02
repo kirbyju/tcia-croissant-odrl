@@ -24,6 +24,7 @@ from typing import Any, Iterable
 import pandas as pd
 
 from fair_metadata import add_metadata_provenance, dataset_keywords
+from generate_tcia_croissant import snapshot_source_references
 
 
 CROISSANT_11 = "http://mlcommons.org/croissant/1.1"
@@ -966,6 +967,10 @@ def write_dataset_group(
             "retrieval_key": draft.retrieval_key,
         }
     document = dataset_document(dataset, drafts, release_date=release_date, csv_files=csv_files)
+    if dataset["dataset_type"] == "Analysis Result":
+        references = snapshot_source_references(snapshot_db, short_title)
+        if references:
+            document["isBasedOn"] = references
     path = group / "croissant.jsonld"
     file_digest = write_json(path, document)
     summary["files"][str(path.relative_to(out))] = {

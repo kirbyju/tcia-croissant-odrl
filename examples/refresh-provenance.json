@@ -1,0 +1,35 @@
+{
+  "generated_at_utc": "2026-12-02T15:00:06.380370+00:00",
+  "generator_commit": "1ee6a8a22ee6f0f465e9719f3558c4f537c95ac1",
+  "generator_sources": {
+    "generate_tcia_croissant.py": "36c6b2e5c4f6d5b677f262beeac8b5b7d0aac33eaaf04dbb313de13974c1332f",
+    "source_collections.py": "a53d2198396b66c344bec69492a890614432f554616d150c80df3388f2bc71c0",
+    "fair_metadata.py": "b565430de3858fd634b299875ab6bfdecfecd51ea1a6dd014d210aed22cc9a3c",
+    "refresh_examples.py": "2585db6367e32cb09b9f7bc1528956d1271e7f30f1e8453a4af9730568c64db6"
+  },
+  "source_bundle_release_fingerprint": "ed076126214e007ade3135878b7f31eb81eadcc55ca1b3477b78345efbe7b88d",
+  "source_bundle_generated_at_utc": "2026-12-02T05:31:22.433217+00:00",
+  "source_snapshot_release_fingerprint": "6ee3b38bed80b4f6a7399dd559ea7e91a91150e50c8209cd512a65004b2a7f54",
+  "source_snapshot_sqlite_sha256": "f3efe2dd0b2c69f129a2c5a04e710036907c2afab3fd5e35525ff4311c5f4f5e",
+  "scope": "Access-summary examples regenerated; pilot Dataset source references refreshed only. Pilot inventories and their original provenance retained.",
+  "files": {
+    "4d-lung.open-manifest.croissant.jsonld": {
+      "sha256": "ee388be8510040531b25924ae82baf746ef79a269baf90afd4bb9cfe5684d0b4"
+    },
+    "breast-cancer-screening-dbt.noncommercial.croissant.jsonld": {
+      "sha256": "d9a83dd24e98d31372edbf6258773bde7acd139233453ee9e858b51fb4911679"
+    },
+    "cmb-aml.radiology-pathology-external-clinical.croissant.jsonld": {
+      "sha256": "93df443e16da4b0f5731f9d143f2b347c9bd9dff67c239d7874032fff6b2a503"
+    },
+    "hnscc.mixed-access.croissant.jsonld": {
+      "sha256": "b731dee314f5ee1603f387f26749f24ef7cb31a2d0d79cf21ec0dda3597ff1f5"
+    },
+    "saros.analysis-result-nifti-derived.croissant.jsonld": {
+      "sha256": "12e8d80d08cfe8b861d166a8622d520ccea03fd81153a64b16003ae31926b4a7"
+    },
+    "recordset-manifests/analysis-results/saros/croissant.jsonld": {
+      "sha256": "6045a6e8c79dad632cebe20eac1021d936038dd06e1dd13ba10f5689f4fdd18e"
+    }
+  }
+}

@@ -90,7 +90,7 @@
     "https://creativecommons.org/licenses/by/4.0/",
     "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
   ],
-  "citeAs": "Cancer Moonshot Biobank. (2023). Cancer Moonshoot Biobank - Acute Myeloid Leukemia (CMB-AML) (Version 8) [dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/pcte-6m66",
+  "citeAs": "Cancer Moonshot Biobank. (2023). Cancer Moonshot Biobank - Acute Myeloid Leukemia (CMB-AML) (Version 9) [dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/pcte-6m66",
   "keywords": [
     "CMB-AML",
     "Collection",
@@ -98,7 +98,6 @@
     "MR",
     "PT",
     "XA",
-    "Histopathology",
     "Acute Myeloid Leukemia",
     "Blood",
     "Human"
@@ -123,8 +122,8 @@
     {
       "@type": "cr:FileObject",
       "@id": "file-48105",
-      "name": "CMB-AML_v06_20250509.tcia",
-      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/CMB-AML_v06_20250509.tcia",
+      "name": "CMB-AML_v09_20260702.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/CMB-AML_v09_20260702.tcia",
       "encodingFormat": [
         "text/plain"
       ],
@@ -143,9 +142,9 @@
           "url": "https://creativecommons.org/licenses/by/4.0/"
         }
       ],
-      "description": "New Release, release 6",
+      "description": "New Release, release 8",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "dateModified": "2025-05-09",
+      "dateModified": "2026-07-02",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -168,9 +167,9 @@
           "@type": "PropertyValue",
           "name": "TCIA data types",
           "value": [
-            "CT",
+            "XA",
             "MR",
-            "XA"
+            "CT"
           ]
         },
         {
@@ -187,6 +186,11 @@
         },
         {
           "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "1.59 GB"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "TCIA access mechanism",
           "value": "TCIA Data Retriever"
         },
@@ -198,27 +202,22 @@
         {
           "@type": "PropertyValue",
           "name": "TCIA search system",
-          "value": "NBIA Search"
+          "value": "Imaging Data Commons (IDC)"
         },
         {
           "@type": "PropertyValue",
           "name": "TCIA search/access URL",
-          "value": "https://nbia.cancerimagingarchive.net/nbia-search/?saved-cart=nbia-82081746621919817"
+          "value": "https://portal.imaging.datacommons.cancer.gov/explore?shared_cart=CMB-AML_v09_20260702"
         },
         {
           "@type": "PropertyValue",
           "name": "TCIA download metadata",
-          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/CMB-AML_v06_20250509-nbia-digest.xlsx"
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/CMB-AML_v09_20260702-nbia-digest.xlsx"
         },
         {
           "@type": "PropertyValue",
           "name": "TCIA download requirements",
           "value": "Download requires the TCIA Data Retriever"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "TCIA represented payload size",
-          "value": "1.57 GB"
         }
       ]
     },
@@ -313,6 +312,11 @@
         },
         {
           "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "1.49 GB"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "TCIA access mechanism",
           "value": "TCIA Data Retriever"
         },
@@ -335,19 +339,14 @@
           "@type": "PropertyValue",
           "name": "TCIA download requirements",
           "value": "Download requires the TCIA Data Retriever"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "TCIA represented payload size",
-          "value": "1.49 GB"
         }
       ]
     },
     {
       "@type": "cr:FileObject",
       "@id": "file-41647",
-      "name": "faspex",
-      "contentUrl": "https://faspex.cancerimagingarchive.net/aspera/faspex?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjExNjIiLCJwYXNzY29kZSI6ImUzODlhMzRhOTc0MTkzNTA5MDRmMzcxNjE0ZThmZDkyNzM2ZDZkNjUiLCJwYWNrYWdlX2lkIjoiMTE2MiIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
+      "name": "CMB-AML-download-3",
+      "contentUrl": "https://faspex.cancerimagingarchive.net/?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjEzMDYiLCJwYXNzY29kZSI6IjRlNTc0MWUxNzI3OTA1OTUwMmM1ZWRjOTZmN2EyNTAwNmRjNDJhOGUiLCJwYWNrYWdlX2lkIjoiMTMwNiIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
       "encodingFormat": [
         "application/json",
         "image/tiff"
@@ -368,7 +367,7 @@
         }
       ],
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "dateModified": "2025-10-10",
+      "dateModified": "2026-07-02",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -391,7 +390,6 @@
           "@type": "PropertyValue",
           "name": "TCIA data types",
           "value": [
-            "Histopathology",
             "Whole Slide Image"
           ]
         },
@@ -407,6 +405,11 @@
           "@type": "PropertyValue",
           "name": "TCIA download artifact role",
           "value": "transfer package"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "445 GB"
         },
         {
           "@type": "PropertyValue",
@@ -432,11 +435,6 @@
           "@type": "PropertyValue",
           "name": "TCIA download requirements",
           "value": "Download requires the IBM-Aspera-Connect plugin"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "TCIA represented payload size",
-          "value": "217 GB"
         }
       ]
     }
@@ -559,16 +557,16 @@
       "data": [
         {
           "download-48105/download_id": "48105",
-          "download-48105/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/CMB-AML_v06_20250509.tcia",
-          "download-48105/search_url": "https://nbia.cancerimagingarchive.net/nbia-search/?saved-cart=nbia-82081746621919817",
+          "download-48105/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/CMB-AML_v09_20260702.tcia",
+          "download-48105/search_url": "https://portal.imaging.datacommons.cancer.gov/explore?shared_cart=CMB-AML_v09_20260702",
           "download-48105/file_object_id": "file-48105",
           "download-48105/download_types": [
             "Radiology Images"
           ],
           "download-48105/data_types": [
-            "CT",
+            "XA",
             "MR",
-            "XA"
+            "CT"
           ],
           "download-48105/file_types": [
             "DICOM"
@@ -576,15 +574,15 @@
           "download-48105/download_artifact_role": "manifest",
           "download-48105/access_mechanism": "TCIA Data Retriever",
           "download-48105/downstream_access_system": "Imaging Data Commons (IDC)",
-          "download-48105/search_system": "NBIA Search",
+          "download-48105/search_system": "Imaging Data Commons (IDC)",
           "download-48105/access_level": "open",
           "download-48105/license_label": "CC BY 4.0",
           "download-48105/license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "download-48105/subjects": 8,
-          "download-48105/studies": 15,
-          "download-48105/series": 49,
-          "download-48105/images": 2825,
-          "download-48105/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/CMB-AML_v06_20250509-nbia-digest.xlsx",
+          "download-48105/subjects": 9,
+          "download-48105/studies": 16,
+          "download-48105/series": 52,
+          "download-48105/images": 2868,
+          "download-48105/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/CMB-AML_v09_20260702-nbia-digest.xlsx",
           "download-48105/download_requirements": "Download requires the TCIA Data Retriever"
         }
       ],
@@ -892,14 +890,13 @@
       "data": [
         {
           "download-41647/download_id": "41647",
-          "download-41647/download_url": "https://faspex.cancerimagingarchive.net/aspera/faspex?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjExNjIiLCJwYXNzY29kZSI6ImUzODlhMzRhOTc0MTkzNTA5MDRmMzcxNjE0ZThmZDkyNzM2ZDZkNjUiLCJwYWNrYWdlX2lkIjoiMTE2MiIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
+          "download-41647/download_url": "https://faspex.cancerimagingarchive.net/?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjEzMDYiLCJwYXNzY29kZSI6IjRlNTc0MWUxNzI3OTA1OTUwMmM1ZWRjOTZmN2EyNTAwNmRjNDJhOGUiLCJwYWNrYWdlX2lkIjoiMTMwNiIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
           "download-41647/search_url": "https://pathdb.cancerimagingarchive.net/eaglescope/dist/?configurl=%2Fsystem%2Ffiles%2Fcollectionmetadata%2F202208%2Fbiobank_metadata_page_first50_4.json&filterState=%5B%7B%22id%22%3A%22TCIA_Collection%22%2C%22title%22%3A%22Collection%22%2C%22field%22%3A%22TCIA_Collection%22%2C%22operation%22%3A%22eq%22%2C%22values%22%3A%22CMB-AML%22%7D%5D",
           "download-41647/file_object_id": "file-41647",
           "download-41647/download_types": [
             "Pathology Images"
           ],
           "download-41647/data_types": [
-            "Histopathology",
             "Whole Slide Image"
           ],
           "download-41647/file_types": [
@@ -914,7 +911,7 @@
           "download-41647/license_label": "CC BY 4.0",
           "download-41647/license_url": "https://creativecommons.org/licenses/by/4.0/",
           "download-41647/subjects": 16,
-          "download-41647/images": 62,
+          "download-41647/images": 67,
           "download-41647/download_requirements": "Download requires the IBM-Aspera-Connect plugin"
         }
       ],
@@ -958,9 +955,9 @@
       "value": "10.7937/PCTE-6M66"
     }
   ],
-  "dateModified": "2026-05-29",
+  "dateModified": "2026-07-02",
   "datePublished": "2023-06-12",
-  "version": "8",
+  "version": "9",
   "citation": [
     {
       "@type": "CreativeWork",
@@ -1001,7 +998,7 @@
       "@type": "PropertyValue",
       "name": "TCIA search systems",
       "value": [
-        "NBIA Search",
+        "Imaging Data Commons (IDC)",
         "Clinical Translational Data Commons (CTDC)",
         "PathDB"
       ]
@@ -1014,13 +1011,14 @@
     {
       "@type": "PropertyValue",
       "name": "TCIA snapshot schema version",
-      "value": "5"
+      "value": "9"
     },
     {
       "@type": "PropertyValue",
       "name": "TCIA external resources",
       "value": [
-        "Clinical"
+        "Clinical",
+        "Genomics"
       ]
     },
     {

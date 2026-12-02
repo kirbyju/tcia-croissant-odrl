@@ -62,6 +62,36 @@ Preserve raw source values and provenance; do not invent missing inventory rows.
 
 ## 3. Generate and publish automatically
 
+For a GitHub-hosted access-summary catalog, there is no need to wait for the
+external-inventory pilot to cover every dataset. The summary exporter can
+produce one file per visible published dataset from a verified snapshot. Label
+that output as dataset/download-access metadata; it does not provide complete
+file inventories or guarantee that every access mechanism is supported by a
+particular client.
+
+A practical automation should run after a validated metadata-snapshot release,
+with a scheduled fingerprint check as a fallback. Rebuild for changed datasets
+and downloads as well as new datasets. Verify compressed and SQLite checksums,
+exclude hidden records, check JSON-LD/root identity/reference consistency, stage
+an entire generation, and publish an index plus source/output hashes. Retain
+immutable generations behind a stable current index. Do not publish a partial
+refresh or keep withdrawn records in the current catalog. GitHub Actions can
+use `repository_dispatch`, `workflow_dispatch`, or a scheduled fingerprint check;
+a cross-repository event needs an appropriately authorized dispatcher.
+
+There is a concrete reader limitation to qualify: `mlcroissant==1.1.0` can
+select a referenced `isBasedOn` Dataset as the root. A constructor call that
+does not raise can still have loaded the wrong dataset and lost its recordsets.
+Use `scripts/validate_croissant.py --report /path/to/report.json` to record
+unmodified-reader behavior separately from full JSON-LD graph parsing and root
+projection validation. TDR reads the root JSON object directly. Do not describe
+the reader workaround as an unmodified whole-file Croissant-reader pass.
+
+GitHub-hosted files can be tested directly in TDR. The proposed TCIA-hosted
+metadata URLs below and page-level discovery links require actual website
+integration before being advertised as deployed TCIA metadata endpoints.
+
+
 Publish one Croissant document per public Collection or Analysis Result, and,
 for the target model, one CSV per modeled WordPress download RecordSet.
 

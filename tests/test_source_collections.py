@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from generate_tcia_croissant import dataset_source_collections, generate, source_collection_refs
+from generate_tcia_croissant import dataset_source_collections, generate, source_collection_refs, snapshot_source_references
 from source_collections import CollectionResolver
 
 
@@ -130,6 +130,7 @@ class SourceCollectionTest(unittest.TestCase):
             result = json.loads((root / "out/analysis-results/a-result/croissant.jsonld").read_text())
             self.assertEqual(result["isBasedOn"][0]["@id"], "https://doi.org/10.7937/K9/TCIA.2016.JQEJZZNG")
             self.assertEqual(result["isBasedOn"][0]["name"], row["short_title"])
+            self.assertEqual(snapshot_source_references(db, "A-result"), result["isBasedOn"])
 
 
 if __name__ == "__main__":

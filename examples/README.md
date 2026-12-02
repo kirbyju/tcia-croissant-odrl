@@ -27,9 +27,53 @@ Analysis Result downloads are the derived segmentation artifacts, while its
 rows so downstream tools can see the derivation context without treating source
 images as SAROS result payloads.
 
-A091105 examples are intentionally not included because that dataset is
-currently offline while it waits for migration into CTDC.
+This is a selected sample set; absence here does not establish whether another
+TCIA dataset is available.
 
 The external-CSV recordset pilot is separate from these access-summary files.
 See [`recordset-manifests/`](recordset-manifests/) for four dataset Croissant
 documents, seven recordset CSV files, generation evidence, and review notes.
+
+
+## December 2, 2026 refresh
+
+The five access-summary examples above were regenerated using the December 2
+published metadata bundle (`ed076126214e007ade3135878b7f31eb81eadcc55ca1b3477b78345efbe7b88d`).
+Both SAROS documents now include canonical Collection names, DOI identifiers,
+and TCIA page URLs for all 28 source Collections. The external-CSV pilot's
+inventories, routes, and original dataset metadata were retained; only its
+Dataset source references and associated file hashes were refreshed. See
+[`refresh-provenance.json`](refresh-provenance.json) and the pilot's generation
+summary for the distinct source dates and checksums.
+
+To repeat a refresh from a checksum-verified published snapshot and its bundle
+manifest:
+
+```bash
+python3 scripts/refresh_examples.py --db /path/to/tcia_snapshot.sqlite \
+  --bundle-manifest /path/to/tcia_metadata_v2_bundle_manifest.json
+```
+
+These are full access summaries, not bounded transfer samples. A manifest may
+expand to a complete cohort or a large archive. For TDR citation testing, review
+the Croissant component list first and use metadata-only CLI mode (`--meta`) if
+you do not want payload transfers.
+
+The pinned `mlcroissant==1.1.0` reader can select a referenced `isBasedOn`
+Dataset as the root instead of the SAROS document itself. Check the returned
+metadata name and recordset count, not just whether construction raises an
+exception. The JSON-LD graph and a validation projection of the root without
+`isBasedOn` are checked separately; this limitation is not a claimed whole-file
+reader pass. TDR reads the main JSON object directly and is not affected by
+this particular root-selection issue.
+
+
+Reproduce the scoped validation and record stock-reader compatibility:
+
+```bash
+python3 scripts/validate_croissant.py examples --report /tmp/croissant-validation.json
+```
+
+Use `--require-stock-reader` when whole-file interoperability with the pinned
+reader is a publication gate. Without that flag, the JSON report still records
+every stock-reader failure or wrong-root result separately.
