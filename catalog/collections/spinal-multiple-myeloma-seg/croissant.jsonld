@@ -1,0 +1,1551 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/k4qv-hh78",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "Segmentation of spinal multiple myeloma lesions in dual-energy CT",
+  "alternateName": "Spinal-Multiple-Myeloma-SEG",
+  "description": "This dataset consists of dual-energy low-dose CT scans from 67 patients diagnosed with multiple myeloma, with a total of 72 scans. The dataset includes conventional CT images, virtual monoenergetic images (at 40, 80, and 120 keV), calcium-suppressed images (with suppression indices of 25, 50, 75, and 100), as well as segmentation masks of vertebrae (including vertebra type classification) and multiple myeloma lesions in the spine. In total, the dataset contains 576 image series comprising 564,464 axial slices. In addition to image data, the dataset provides supporting non-image information, including basic demographic details of patients (mean age 66 years, range 48\u201385; 36% female) and their clinical data related to disease progression. This dataset holds substantial promise for advancing and objectively evaluating Computer-Aided Detection and Diagnostic systems, particularly those based on machine learning and artificial intelligence.",
+  "url": "https://www.cancerimagingarchive.net/collection/spinal-multiple-myeloma-seg/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "citeAs": "Nohel, M., V\u00e1lek V., Rohan T., \u0160tork M., Jakub\u00ed\u010dek R., Chmel\u00edk J., Dost\u00e1l M. (2026) Segmentation of spinal multiple myeloma lesions in dual-energy CT (Spinal-Multiple-Myeloma-SEG) (Version 1) [Dataset] . The Cancer Imaging Archive. https://doi.org/10.7937/k4qv-hh78",
+  "keywords": [
+    "Spinal-Multiple-Myeloma-SEG",
+    "Collection",
+    "Multiple Myeloma",
+    "Bone Marrow",
+    "Bone",
+    "Vertebral Column",
+    "Thoracic Region of Vertebral Column",
+    "Lumbar Region of Vertebral Column",
+    "Human"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-54386",
+      "name": "Spinal-Multiple-Myeloma-SEG_v1_20260327.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Spinal-Multiple-Myeloma-SEG_v1_20260327.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Radiology Imaging (DICOM)",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-03-27",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "54386"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Radiology Imaging (DICOM)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Radiology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "CT",
+            "SEG"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "304.34 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://portal.imaging.datacommons.cancer.gov/explore/filters/?collection_id=spinal_multiple_myeloma_seg"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/Spinal-Multiple-Myeloma-SEG_v1_20260327-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-54390",
+      "name": "package",
+      "contentUrl": "https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjEyNzMiLCJwYXNzY29kZSI6ImJlZjJlMTQyNzY5YmI1MmQ2YTM1NTYwMmVmNGIwMjAwYTVhZWUxYWIiLCJwYWNrYWdlX2lkIjoiMTI3MyIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
+      "encodingFormat": [
+        "application/octet-stream"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Radiology Segmentation (NIfTI Spine and Lesions)",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-03-27",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "54390"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Radiology Segmentation (NIfTI Spine and Lesions)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Image Annotations"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Segmentation"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "NIfTI"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "transfer package"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "89 MB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-54400",
+      "name": "Spinal-Multiple-Myeloma-SEG_Table_clinical_data.tsv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Spinal-Multiple-Myeloma-SEG_Table_clinical_data.tsv",
+      "encodingFormat": [
+        "text/tab-separated-values"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Table_clinical_data contains the clinical and biochemical data available for each subject.",
+      "contentSize": "9.8 KB",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-03-23",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "54400"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Clinical Data Table"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Clinical Data",
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Demographic",
+            "Follow-Up",
+            "Molecular Test"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "TSV"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "9.8 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-54402",
+      "name": "Spinal-Multiple-Myeloma-SEG_Table_of_acquisition_parameters.tsv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Spinal-Multiple-Myeloma-SEG_Table_of_acquisition_parameters.tsv",
+      "encodingFormat": [
+        "text/tab-separated-values"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Table_of_acquisition_parameters includes the basic acquisition parameters from each patient's CT scan. All values were extracted from the DICOM metadata of the conventional CT, and the CTDIvol parameter was additionally taken from the DICOM metadata of the SBI data.",
+      "contentSize": "9.6 KB",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-03-27",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "54402"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Image Acquisition Parameters"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "TSV"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "9.6 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-54404",
+      "name": "Spinal-Multiple-Myeloma-SEG_Table_of_image_data_description.tsv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Spinal-Multiple-Myeloma-SEG_Table_of_image_data_description.tsv",
+      "encodingFormat": [
+        "text/tab-separated-values"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Table_of_image_data_description provides the Series Instance UID per Patient ID in relation to the type of CT scan.",
+      "contentSize": "37.2 KB",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-03-27",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "54404"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Image Data Description Table"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "TSV"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "37.2 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-54406",
+      "name": "Spinal-Multiple-Myeloma-SEG_Tables_description.tsv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Spinal-Multiple-Myeloma-SEG_Tables_description.tsv",
+      "encodingFormat": [
+        "text/tab-separated-values"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Tables_description is a data dictionary that contains descriptions of individual columns in the Spinal-Multiple-Myeloma-SEG tables.",
+      "contentSize": "53.8 KB",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-03-27",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "54406"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Dictionary"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "TSV"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "53.8 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-54386",
+      "name": "Radiology Imaging (DICOM)",
+      "description": "TCIA current download record 54386 for Spinal-Multiple-Myeloma-SEG.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-54386/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/download_metadata",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54386/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-54386/download_id": "54386",
+          "download-54386/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Spinal-Multiple-Myeloma-SEG_v1_20260327.tcia",
+          "download-54386/search_url": "https://portal.imaging.datacommons.cancer.gov/explore/filters/?collection_id=spinal_multiple_myeloma_seg",
+          "download-54386/file_object_id": "file-54386",
+          "download-54386/download_types": [
+            "Radiology Images"
+          ],
+          "download-54386/data_types": [
+            "CT",
+            "SEG"
+          ],
+          "download-54386/file_types": [
+            "DICOM"
+          ],
+          "download-54386/download_artifact_role": "manifest",
+          "download-54386/access_mechanism": "TCIA Data Retriever",
+          "download-54386/downstream_access_system": "Imaging Data Commons (IDC)",
+          "download-54386/search_system": "Imaging Data Commons (IDC)",
+          "download-54386/access_level": "open",
+          "download-54386/license_label": "CC BY 4.0",
+          "download-54386/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-54386/subjects": 67,
+          "download-54386/studies": 72,
+          "download-54386/series": 720,
+          "download-54386/images": 564608,
+          "download-54386/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/Spinal-Multiple-Myeloma-SEG_v1_20260327-nbia-digest.xlsx",
+          "download-54386/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/spinal-multiple-myeloma-seg/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-54390",
+      "name": "Radiology Segmentation (NIfTI Spine and Lesions)",
+      "description": "TCIA current download record 54390 for Spinal-Multiple-Myeloma-SEG.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-54390/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54390/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-54390/download_id": "54390",
+          "download-54390/download_url": "https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjEyNzMiLCJwYXNzY29kZSI6ImJlZjJlMTQyNzY5YmI1MmQ2YTM1NTYwMmVmNGIwMjAwYTVhZWUxYWIiLCJwYWNrYWdlX2lkIjoiMTI3MyIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
+          "download-54390/file_object_id": "file-54390",
+          "download-54390/download_types": [
+            "Image Annotations"
+          ],
+          "download-54390/data_types": [
+            "Segmentation"
+          ],
+          "download-54390/file_types": [
+            "NIfTI"
+          ],
+          "download-54390/download_artifact_role": "transfer package",
+          "download-54390/access_mechanism": "Aspera",
+          "download-54390/downstream_access_system": "Aspera",
+          "download-54390/access_level": "open",
+          "download-54390/license_label": "CC BY 4.0",
+          "download-54390/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-54390/subjects": 67,
+          "download-54390/studies": 72,
+          "download-54390/images": 144,
+          "download-54390/download_requirements": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/spinal-multiple-myeloma-seg/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-54400",
+      "name": "Clinical Data Table",
+      "description": "TCIA current download record 54400 for Spinal-Multiple-Myeloma-SEG.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-54400/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-54400/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54400/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54400/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54400/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54400/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54400/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54400/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54400/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54400/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54400/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54400/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-54400/download_id": "54400",
+          "download-54400/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Spinal-Multiple-Myeloma-SEG_Table_clinical_data.tsv",
+          "download-54400/file_object_id": "file-54400",
+          "download-54400/download_types": [
+            "Clinical Data",
+            "Other"
+          ],
+          "download-54400/data_types": [
+            "Demographic",
+            "Follow-Up",
+            "Molecular Test"
+          ],
+          "download-54400/file_types": [
+            "TSV"
+          ],
+          "download-54400/download_artifact_role": "data file",
+          "download-54400/access_mechanism": "direct download",
+          "download-54400/access_level": "open",
+          "download-54400/license_label": "CC BY 4.0",
+          "download-54400/license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/spinal-multiple-myeloma-seg/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-54402",
+      "name": "Image Acquisition Parameters",
+      "description": "TCIA current download record 54402 for Spinal-Multiple-Myeloma-SEG.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-54402/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-54402/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54402/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54402/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54402/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54402/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54402/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54402/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54402/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54402/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54402/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54402/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-54402/download_id": "54402",
+          "download-54402/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Spinal-Multiple-Myeloma-SEG_Table_of_acquisition_parameters.tsv",
+          "download-54402/file_object_id": "file-54402",
+          "download-54402/download_types": [
+            "Other"
+          ],
+          "download-54402/data_types": [
+            "Other"
+          ],
+          "download-54402/file_types": [
+            "TSV"
+          ],
+          "download-54402/download_artifact_role": "data file",
+          "download-54402/access_mechanism": "direct download",
+          "download-54402/access_level": "open",
+          "download-54402/license_label": "CC BY 4.0",
+          "download-54402/license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/spinal-multiple-myeloma-seg/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-54404",
+      "name": "Image Data Description Table",
+      "description": "TCIA current download record 54404 for Spinal-Multiple-Myeloma-SEG.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-54404/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-54404/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54404/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54404/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54404/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54404/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54404/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54404/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54404/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54404/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54404/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54404/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-54404/download_id": "54404",
+          "download-54404/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Spinal-Multiple-Myeloma-SEG_Table_of_image_data_description.tsv",
+          "download-54404/file_object_id": "file-54404",
+          "download-54404/download_types": [
+            "Other"
+          ],
+          "download-54404/data_types": [
+            "Other"
+          ],
+          "download-54404/file_types": [
+            "TSV"
+          ],
+          "download-54404/download_artifact_role": "data file",
+          "download-54404/access_mechanism": "direct download",
+          "download-54404/access_level": "open",
+          "download-54404/license_label": "CC BY 4.0",
+          "download-54404/license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/spinal-multiple-myeloma-seg/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-54406",
+      "name": "Dictionary",
+      "description": "TCIA current download record 54406 for Spinal-Multiple-Myeloma-SEG.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-54406/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-54406/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54406/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54406/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54406/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54406/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54406/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54406/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54406/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54406/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54406/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-54406/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-54406/download_id": "54406",
+          "download-54406/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Spinal-Multiple-Myeloma-SEG_Tables_description.tsv",
+          "download-54406/file_object_id": "file-54406",
+          "download-54406/download_types": [
+            "Other"
+          ],
+          "download-54406/data_types": [
+            "Other"
+          ],
+          "download-54406/file_types": [
+            "TSV"
+          ],
+          "download-54406/download_artifact_role": "data file",
+          "download-54406/access_mechanism": "direct download",
+          "download-54406/access_level": "open",
+          "download-54406/license_label": "CC BY 4.0",
+          "download-54406/license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/spinal-multiple-myeloma-seg/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/k4qv-hh78"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "Spinal-Multiple-Myeloma-SEG"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Collection"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/k4qv-hh78"
+    }
+  ],
+  "dateModified": "2026-03-27",
+  "datePublished": "2025-06-17",
+  "version": "1",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Nohel, M., Valek, V., Krejci, K., Jakubicek, R., Dostal, M., & Chmelik, J. (2026). Spinal-Multiple-Myeloma-SEG: A Dual-Energy CT Dataset Extended with Trabecular Bone Segmentation of Lumbar Vertebrae. Machine Learning for Biomedical Imaging, 2026(MICCAI Open Data 2026), 854\u2013861. https://doi.org/10.59275/j.melba.2026-d741",
+      "identifier": "10.59275/j.melba.2026-d741",
+      "url": "https://doi.org/10.59275/j.melba.2026-d741"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Sekuboyina, A., Husseini, M. E., Bayat, A., L\u00f6ffler, M., Liebl, H., Li, H., Tetteh, G., Kuka\u010dka, J., Payer, C., \u0160tern, D., Urschler, M., Chen, M., Cheng, D., Lessmann, N., Hu, Y., Wang, T., Yang, D., Xu, D., Ambellan, F., \u2026 Kirschke, J. S. (2021). VerSe: A Vertebrae labelling and segmentation benchmark for multi-detector CT images. Medical Image Analysis, 73, 102166. https://doi.org/10.1016/j.media.2021.102166",
+      "identifier": "10.1016/j.media.2021.102166",
+      "url": "https://doi.org/10.1016/j.media.2021.102166"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Nohel, M., Jakubicek, R., Blazkova, L., Valek, V., Dostal, M., Ourednicek, P., & Chmelik, J. Comparison of Spine Segmentation Algorithms on Clinical Data from Spectral CT of Patients with Multiple Myeloma . MEDICON\u201923 and CMBEBIH\u201923, Cham: Springer Nature Switzerland; 2024, pp. 309-317. https://doi.org/10.1007/978-3-031-49062-0_34 .",
+      "identifier": "10.1007/978-3-031-49062-0_34",
+      "url": "https://doi.org/10.1007/978-3-031-49062-0_34"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Nohel, M., Valek, V., Rohan, T., Stork, M., Jakubicek, R., Chmelik, J., & Dost\u00e1l, M. (2026). MISAG-BUT/Spinal-Multiple-Myeloma-SEG: v1.0.1 review (v1.0.1) . Brno University of Technology. https://doi.org/10.5281/ZENODO.15878952",
+      "identifier": "10.5281/ZENODO.15878952",
+      "url": "https://doi.org/10.5281/ZENODO.15878952"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Nohel, M., & Chmel\u00edk, J. (2024). Calculation of Bone Mineral Density from Dual-energy CT and its Application on Patient with Multiple Myeloma. In Proceedings II of the 30st Conference STUDENT EEICT 2024: Selected papers (pp. 129\u2013133). Brno University of Technology, Faculty of Electrical Engineering and Communication. EEICT 2024. https://doi.org/10.13164/eeict.2024.129",
+      "identifier": "10.13164/eeict.2024.129",
+      "url": "https://doi.org/10.13164/eeict.2024.129"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Chmelik, J., Jakubicek, R., Walek, P., Jan, J., Ourednicek, P., Lambert, L., Amadori, E., & Gavelli, G. (2018). Deep convolutional neural network-based segmentation and classification of difficult to define metastatic spinal lesions in 3D CT data. Medical Image Analysis, 49, 76\u201388. https://doi.org/10.1016/j.media.2018.07.008",
+      "identifier": "10.1016/j.media.2018.07.008",
+      "url": "https://doi.org/10.1016/j.media.2018.07.008"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "M. Nagyov\u00e1 and M. Nohel, \u201cDeep learning model for segmentation of trabecular tissue on CT data of the lumbar spine\u201d , in Proceedings II of the 30th Conference STUDENT EEICT 2024: Selected papers, 2024, pp. 8-11. https://doi.org/10.13164/eeict.2024.8",
+      "identifier": "10.13164/eeict.2024.8",
+      "url": "https://doi.org/10.13164/eeict.2024.8"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Nohel, M., Mezl, M., Valek, V., Dostal, M., & Chmelik, J. (2024). METHOD COMPARISON FOR BONE DENSITY IN MULTIPLE MYELOMA PATIENTS. L\u00e9ka\u0159 a Technika \u2013 Clinician and Technology, 54(3), 94\u2013100. https://doi.org/10.14311/ctj.2024.3.04",
+      "identifier": "10.14311/ctj.2024.3.04",
+      "url": "https://doi.org/10.14311/ctj.2024.3.04"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "open"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Open (Creative Commons)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "67"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: Community; related_collections: 4D-LUNG; AAPM-RT-MAC; ADRENAL-ACC-KI67-SEG; AML-CYTOMORPHOLOGY_LMU; AML-CYTOMORPHOLOGY_MLL_HELMHOLTZ; ANTI-PD-1_LUNG; ANTI-PD-1_MELANOMA; B-MODE-AND-CEUS-LIVER; BONE-MARROW-CYTOMORPHOLOGY_MLL_HELMHOLTZ_FRAUNHOFER; BRAIN-TR-GAMMAKNIFE; BRAIN-TUMOR-PROGRESSION; BREAST-CANCER-SCREENING-DBT; BREAST-DIAGNOSIS; BREAST-MRI-NACT-PILOT; BURDENKO-GBM-PROGRESSION; C4KC-KITS; CBIS-DDSM; CC-RADIOMICS-PHANTOM; CC-RADIOMICS-PHANTOM-2; CC-RADIOMICS-PHANTOM-3; CC-TUMOR-HETEROGENEITY; CMMD; C-NMC-2019; COLORECTAL-LIVER-METASTASES; CRC_FFPE-CODEX_CELLNEIGHS; CT-LYMPH-NODES; CT-ORG; CT-PHANTOM4RADIOMICS; CTPRED-SUNITINIB-PANNET; CT-VS-PET-VENTILATION-IMAGING; DRO-TOOLKIT; DUKE-BREAST-CANCER-MRI; EXACT; HCC-TACE-SEG; HEAD-NECK-PET-CT; HEAD-NECK-RADIOMICS-HN1; HNSCC; HNSCC-3DCT-RT; HNSCC-MIF-MIHC-COMPARISON; IVYGAP; LCTSC; LDCT-AND-PROJECTION-DATA; LGG-1P19QDELETION; LIDC-IDRI; LUNG-FUSED-CT-PATHOLOGY; LUNG-PET-CT-DX; LUNGCT-DIAGNOSIS; MIMM_SBILAB; MOUSE-ASTROCYTOMA; MOUSE-MAMMARY; MRI-DIR; NAF-PROSTATE; NSCLC-RADIOGENOMICS; NSCLC-RADIOMICS; NSCLC-RADIOMICS-GENOMICS; NSCLC-RADIOMICS-INTEROBSERVER1; OPC-RADIOMICS; OSTEOSARCOMA-TUMOR-ASSESSMENT; PANCREAS-CT; PANCREATIC-CT-CBCT-SEG; PEDIATRIC-CT-SEG; PELVIC-REFERENCE-DATA; POST-NAT-BRCA; PROSTATE-FUSED-MRI-PATHOLOGY; PROSTATE-3T; PROSTATE-ANATOMICAL-EDGE-CASES; PROSTATE-DIAGNOSIS; PROSTATE-MRI; PROSTATE-MRI-US-BIOPSY; PROSTATEX; REMBRANDT; SLN-BREAST; SN-AM; SOFT-TISSUE-SARCOMA; SPIE-AAPM-LUNG-CT-CHALLENGE; STAGEII-COLORECTAL-CT; UCSF-PDGM; UPENN-GBM; VESTIBULAR-SCHWANNOMA-SEG; RHUH-GBM; CATCH; CDD-CESM; DLBCL-MORPHOLOGY; FDG-PET-CT-LESIONS; GAMMAKNIFE-HIPPOCAMPAL; GLIS-RT; HEALTHY-TOTAL-BODY-CTS; HER2-TUMOR-ROIS; HUNGARIAN-COLORECTAL-SCREENING; MENINGIOMA-SEG-CLASS; NADT-PROSTATE; OVARIAN-BEVACIZUMAB-RESPONSE; PCA_BX_3DPATHOLOGY; RADCURE; REMIND; VESTIBULAR-SCHWANNOMA-MC-RC; HE-VS-MPM; BREAST-LESIONS-USG; ADVANCED-MRI-BREAST-LESIONS; PRETREAT-METSTOBRAIN-MASKS; PTRC-HGSOC; CODEX-IMAGING-OF-HCC; Spine-Mets-CT-SEG; DFCI-BCH-BWH-PEDs-HGG; HNC-IMRT-70-33; MEDIASTINAL-LYMPH-NODE-SEG; HISTOLOGYHSI-GB; BRATS-AFRICA; UCSD-PTGBM; RPA-Head-and-Neck-Lymph-Nodes; BCBM-RadioGenomics; MU-Glioma-Post; Brain-Mets-Lung-MRI-Path-Segs; Yale-Brain-Mets-Longitudinal; CT4Harmonization-Multicentric; PSMA-PET-CT-Lesions; Capsule-Endoscopy-SB-NET; HistologyHSI-BC-Recurrence; AURORA-Metastatic-Breast-Multiomics; VESTIBULAR-SCHWANNOMA-MC-RC2; HANCOCK; BraTS-PEDs; TP53-Precursor-Lesions; QIBA-CT-1C; QIBA-CT-LIVER-PHANTOM; UTSW-Glioma; Spinal-Multiple-Myeloma-SEG; UCSD-VS-Longitudinal; Pedi-Cranial-CT-Healthy; UCSD-BMETS-Longitudinal; FHCC-PTRC-Melanoma; related_analysis_results: BRATS-TCGA-GBM; BRATS-TCGA-LGG; HEAD-NECK-CT-ATLAS; Oropharyngeal-Radiomics-Outcomes; MRQY-QUALITY-MEASURES; RSNA-ASNR-MICCAI-BRATS-2021; ISPY1-TUMOR-SEG-RADIOMICS; PROSTATEX-SEG-ZONES; IVYGAP-RADIOMICS; PLETHORA; PAN-CANCER-NUCLEI-SEG; TCGA-OV-PROTEOGENOMICS; RADIOMICS-TUMOR-PHENOTYPES; ISBI-MR-PROSTATE-2013; LUMINALB-BREAST-MR-ENHANCEMENT; SAROS; PROSTATEX-SEG-HIRES; DI-CUBED-REPORTS; CROWDS-CURE-2018; DICOM-SR-BREAST-CLINICAL; RIDER-LUNGCT-SEG; DICOM-LIDC-IDRI-NODULES; DICOM-GLIOMA-SEG; CROWDS-CURE-2017; TIL-WSI-TCGA; NSCLC-RADIOGENOMICS-STANFORD; LUAD-CT-SURVIVAL; TCGA-LGG-MASK; GLIOBLASTOMA-GENOMIC-MAPPING; PULMONARY-NODULES-SEGMENTATION; TCGA-GBM-QI-RADIOGENOMICS; TOMPEI-CMMD; NLST-New-lesion-LongCT; QIBA-VOLCT-1B; LIDC-annot-NLST501"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA downstream access systems",
+      "value": [
+        "Imaging Data Commons (IDC)",
+        "Aspera"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA search systems",
+      "value": [
+        "Imaging Data Commons (IDC)"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA external resources",
+      "value": [
+        "Software/Source Code"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has TCIA clinical download",
+      "value": true
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/spinal-multiple-myeloma-seg/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "Spinal-Multiple-Myeloma-SEG Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/spinal-multiple-myeloma-seg/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/collection/spinal-multiple-myeloma-seg/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/spinal-multiple-myeloma-seg/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/collection/spinal-multiple-myeloma-seg/"
+          }
+        ]
+      }
+    }
+  ]
+}

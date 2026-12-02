@@ -1,0 +1,3553 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/TCIA.e3sv-re93",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "Dynamic contrast-enhanced magnetic resonance images of breast cancer patients with tumor locations",
+  "alternateName": "Duke-Breast-Cancer-MRI",
+  "description": "Breast MRI is a common image modality to assess the extent of disease in breast cancer patients. Recent studies show that MRI has a potential in prognosis of patients\u2019 short and long-term outcomes as well as predicting pathological and genomic features of the tumors. However, large, well annotated datasets are needed to make further progress in the field. We share such a dataset here. In terms of design, the dataset is a single-institutional, retrospective collection of 922 biopsy-confirmed invasive breast cancer patients, over a decade, having the following data components: Demographic, clinical, pathology, treatment, outcomes, and genomic data: Collected from a variety of sources including clinical notes, radiology report, and pathology reports and has served as a source for multiple published papers on radiogenomics, outcomes prediction, and other areas. Pre-operative dynamic contrast enhanced (DCE)-MRI: Downloaded from PACS systems and de-identified for The Cancer Imaging Archive (TCIA) release. These include axial breast MRI images acquired by 1.5T or 3T scanners in the prone positions. Following MRI sequences are shared in DICOM format: a non-fat saturated T1-weighted sequence, a fat-saturated gradient echo T1-weighted pre-contrast sequence, and mostly three to four post-contrast sequences. Locations of lesions in DCE-MRI: Annotations on the DCE-MRI images by radiologists. Imaging features from DCE-MRI: A set of 529 computer-extracted imaging features by inhouse software. These features represent a variety of imaging characteristics including size, shape, texture, and enhancement of both the tumor and the surrounding tissue, which is combined of features commonly published in the literature, as well as the features developed in our lab. If you use this dataset, please cite the following publication: Publication Citation Saha, A., Harowicz, M.R., Grimm, L.J., Kim, C.E., Ghate, S.V., Walsh, R. and Mazurowski, M.A., 2018. A machine learning approach to radiogenomics of breast cancer: a study of 922 subjects and 529 DCE-MRI features. British journal of cancer, 119(4), pp.508-516. https://doi.org/10.1038/s41416-018-0185-8 ( A free version of this paper is available here: PMC6134102 ) For more information see this site https://sites.duke.edu/mazurowski/resources/breast-cancer-mri-dataset/ , the related publication, or contact TCIA Support . Please visit this discussion forum for any questions related to the data: https://www.reddit.com/r/DukeDCEMRIData/ .",
+  "url": "https://www.cancerimagingarchive.net/collection/duke-breast-cancer-mri/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://creativecommons.org/licenses/by-nc/4.0/"
+  ],
+  "citeAs": "Saha, A., Harowicz, M. R., Grimm, L. J., Weng, J., Cain, E. H., Kim, C. E., Ghate, S. V., Walsh, R., & Mazurowski, M. A. (2021). Dynamic contrast-enhanced magnetic resonance images of breast cancer patients with tumor locations [Data set] . The Cancer Imaging Archive. https://doi.org/10.7937/TCIA.e3sv-re93",
+  "keywords": [
+    "Duke-Breast-Cancer-MRI",
+    "Collection",
+    "MR",
+    "SEG",
+    "Breast Cancer",
+    "Breast",
+    "Human"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "odrl:Offer"
+      ],
+      "name": "Noncommercial use condition",
+      "description": "This license includes a noncommercial-use condition.",
+      "odrl:permission": {
+        "@type": "odrl:Permission",
+        "odrl:action": {
+          "@id": "odrl:use",
+          "name": "Use"
+        },
+        "odrl:constraint": {
+          "@type": "odrl:Constraint",
+          "name": "Non-commercial use only",
+          "odrl:operator": {
+            "@id": "odrl:eq"
+          },
+          "odrl:rightOperand": "noncommercial"
+        }
+      }
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-42193",
+      "name": "Duke-Breast-Cancer-MRI_v2_20220609.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Duke-Breast-Cancer-MRI_v2_20220609.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "description": "Images",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "42193"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Images"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open_noncommercial"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Radiology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "MR",
+            "SEG"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "368.41 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://portal.imaging.datacommons.cancer.gov/explore/filters/?collection_id=duke_breast_cancer_mri"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/Duke-Breast-Cancer-MRI_v2_20220609-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-42195",
+      "name": "Breast-Cancer-MRI-filepath_filename-mapping.xlsx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Breast-Cancer-MRI-filepath_filename-mapping.xlsx",
+      "encodingFormat": [
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "description": "File Path mapping tables",
+      "contentSize": "49.55 MB",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "42195"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "File Path mapping tables"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open_noncommercial"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLSX"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "49.55 MB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-42197",
+      "name": "Clinical_and_Other_Features.xlsx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Clinical_and_Other_Features.xlsx",
+      "encodingFormat": [
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "description": "Clinical and Other Features",
+      "contentSize": "581.65 KB",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "42197"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Clinical and Other Features"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open_noncommercial"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Clinical Data"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Classification",
+            "Follow-Up",
+            "Radiomic Feature",
+            "Treatment"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLSX"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "581.65 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-42199",
+      "name": "Annotation_Boxes.xlsx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Annotation_Boxes.xlsx",
+      "encodingFormat": [
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "description": "Annotation Boxes",
+      "contentSize": "49.05 KB",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "42199"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Annotation Boxes"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open_noncommercial"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other",
+            "Image Annotations"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Measurement",
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLSX"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "49.05 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-42201",
+      "name": "Imaging_Features.xlsx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Imaging_Features.xlsx",
+      "encodingFormat": [
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "description": "Imaging features",
+      "contentSize": "6.44 MB",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "42201"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Imaging features"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open_noncommercial"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other",
+            "Image Annotations"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Radiomic Feature",
+            "Measurement",
+            "Classification"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLSX"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "6.44 MB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-42203",
+      "name": "package",
+      "contentUrl": "https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjY5NiIsInBhc3Njb2RlIjoiNmQ2MjI4ZDEyOWZlNzVjYTNjZWM3ZmQzNjdkODgyODY4MGE3YTAwZCIsInBhY2thZ2VfaWQiOiI2OTYiLCJlbWFpbCI6ImhlbHBAY2FuY2VyaW1hZ2luZ2FyY2hpdmUubmV0In0=",
+      "encodingFormat": [
+        "application/octet-stream"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "description": "2D Breast and FGT MRI Segmentations",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "42203"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "2D Breast and FGT MRI Segmentations"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open_noncommercial"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Image Annotations"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Segmentation"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "NRRD"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "transfer package"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "4 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-42205",
+      "name": "BreastAndFGT_MRI_SEG_only_20220609.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/BreastAndFGT_MRI_SEG_only_20220609.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "description": "2D Breast and FGT MRI Segmentations",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "42205"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "2D Breast and FGT MRI Segmentations"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open_noncommercial"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Radiology Images",
+            "Image Annotations"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "SEG"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "22.96 MB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://portal.imaging.datacommons.cancer.gov/explore/?shared_cart=BreastAndFGT_MRI_SEG_only_20220609"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/BreastAndFGT_MRI_SEG_only_20220609-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-42207",
+      "name": "duke_README.txt",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/duke_README.txt",
+      "encodingFormat": [
+        "application/octet-stream"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "description": "3D Breast and FGT MRI Segmentations README",
+      "contentSize": "1.26 KB",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "42207"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "3D Breast and FGT MRI Segmentations README"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open_noncommercial"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "TXT"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "1.26 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-42209",
+      "name": "segmentation_filepath_mapping.csv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/segmentation_filepath_mapping.csv",
+      "encodingFormat": [
+        "text/csv"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "description": "2D Breast and FGT MRI Segmentation Filepath Mapping",
+      "contentSize": "128.03 KB",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "42209"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "2D Breast and FGT MRI Segmentation Filepath Mapping"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open_noncommercial"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "CSV"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "128.03 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-42211",
+      "name": "test_ids.csv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/test_ids.csv",
+      "encodingFormat": [
+        "text/csv"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "description": "2D Breast and FGT MRI Segmentation Test Ids",
+      "contentSize": "1 KB",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "42211"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "2D Breast and FGT MRI Segmentation Test Ids"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open_noncommercial"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "CSV"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "1 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-42213",
+      "name": "train_ids.csv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/train_ids.csv",
+      "encodingFormat": [
+        "text/csv"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "description": "2D Breast and FGT MRI Segmentations Train Ids",
+      "contentSize": "1.47 KB",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "42213"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "2D Breast and FGT MRI Segmentations Train Ids"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open_noncommercial"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "CSV"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "1.47 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-42215",
+      "name": "Breast_Radiologist_Density_Assessments.xlsx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Breast_Radiologist_Density_Assessments.xlsx",
+      "encodingFormat": [
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "description": "2D Breast and FGT MRI Segmentations Breast Radiologist Densities",
+      "contentSize": "11.21 KB",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "42215"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "2D Breast and FGT MRI Segmentations Breast Radiologist Densities"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open_noncommercial"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Image Annotations"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Classification"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLSX"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "11.21 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-42217",
+      "name": "package",
+      "contentUrl": "https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6Ijc2MSIsInBhc3Njb2RlIjoiMzI0ZmU0ODgyOWMzY2ViZDc3OTcyYzY4NmFiMjU0ZjNjMzc5ZmJiMyIsInBhY2thZ2VfaWQiOiI3NjEiLCJlbWFpbCI6ImhlbHBAY2FuY2VyaW1hZ2luZ2FyY2hpdmUubmV0In0=",
+      "encodingFormat": [
+        "application/octet-stream"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "description": "3D Breast and FGT MRI Segmentations",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "42217"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "3D Breast and FGT MRI Segmentations"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open_noncommercial"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Image Annotations"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Segmentation"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "NRRD",
+            "TXT"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "transfer package"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "0.4 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-42193",
+      "name": "Images",
+      "description": "TCIA current download record 42193 for Duke-Breast-Cancer-MRI.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-42193/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/download_metadata",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42193/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-42193/download_id": "42193",
+          "download-42193/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Duke-Breast-Cancer-MRI_v2_20220609.tcia",
+          "download-42193/search_url": "https://portal.imaging.datacommons.cancer.gov/explore/filters/?collection_id=duke_breast_cancer_mri",
+          "download-42193/file_object_id": "file-42193",
+          "download-42193/download_types": [
+            "Radiology Images"
+          ],
+          "download-42193/data_types": [
+            "MR",
+            "SEG"
+          ],
+          "download-42193/file_types": [
+            "DICOM"
+          ],
+          "download-42193/download_artifact_role": "manifest",
+          "download-42193/access_mechanism": "TCIA Data Retriever",
+          "download-42193/downstream_access_system": "Imaging Data Commons (IDC)",
+          "download-42193/search_system": "Imaging Data Commons (IDC)",
+          "download-42193/access_level": "open_noncommercial",
+          "download-42193/license_label": "CC BY-NC 4.0",
+          "download-42193/license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "download-42193/subjects": 922,
+          "download-42193/studies": 922,
+          "download-42193/series": 5161,
+          "download-42193/images": 773253,
+          "download-42193/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/Duke-Breast-Cancer-MRI_v2_20220609-nbia-digest.xlsx",
+          "download-42193/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-42195",
+      "name": "File Path mapping tables",
+      "description": "TCIA current download record 42195 for Duke-Breast-Cancer-MRI.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-42195/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-42195/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42195/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42195/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42195/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42195/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42195/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42195/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42195/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42195/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42195/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42195/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-42195/download_id": "42195",
+          "download-42195/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Breast-Cancer-MRI-filepath_filename-mapping.xlsx",
+          "download-42195/file_object_id": "file-42195",
+          "download-42195/download_types": [
+            "Other"
+          ],
+          "download-42195/data_types": [
+            "Other"
+          ],
+          "download-42195/file_types": [
+            "XLSX"
+          ],
+          "download-42195/download_artifact_role": "data file",
+          "download-42195/access_mechanism": "direct download",
+          "download-42195/access_level": "open_noncommercial",
+          "download-42195/license_label": "CC BY-NC 4.0",
+          "download-42195/license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-42197",
+      "name": "Clinical and Other Features",
+      "description": "TCIA current download record 42197 for Duke-Breast-Cancer-MRI.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-42197/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-42197/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42197/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42197/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42197/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42197/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42197/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42197/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42197/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42197/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42197/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42197/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-42197/download_id": "42197",
+          "download-42197/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Clinical_and_Other_Features.xlsx",
+          "download-42197/file_object_id": "file-42197",
+          "download-42197/download_types": [
+            "Clinical Data"
+          ],
+          "download-42197/data_types": [
+            "Classification",
+            "Follow-Up",
+            "Radiomic Feature",
+            "Treatment"
+          ],
+          "download-42197/file_types": [
+            "XLSX"
+          ],
+          "download-42197/download_artifact_role": "data file",
+          "download-42197/access_mechanism": "direct download",
+          "download-42197/access_level": "open_noncommercial",
+          "download-42197/license_label": "CC BY-NC 4.0",
+          "download-42197/license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-42199",
+      "name": "Annotation Boxes",
+      "description": "TCIA current download record 42199 for Duke-Breast-Cancer-MRI.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-42199/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-42199/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42199/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42199/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42199/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42199/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42199/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42199/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42199/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42199/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42199/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42199/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-42199/download_id": "42199",
+          "download-42199/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Annotation_Boxes.xlsx",
+          "download-42199/file_object_id": "file-42199",
+          "download-42199/download_types": [
+            "Other",
+            "Image Annotations"
+          ],
+          "download-42199/data_types": [
+            "Measurement",
+            "Other"
+          ],
+          "download-42199/file_types": [
+            "XLSX"
+          ],
+          "download-42199/download_artifact_role": "data file",
+          "download-42199/access_mechanism": "direct download",
+          "download-42199/access_level": "open_noncommercial",
+          "download-42199/license_label": "CC BY-NC 4.0",
+          "download-42199/license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-42201",
+      "name": "Imaging features",
+      "description": "TCIA current download record 42201 for Duke-Breast-Cancer-MRI.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-42201/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-42201/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42201/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42201/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42201/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42201/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42201/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42201/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42201/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42201/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42201/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42201/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-42201/download_id": "42201",
+          "download-42201/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Imaging_Features.xlsx",
+          "download-42201/file_object_id": "file-42201",
+          "download-42201/download_types": [
+            "Other",
+            "Image Annotations"
+          ],
+          "download-42201/data_types": [
+            "Radiomic Feature",
+            "Measurement",
+            "Classification"
+          ],
+          "download-42201/file_types": [
+            "XLSX"
+          ],
+          "download-42201/download_artifact_role": "data file",
+          "download-42201/access_mechanism": "direct download",
+          "download-42201/access_level": "open_noncommercial",
+          "download-42201/license_label": "CC BY-NC 4.0",
+          "download-42201/license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-42203",
+      "name": "2D Breast and FGT MRI Segmentations",
+      "description": "TCIA current download record 42203 for Duke-Breast-Cancer-MRI.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-42203/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-42203/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42203/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42203/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42203/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42203/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42203/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42203/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42203/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42203/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42203/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42203/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42203/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42203/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-42203/download_id": "42203",
+          "download-42203/download_url": "https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjY5NiIsInBhc3Njb2RlIjoiNmQ2MjI4ZDEyOWZlNzVjYTNjZWM3ZmQzNjdkODgyODY4MGE3YTAwZCIsInBhY2thZ2VfaWQiOiI2OTYiLCJlbWFpbCI6ImhlbHBAY2FuY2VyaW1hZ2luZ2FyY2hpdmUubmV0In0=",
+          "download-42203/file_object_id": "file-42203",
+          "download-42203/download_types": [
+            "Image Annotations"
+          ],
+          "download-42203/data_types": [
+            "Segmentation"
+          ],
+          "download-42203/file_types": [
+            "NRRD"
+          ],
+          "download-42203/download_artifact_role": "transfer package",
+          "download-42203/access_mechanism": "Aspera",
+          "download-42203/downstream_access_system": "Aspera",
+          "download-42203/access_level": "open_noncommercial",
+          "download-42203/license_label": "CC BY-NC 4.0",
+          "download-42203/license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "download-42203/download_requirements": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-42205",
+      "name": "2D Breast and FGT MRI Segmentations",
+      "description": "TCIA current download record 42205 for Duke-Breast-Cancer-MRI.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-42205/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/download_metadata",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42205/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-42205/download_id": "42205",
+          "download-42205/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/BreastAndFGT_MRI_SEG_only_20220609.tcia",
+          "download-42205/search_url": "https://portal.imaging.datacommons.cancer.gov/explore/?shared_cart=BreastAndFGT_MRI_SEG_only_20220609",
+          "download-42205/file_object_id": "file-42205",
+          "download-42205/download_types": [
+            "Radiology Images",
+            "Image Annotations"
+          ],
+          "download-42205/data_types": [
+            "SEG"
+          ],
+          "download-42205/file_types": [
+            "DICOM"
+          ],
+          "download-42205/download_artifact_role": "manifest",
+          "download-42205/access_mechanism": "TCIA Data Retriever",
+          "download-42205/downstream_access_system": "Imaging Data Commons (IDC)",
+          "download-42205/search_system": "Imaging Data Commons (IDC)",
+          "download-42205/access_level": "open_noncommercial",
+          "download-42205/license_label": "CC BY-NC 4.0",
+          "download-42205/license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "download-42205/subjects": 127,
+          "download-42205/studies": 127,
+          "download-42205/series": 127,
+          "download-42205/images": 127,
+          "download-42205/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/BreastAndFGT_MRI_SEG_only_20220609-nbia-digest.xlsx",
+          "download-42205/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-42207",
+      "name": "3D Breast and FGT MRI Segmentations README",
+      "description": "TCIA current download record 42207 for Duke-Breast-Cancer-MRI.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-42207/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-42207/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42207/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42207/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42207/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42207/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42207/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42207/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42207/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42207/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42207/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42207/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-42207/download_id": "42207",
+          "download-42207/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/duke_README.txt",
+          "download-42207/file_object_id": "file-42207",
+          "download-42207/download_types": [
+            "Other"
+          ],
+          "download-42207/data_types": [
+            "Other"
+          ],
+          "download-42207/file_types": [
+            "TXT"
+          ],
+          "download-42207/download_artifact_role": "data file",
+          "download-42207/access_mechanism": "direct download",
+          "download-42207/access_level": "open_noncommercial",
+          "download-42207/license_label": "CC BY-NC 4.0",
+          "download-42207/license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-42209",
+      "name": "2D Breast and FGT MRI Segmentation Filepath Mapping",
+      "description": "TCIA current download record 42209 for Duke-Breast-Cancer-MRI.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-42209/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-42209/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42209/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42209/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42209/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42209/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42209/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42209/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42209/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42209/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42209/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42209/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-42209/download_id": "42209",
+          "download-42209/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/segmentation_filepath_mapping.csv",
+          "download-42209/file_object_id": "file-42209",
+          "download-42209/download_types": [
+            "Other"
+          ],
+          "download-42209/data_types": [
+            "Other"
+          ],
+          "download-42209/file_types": [
+            "CSV"
+          ],
+          "download-42209/download_artifact_role": "data file",
+          "download-42209/access_mechanism": "direct download",
+          "download-42209/access_level": "open_noncommercial",
+          "download-42209/license_label": "CC BY-NC 4.0",
+          "download-42209/license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-42211",
+      "name": "2D Breast and FGT MRI Segmentation Test Ids",
+      "description": "TCIA current download record 42211 for Duke-Breast-Cancer-MRI.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-42211/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-42211/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42211/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42211/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42211/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42211/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42211/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42211/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42211/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42211/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42211/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42211/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-42211/download_id": "42211",
+          "download-42211/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/test_ids.csv",
+          "download-42211/file_object_id": "file-42211",
+          "download-42211/download_types": [
+            "Other"
+          ],
+          "download-42211/data_types": [
+            "Other"
+          ],
+          "download-42211/file_types": [
+            "CSV"
+          ],
+          "download-42211/download_artifact_role": "data file",
+          "download-42211/access_mechanism": "direct download",
+          "download-42211/access_level": "open_noncommercial",
+          "download-42211/license_label": "CC BY-NC 4.0",
+          "download-42211/license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-42213",
+      "name": "2D Breast and FGT MRI Segmentations Train Ids",
+      "description": "TCIA current download record 42213 for Duke-Breast-Cancer-MRI.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-42213/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-42213/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42213/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42213/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42213/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42213/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42213/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42213/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42213/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42213/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42213/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42213/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42213/subjects",
+          "dataType": "sc:Integer"
+        }
+      ],
+      "data": [
+        {
+          "download-42213/download_id": "42213",
+          "download-42213/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/train_ids.csv",
+          "download-42213/file_object_id": "file-42213",
+          "download-42213/download_types": [
+            "Other"
+          ],
+          "download-42213/data_types": [
+            "Other"
+          ],
+          "download-42213/file_types": [
+            "CSV"
+          ],
+          "download-42213/download_artifact_role": "data file",
+          "download-42213/access_mechanism": "direct download",
+          "download-42213/access_level": "open_noncommercial",
+          "download-42213/license_label": "CC BY-NC 4.0",
+          "download-42213/license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "download-42213/subjects": 100
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-42215",
+      "name": "2D Breast and FGT MRI Segmentations Breast Radiologist Densities",
+      "description": "TCIA current download record 42215 for Duke-Breast-Cancer-MRI.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-42215/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-42215/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42215/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42215/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42215/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42215/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42215/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42215/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42215/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42215/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42215/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42215/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-42215/download_id": "42215",
+          "download-42215/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Breast_Radiologist_Density_Assessments.xlsx",
+          "download-42215/file_object_id": "file-42215",
+          "download-42215/download_types": [
+            "Image Annotations"
+          ],
+          "download-42215/data_types": [
+            "Classification"
+          ],
+          "download-42215/file_types": [
+            "XLSX"
+          ],
+          "download-42215/download_artifact_role": "data file",
+          "download-42215/access_mechanism": "direct download",
+          "download-42215/access_level": "open_noncommercial",
+          "download-42215/license_label": "CC BY-NC 4.0",
+          "download-42215/license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-42217",
+      "name": "3D Breast and FGT MRI Segmentations",
+      "description": "TCIA current download record 42217 for Duke-Breast-Cancer-MRI.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-42217/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-42217/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42217/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42217/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42217/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42217/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42217/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42217/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42217/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42217/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42217/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42217/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42217/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-42217/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-42217/download_id": "42217",
+          "download-42217/download_url": "https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6Ijc2MSIsInBhc3Njb2RlIjoiMzI0ZmU0ODgyOWMzY2ViZDc3OTcyYzY4NmFiMjU0ZjNjMzc5ZmJiMyIsInBhY2thZ2VfaWQiOiI3NjEiLCJlbWFpbCI6ImhlbHBAY2FuY2VyaW1hZ2luZ2FyY2hpdmUubmV0In0=",
+          "download-42217/file_object_id": "file-42217",
+          "download-42217/download_types": [
+            "Image Annotations"
+          ],
+          "download-42217/data_types": [
+            "Segmentation"
+          ],
+          "download-42217/file_types": [
+            "NRRD",
+            "TXT"
+          ],
+          "download-42217/download_artifact_role": "transfer package",
+          "download-42217/access_mechanism": "Aspera",
+          "download-42217/downstream_access_system": "Aspera",
+          "download-42217/access_level": "open_noncommercial",
+          "download-42217/license_label": "CC BY-NC 4.0",
+          "download-42217/license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "download-42217/download_requirements": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data with a noncommercial-use license condition. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "name": "Noncommercial use condition",
+          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:constraint": {
+              "@type": "odrl:Constraint",
+              "name": "Non-commercial use only",
+              "odrl:operator": {
+                "@id": "odrl:eq"
+              },
+              "odrl:rightOperand": "noncommercial"
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/TCIA.e3sv-re93"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "Duke-Breast-Cancer-MRI"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Collection"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/TCIA.e3sv-re93"
+    }
+  ],
+  "dateModified": "2022-08-01",
+  "datePublished": "2020-12-17",
+  "version": "3",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Saha, A., Harowicz, M. R., Grimm, L. J., Kim, C. E., Ghate, S. V., Walsh, R., & Mazurowski, M. A. (2018). A machine learning approach to radiogenomics of breast cancer: a study of 922 subjects and 529 DCE-MRI features. British journal of cancer, 119(4), 508-516. DOI: https://doi.org/10.1038/s41416-018-0185-8 , PMC6134102",
+      "identifier": "10.1038/s41416-018-0185-8",
+      "url": "https://doi.org/10.1038/s41416-018-0185-8"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, K., Vendt, B., Smith, K., Freymann, J., Kirby, J., Koppel, P., Moore, S., Phillips, S., Maffitt, D., Pringle, M., Tarbox, L., & Prior, F. (2013). The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public Information Repository . In Journal of Digital Imaging (Vol. 26, Issue 6, pp. 1045\u20131057). Springer Science and Business Media LLC. https://doi.org/10.1007/s10278-013-9622-7",
+      "identifier": "10.1007/s10278-013-9622-7",
+      "url": "https://doi.org/10.1007/s10278-013-9622-7"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "open_noncommercial"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Open (Creative Commons NonCommercial)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "922"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: Community; related_collections: 4D-LUNG; AAPM-RT-MAC; ADRENAL-ACC-KI67-SEG; AML-CYTOMORPHOLOGY_LMU; AML-CYTOMORPHOLOGY_MLL_HELMHOLTZ; ANTI-PD-1_LUNG; ANTI-PD-1_MELANOMA; B-MODE-AND-CEUS-LIVER; BONE-MARROW-CYTOMORPHOLOGY_MLL_HELMHOLTZ_FRAUNHOFER; BRAIN-TR-GAMMAKNIFE; BRAIN-TUMOR-PROGRESSION; BREAST-CANCER-SCREENING-DBT; BREAST-DIAGNOSIS; BREAST-MRI-NACT-PILOT; BURDENKO-GBM-PROGRESSION; C4KC-KITS; CBIS-DDSM; CC-RADIOMICS-PHANTOM; CC-RADIOMICS-PHANTOM-2; CC-RADIOMICS-PHANTOM-3; CC-TUMOR-HETEROGENEITY; CMMD; C-NMC-2019; COLORECTAL-LIVER-METASTASES; CRC_FFPE-CODEX_CELLNEIGHS; CT-LYMPH-NODES; CT-ORG; CT-PHANTOM4RADIOMICS; CTPRED-SUNITINIB-PANNET; CT-VS-PET-VENTILATION-IMAGING; DRO-TOOLKIT; DUKE-BREAST-CANCER-MRI; EXACT; HCC-TACE-SEG; HEAD-NECK-PET-CT; HEAD-NECK-RADIOMICS-HN1; HNSCC; HNSCC-3DCT-RT; HNSCC-MIF-MIHC-COMPARISON; IVYGAP; LCTSC; LDCT-AND-PROJECTION-DATA; LGG-1P19QDELETION; LIDC-IDRI; LUNG-FUSED-CT-PATHOLOGY; LUNG-PET-CT-DX; LUNGCT-DIAGNOSIS; MIMM_SBILAB; MOUSE-ASTROCYTOMA; MOUSE-MAMMARY; MRI-DIR; NAF-PROSTATE; NSCLC-RADIOGENOMICS; NSCLC-RADIOMICS; NSCLC-RADIOMICS-GENOMICS; NSCLC-RADIOMICS-INTEROBSERVER1; OPC-RADIOMICS; OSTEOSARCOMA-TUMOR-ASSESSMENT; PANCREAS-CT; PANCREATIC-CT-CBCT-SEG; PEDIATRIC-CT-SEG; PELVIC-REFERENCE-DATA; POST-NAT-BRCA; PROSTATE-FUSED-MRI-PATHOLOGY; PROSTATE-3T; PROSTATE-ANATOMICAL-EDGE-CASES; PROSTATE-DIAGNOSIS; PROSTATE-MRI; PROSTATE-MRI-US-BIOPSY; PROSTATEX; REMBRANDT; SLN-BREAST; SN-AM; SOFT-TISSUE-SARCOMA; SPIE-AAPM-LUNG-CT-CHALLENGE; STAGEII-COLORECTAL-CT; UCSF-PDGM; UPENN-GBM; VESTIBULAR-SCHWANNOMA-SEG; RHUH-GBM; CATCH; CDD-CESM; DLBCL-MORPHOLOGY; FDG-PET-CT-LESIONS; GAMMAKNIFE-HIPPOCAMPAL; GLIS-RT; HEALTHY-TOTAL-BODY-CTS; HER2-TUMOR-ROIS; HUNGARIAN-COLORECTAL-SCREENING; MENINGIOMA-SEG-CLASS; NADT-PROSTATE; OVARIAN-BEVACIZUMAB-RESPONSE; PCA_BX_3DPATHOLOGY; RADCURE; REMIND; VESTIBULAR-SCHWANNOMA-MC-RC; HE-VS-MPM; BREAST-LESIONS-USG; ADVANCED-MRI-BREAST-LESIONS; PRETREAT-METSTOBRAIN-MASKS; PTRC-HGSOC; CODEX-IMAGING-OF-HCC; Spine-Mets-CT-SEG; DFCI-BCH-BWH-PEDs-HGG; HNC-IMRT-70-33; MEDIASTINAL-LYMPH-NODE-SEG; HISTOLOGYHSI-GB; BRATS-AFRICA; UCSD-PTGBM; RPA-Head-and-Neck-Lymph-Nodes; BCBM-RadioGenomics; MU-Glioma-Post; Brain-Mets-Lung-MRI-Path-Segs; Yale-Brain-Mets-Longitudinal; CT4Harmonization-Multicentric; PSMA-PET-CT-Lesions; Capsule-Endoscopy-SB-NET; HistologyHSI-BC-Recurrence; AURORA-Metastatic-Breast-Multiomics; VESTIBULAR-SCHWANNOMA-MC-RC2; HANCOCK; BraTS-PEDs; TP53-Precursor-Lesions; QIBA-CT-1C; QIBA-CT-LIVER-PHANTOM; UTSW-Glioma; Spinal-Multiple-Myeloma-SEG; UCSD-VS-Longitudinal; Pedi-Cranial-CT-Healthy; UCSD-BMETS-Longitudinal; FHCC-PTRC-Melanoma; related_analysis_results: BRATS-TCGA-GBM; BRATS-TCGA-LGG; HEAD-NECK-CT-ATLAS; Oropharyngeal-Radiomics-Outcomes; MRQY-QUALITY-MEASURES; RSNA-ASNR-MICCAI-BRATS-2021; ISPY1-TUMOR-SEG-RADIOMICS; PROSTATEX-SEG-ZONES; IVYGAP-RADIOMICS; PLETHORA; PAN-CANCER-NUCLEI-SEG; TCGA-OV-PROTEOGENOMICS; RADIOMICS-TUMOR-PHENOTYPES; ISBI-MR-PROSTATE-2013; LUMINALB-BREAST-MR-ENHANCEMENT; SAROS; PROSTATEX-SEG-HIRES; DI-CUBED-REPORTS; CROWDS-CURE-2018; DICOM-SR-BREAST-CLINICAL; RIDER-LUNGCT-SEG; DICOM-LIDC-IDRI-NODULES; DICOM-GLIOMA-SEG; CROWDS-CURE-2017; TIL-WSI-TCGA; NSCLC-RADIOGENOMICS-STANFORD; LUAD-CT-SURVIVAL; TCGA-LGG-MASK; GLIOBLASTOMA-GENOMIC-MAPPING; PULMONARY-NODULES-SEGMENTATION; TCGA-GBM-QI-RADIOGENOMICS; TOMPEI-CMMD; NLST-New-lesion-LongCT; QIBA-VOLCT-1B; LIDC-annot-NLST501"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA downstream access systems",
+      "value": [
+        "Imaging Data Commons (IDC)",
+        "Aspera"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA search systems",
+      "value": [
+        "Imaging Data Commons (IDC)"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "Duke-Breast-Cancer-MRI Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/collection/duke-breast-cancer-mri/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/duke-breast-cancer-mri/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/collection/duke-breast-cancer-mri/"
+          }
+        ]
+      }
+    }
+  ]
+}

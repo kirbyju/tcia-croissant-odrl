@@ -1,0 +1,1638 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/k9/tcia.2015.1buvfjr7",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "QIN multi-site collection of Lung CT data with Nodule Segmentations",
+  "alternateName": "QIN-LungCT-Seg",
+  "description": "This dataset (also known as the \u201cmoist run\u201d among QIN sites) contains CT images (41 total scans) of non-small cell lung cancer from: the Reference Image Database to Evaluate Therapy Response (RIDER), the Lung Image Database Consortium (LIDC), patients from Stanford University Medical Center and the Moffitt Cancer Center, and the Columbia University/FDA Phantom. In addition, 3 academic institutions (Columbia, Stanford, Moffitt-USF) each ran their own segmentation algorithm on a total of 52 tumor volumes. Segmentations were performed 3 different times with different initial conditions, resulting in 9 segmentations formatted as DICOM Segmentation Objects (DSOs) for each tumor volume, for a total of 468 segmentations. This collection may be useful for designing and comparing competing segmentation algorithms, for establishing acceptable ranges of variability in volume and segmentation borders, and for developing algorithms for creating cancer biomarkers from features computed from the segmented tumors and their environments. Note: In December 2018 it was discovered that an update to NSCLC Radiogenomics mistakenly resulted in the deletion of the segmentation data from this analysis set. As a result, the 10 affected patients and related segmentations are no longer included in the download section below.",
+  "url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://creativecommons.org/licenses/by/3.0/"
+  ],
+  "citeAs": "Kalpathy-Cramer, J., Napel, S., Goldgof, D., & Zhao, B. (2015). Multi-site collection of Lung CT data with Nodule Segmentations (version 3) [Data set]. The Cancer Imaging Archive. DOI: https://doi.org/10.7937/k9/tcia.2015.1buvfjr7",
+  "keywords": [
+    "QIN-LungCT-Seg",
+    "Analysis Result",
+    "Lung Non-Small Cell Carcinoma",
+    "Chest",
+    "Human",
+    "Physical Phantom"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-45641",
+      "name": "QIN-Multi-site-Lung-SEG-Only-minus-Stanford.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/QIN-Multi-site-Lung-SEG-Only-minus-Stanford.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "description": "Segmentations",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "45641"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Segmentations"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "SEG"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "2.83 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://portal.imaging.datacommons.cancer.gov/explore/?shared_cart=QIN-Multi-site-Lung-SEG-Only-minus-Stanford"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/QIN-Multi-site-Lung-SEG-Only-minus-Stanford-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-45643",
+      "name": "QIN-Multi-site-Lung-CTs-and-SEG-minus-Stanford.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/QIN-Multi-site-Lung-CTs-and-SEG-minus-Stanford.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "description": "CT Images & Segmentations Combined",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "45643"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "CT Images & Segmentations Combined"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "CT",
+            "SEG"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "6.42 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://portal.imaging.datacommons.cancer.gov/explore/?shared_cart=QIN-Multi-site-Lung-CTs-and-SEG-minus-Stanford"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/QIN-Multi-site-Lung-CTs-and-SEG-minus-Stanford-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-45645",
+      "name": "a_CU_12PhantomLocations.xls",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/a_CU_12PhantomLocations.xls",
+      "encodingFormat": [
+        "application/vnd.ms-excel"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "description": "Lung Phantom Nodule Locations Documentation",
+      "contentSize": "29 KB",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "45645"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Lung Phantom Nodule Locations Documentation"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLS"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "29 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-45647",
+      "name": "a_moffitt-remapping.xls",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/a_moffitt-remapping.xls",
+      "encodingFormat": [
+        "application/vnd.ms-excel"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "description": "QIN LUNG CT Nodule Locations Documentation",
+      "contentSize": "24.5 KB",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "45647"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "QIN LUNG CT Nodule Locations Documentation"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLS"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "24.5 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-45649",
+      "name": "a_RIDER_locations_rev3.xls",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/a_RIDER_locations_rev3.xls",
+      "encodingFormat": [
+        "application/vnd.ms-excel"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "description": "RIDER Lung CT Nodule Locations Documentation",
+      "contentSize": "276 KB",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "45649"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "RIDER Lung CT Nodule Locations Documentation"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLS"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "276 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-45651",
+      "name": "a_lidcMoistFinal2-remapping.xls",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/a_lidcMoistFinal2-remapping.xls",
+      "encodingFormat": [
+        "application/vnd.ms-excel"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "description": "LIDC-IDRI Nodule Locations Documentation",
+      "contentSize": "3.3 MB",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "45651"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "LIDC-IDRI Nodule Locations Documentation"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLS"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "3.3 MB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-45641",
+      "name": "Segmentations",
+      "description": "TCIA current download record 45641 for QIN-LungCT-Seg.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-45641/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/download_metadata",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45641/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-45641/download_id": "45641",
+          "download-45641/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/QIN-Multi-site-Lung-SEG-Only-minus-Stanford.tcia",
+          "download-45641/search_url": "https://portal.imaging.datacommons.cancer.gov/explore/?shared_cart=QIN-Multi-site-Lung-SEG-Only-minus-Stanford",
+          "download-45641/file_object_id": "file-45641",
+          "download-45641/download_types": [],
+          "download-45641/data_types": [
+            "SEG"
+          ],
+          "download-45641/file_types": [
+            "DICOM"
+          ],
+          "download-45641/download_artifact_role": "manifest",
+          "download-45641/access_mechanism": "TCIA Data Retriever",
+          "download-45641/downstream_access_system": "Imaging Data Commons (IDC)",
+          "download-45641/search_system": "Imaging Data Commons (IDC)",
+          "download-45641/access_level": "open",
+          "download-45641/license_label": "CC BY 3.0",
+          "download-45641/license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "download-45641/subjects": 31,
+          "download-45641/studies": 31,
+          "download-45641/series": 378,
+          "download-45641/images": 378,
+          "download-45641/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/QIN-Multi-site-Lung-SEG-Only-minus-Stanford-nbia-digest.xlsx",
+          "download-45641/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/qin-lungct-seg/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-45643",
+      "name": "CT Images & Segmentations Combined",
+      "description": "TCIA current download record 45643 for QIN-LungCT-Seg.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-45643/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/download_metadata",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45643/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-45643/download_id": "45643",
+          "download-45643/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/QIN-Multi-site-Lung-CTs-and-SEG-minus-Stanford.tcia",
+          "download-45643/search_url": "https://portal.imaging.datacommons.cancer.gov/explore/?shared_cart=QIN-Multi-site-Lung-CTs-and-SEG-minus-Stanford",
+          "download-45643/file_object_id": "file-45643",
+          "download-45643/download_types": [],
+          "download-45643/data_types": [
+            "CT",
+            "SEG"
+          ],
+          "download-45643/file_types": [
+            "DICOM"
+          ],
+          "download-45643/download_artifact_role": "manifest",
+          "download-45643/access_mechanism": "TCIA Data Retriever",
+          "download-45643/downstream_access_system": "Imaging Data Commons (IDC)",
+          "download-45643/search_system": "Imaging Data Commons (IDC)",
+          "download-45643/access_level": "open",
+          "download-45643/license_label": "CC BY 3.0",
+          "download-45643/license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "download-45643/subjects": 31,
+          "download-45643/studies": 31,
+          "download-45643/series": 409,
+          "download-45643/images": 7192,
+          "download-45643/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/QIN-Multi-site-Lung-CTs-and-SEG-minus-Stanford-nbia-digest.xlsx",
+          "download-45643/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/qin-lungct-seg/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-45645",
+      "name": "Lung Phantom Nodule Locations Documentation",
+      "description": "TCIA current download record 45645 for QIN-LungCT-Seg.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-45645/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-45645/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45645/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45645/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45645/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45645/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45645/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45645/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45645/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45645/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45645/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45645/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-45645/download_id": "45645",
+          "download-45645/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/a_CU_12PhantomLocations.xls",
+          "download-45645/file_object_id": "file-45645",
+          "download-45645/download_types": [],
+          "download-45645/data_types": [
+            "Other"
+          ],
+          "download-45645/file_types": [
+            "XLS"
+          ],
+          "download-45645/download_artifact_role": "data file",
+          "download-45645/access_mechanism": "direct download",
+          "download-45645/access_level": "open",
+          "download-45645/license_label": "CC BY 3.0",
+          "download-45645/license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/qin-lungct-seg/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-45647",
+      "name": "QIN LUNG CT Nodule Locations Documentation",
+      "description": "TCIA current download record 45647 for QIN-LungCT-Seg.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-45647/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-45647/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45647/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45647/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45647/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45647/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45647/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45647/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45647/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45647/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45647/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45647/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-45647/download_id": "45647",
+          "download-45647/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/a_moffitt-remapping.xls",
+          "download-45647/file_object_id": "file-45647",
+          "download-45647/download_types": [],
+          "download-45647/data_types": [
+            "Other"
+          ],
+          "download-45647/file_types": [
+            "XLS"
+          ],
+          "download-45647/download_artifact_role": "data file",
+          "download-45647/access_mechanism": "direct download",
+          "download-45647/access_level": "open",
+          "download-45647/license_label": "CC BY 3.0",
+          "download-45647/license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/qin-lungct-seg/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-45649",
+      "name": "RIDER Lung CT Nodule Locations Documentation",
+      "description": "TCIA current download record 45649 for QIN-LungCT-Seg.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-45649/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-45649/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45649/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45649/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45649/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45649/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45649/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45649/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45649/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45649/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45649/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45649/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-45649/download_id": "45649",
+          "download-45649/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/a_RIDER_locations_rev3.xls",
+          "download-45649/file_object_id": "file-45649",
+          "download-45649/download_types": [],
+          "download-45649/data_types": [
+            "Other"
+          ],
+          "download-45649/file_types": [
+            "XLS"
+          ],
+          "download-45649/download_artifact_role": "data file",
+          "download-45649/access_mechanism": "direct download",
+          "download-45649/access_level": "open",
+          "download-45649/license_label": "CC BY 3.0",
+          "download-45649/license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/qin-lungct-seg/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-45651",
+      "name": "LIDC-IDRI Nodule Locations Documentation",
+      "description": "TCIA current download record 45651 for QIN-LungCT-Seg.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-45651/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-45651/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45651/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45651/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45651/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45651/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45651/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45651/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45651/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45651/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45651/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45651/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-45651/download_id": "45651",
+          "download-45651/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/a_lidcMoistFinal2-remapping.xls",
+          "download-45651/file_object_id": "file-45651",
+          "download-45651/download_types": [],
+          "download-45651/data_types": [
+            "Other"
+          ],
+          "download-45651/file_types": [
+            "XLS"
+          ],
+          "download-45651/download_artifact_role": "data file",
+          "download-45651/access_mechanism": "direct download",
+          "download-45651/access_level": "open",
+          "download-45651/license_label": "CC BY 3.0",
+          "download-45651/license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/qin-lungct-seg/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "isBasedOn": [
+    {
+      "@type": "Dataset",
+      "name": "Below is a list of the Collections used in these analyses: Source Data Type Download License Corresponding Original CT Images from Lung Phantom , LIDC-IDRI , QIN LUNG CT , and RIDER Lung CT - 31 series (DICOM) Download (Requires NBIA Data Retriever ) CC BY 3.0 Lung Phantom LIDC-IDRI QIN LUNG CT RIDER Lung CT",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "Below is a list of the Collections used in these analyses:\r\n<table><colgroup> <col /> <col /> <col /></colgroup>\r\n<tbody>\r\n<tr>\r\n<th scope=\"col\">Source Data Type</th>\r\n<th scope=\"col\">Download</th>\r\n<th scope=\"col\">License</th>\r\n</tr>\r\n<tr>\r\n<td>Corresponding Original CT Images from <a href=\"https://doi.org/10.7937/K9/TCIA.2015.08A1IXOO\">Lung Phantom</a>, <a href=\"https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX\">LIDC-IDRI</a>, <a href=\"https://doi.org/10.7937/K9/TCIA.2015.NPGZYZBZ\">QIN LUNG CT</a>, and <a href=\"https://doi.org/10.7937/K9/TCIA.2015.U1X8A5NR\">RIDER Lung CT</a>\u00a0- 31 series (DICOM)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"/wp-content/uploads/QIN-Multi-site-Lung-CTs-minus-Stanford.tcia\"><button><i></i> Download</button></a>\r\n\r\n(Requires <a href=\"/display/NBIA/Downloading+TCIA+Images\">NBIA Data Retriever</a>)\r\n\r\n</div></td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>\r\n\r\n</div></td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n<ul>\r\n \t<li><a href=\"https://doi.org/10.7937/K9/TCIA.2015.08A1IXOO\">Lung Phantom</a></li>\r\n \t<li><a href=\"https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX\">LIDC-IDRI</a></li>\r\n \t<li><a href=\"https://doi.org/10.7937/K9/TCIA.2015.NPGZYZBZ\">QIN LUNG CT</a></li>\r\n \t<li><a href=\"https://doi.org/10.7937/K9/TCIA.2015.U1X8A5NR\">RIDER Lung CT</a></li>\r\n</ul>",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "DataDownload",
+      "@id": "source-image-access-45653",
+      "name": "QIN-Multi-site-Lung-CTs-minus-Stanford.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/QIN-Multi-site-Lung-CTs-minus-Stanford.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source image access row",
+          "value": true
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "3.59 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "45653"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "CT"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/QIN-Multi-site-Lung-CTs-minus-Stanford-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA subjects",
+          "value": "31"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA studies",
+          "value": "31"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA series",
+          "value": "31"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA images",
+          "value": "6814"
+        }
+      ]
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/k9/tcia.2015.1buvfjr7"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "QIN-LungCT-Seg"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Analysis Result"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/k9/tcia.2015.1buvfjr7"
+    }
+  ],
+  "dateModified": "2018-12-18",
+  "datePublished": "2015-04-01",
+  "version": "3",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Kalpathy-Cramer, J., Zhao, B., Goldgof, D., Gu, Y., Wang, X., Yang, H., Tan, Y., Gillies, R., & Napel, S. (2016). A Comparison of Lung Nodule Segmentation Algorithms: Methods and Results from a Multi-institutional Study . In Journal of Digital Imaging (Vol. 29, Issue 4, pp. 476\u2013487). https://doi.org/10.1007/s10278-016-9859-z",
+      "identifier": "10.1007/s10278-016-9859-z",
+      "url": "https://doi.org/10.1007/s10278-016-9859-z"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, K., Vendt, B., Smith, K., Freymann, J., Kirby, J., Koppel, P., Moore, S., Phillips, S., Maffitt, D., Pringle, M., Tarbox, L., & Prior, F. (2013). The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public Information Repository . In Journal of Digital Imaging (Vol. 26, Issue 6, pp. 1045\u20131057). Springer Science and Business Media LLC. https://doi.org/10.1007/s10278-013-9622-7",
+      "identifier": "10.1007/s10278-013-9622-7",
+      "url": "https://doi.org/10.1007/s10278-013-9622-7"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "open"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Open (Creative Commons)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "31"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: QIN; related_collections: GBM-DSC-MRI-DRO; LUNG-PHANTOM; QIN-BRAIN-DSC-MRI; QIN-BREAST; QIN-BREAST-02; QIN-BREAST-DCE-MRI; QIN-GBM-TREATMENT-RESPONSE; QIN-HEADNECK; QIN-LUNG-CT; QIN-PET-PHANTOM; QIN-PROSTATE; QIN-PROSTATE-REPEATABILITY; QIN-SARCOMA; related_analysis_results: RADIOMIC-FEATURE-STANDARDS; QIN-LUNGCT-SEG"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA downstream access systems",
+      "value": [
+        "Imaging Data Commons (IDC)"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA search systems",
+      "value": [
+        "Imaging Data Commons (IDC)"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source collections",
+      "value": [
+        "Below is a list of the Collections used in these analyses: Source Data Type Download License Corresponding Original CT Images from Lung Phantom , LIDC-IDRI , QIN LUNG CT , and RIDER Lung CT - 31 series (DICOM) Download (Requires NBIA Data Retriever ) CC BY 3.0 Lung Phantom LIDC-IDRI QIN LUNG CT RIDER Lung CT",
+        "Below is a list of the Collections used in these analyses:\r\n<table><colgroup> <col /> <col /> <col /></colgroup>\r\n<tbody>\r\n<tr>\r\n<th scope=\"col\">Source Data Type</th>\r\n<th scope=\"col\">Download</th>\r\n<th scope=\"col\">License</th>\r\n</tr>\r\n<tr>\r\n<td>Corresponding Original CT Images from <a href=\"https://doi.org/10.7937/K9/TCIA.2015.08A1IXOO\">Lung Phantom</a>, <a href=\"https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX\">LIDC-IDRI</a>, <a href=\"https://doi.org/10.7937/K9/TCIA.2015.NPGZYZBZ\">QIN LUNG CT</a>, and <a href=\"https://doi.org/10.7937/K9/TCIA.2015.U1X8A5NR\">RIDER Lung CT</a>\u00a0- 31 series (DICOM)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"/wp-content/uploads/QIN-Multi-site-Lung-CTs-minus-Stanford.tcia\"><button><i></i> Download</button></a>\r\n\r\n(Requires <a href=\"/display/NBIA/Downloading+TCIA+Images\">NBIA Data Retriever</a>)\r\n\r\n</div></td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>\r\n\r\n</div></td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n<ul>\r\n \t<li><a href=\"https://doi.org/10.7937/K9/TCIA.2015.08A1IXOO\">Lung Phantom</a></li>\r\n \t<li><a href=\"https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX\">LIDC-IDRI</a></li>\r\n \t<li><a href=\"https://doi.org/10.7937/K9/TCIA.2015.NPGZYZBZ\">QIN LUNG CT</a></li>\r\n \t<li><a href=\"https://doi.org/10.7937/K9/TCIA.2015.U1X8A5NR\">RIDER Lung CT</a></li>\r\n</ul>"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source image access levels",
+      "value": [
+        "open"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source image licenses",
+      "value": [
+        "https://creativecommons.org/licenses/by/3.0/"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source image access systems",
+      "value": [
+        "Imaging Data Commons (IDC)"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/qin-lungct-seg/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "QIN-LungCT-Seg Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/qin-lungct-seg/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/qin-lungct-seg/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -153,6 +153,11 @@
         },
         {
           "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Images"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "TCIA access level",
           "value": "open"
         },
@@ -279,6 +284,11 @@
         },
         {
           "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Images of the head (see Restricted License)"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "TCIA access level",
           "value": "controlled"
         },
@@ -366,6 +376,7 @@
           "url": "https://creativecommons.org/licenses/by/4.0/"
         }
       ],
+      "description": "Tissue Slide Images, Pathology Metadata",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "dateModified": "2026-07-02",
       "additionalProperty": [
@@ -373,6 +384,11 @@
           "@type": "PropertyValue",
           "name": "TCIA download id",
           "value": "41647"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Tissue Slide Images, Pathology Metadata"
         },
         {
           "@type": "PropertyValue",
@@ -443,7 +459,7 @@
     {
       "@type": "cr:RecordSet",
       "@id": "download-48105",
-      "name": "Radiology Images",
+      "name": "Images",
       "description": "TCIA current download record 48105 for CMB-AML.",
       "dataType": "sc:DataDownload",
       "key": {
@@ -608,7 +624,7 @@
     {
       "@type": "cr:RecordSet",
       "@id": "download-48107",
-      "name": "Radiology Images",
+      "name": "Images of the head (see Restricted License)",
       "description": "TCIA current download record 48107 for CMB-AML.",
       "dataType": "sc:DataDownload",
       "key": {
@@ -791,7 +807,7 @@
     {
       "@type": "cr:RecordSet",
       "@id": "download-41647",
-      "name": "Pathology Images",
+      "name": "Tissue Slide Images, Pathology Metadata",
       "description": "TCIA current download record 41647 for CMB-AML.",
       "dataType": "sc:DataDownload",
       "key": {

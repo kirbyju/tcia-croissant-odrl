@@ -1,0 +1,586 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/CV5M-1H59",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "Combination Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed Hodgkin Lymphoma",
+  "alternateName": "AHOD0831",
+  "description": "Demographic Summary of Available Imaging Characteristic Value (N = 165) Age (years) Mean \u00b1 SD: 14.9 \u00b1 3 Median (IQR): 15.8 (13.2-17.0) Range: 5.2-21.4 Sex Male: 101 (61%) Female: 64 (39%) Race White: 111 (67%) Black: 26 (16%) Asian: 7 (4%) American Indian/Alaska Native: 2 (1%) Unknown: 19 (12%) Ethnicity Hispanic: 33 (20%) Non-Hispanic: 128 (78%) Unknown: 4 (2%) This collection contains data from the Children\u2019s Oncology Group (COG) Clinical Trial NCT01026220 , \u201cCombination Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed Hodgkin Lymphoma\". Principal Investigator: Kara Kelly, MD (pediatric oncologist and the Chair of Roswell Park Oishei Children\u2019s Cancer and Blood Disorders Program, Buffalo, NY). It was sponsored by NCI and performed by the Children's Oncology Group under study number AHOD0831. This phase III trial is studying how well giving combination chemotherapy together with radiation therapy works in treating young patients with newly diagnosed Hodgkin lymphoma. Therapeutic agents used on trial include 1 or more of the following: Biological: bleomycin sulfate; Drug: doxorubicin hydrochloride; Drug: liposomal vincristine sulfate; Drug: vinorelbine tartrate; Drug: cyclophosphamide; Drug: etoposide phosphate; Drug: prednisone; Biological: filgrastimDrug: ifosfamide. Select patient-level clinical data from this trial is available via the following link: https://nctn-data-archive.nci.nih.gov/node/1137 . Trial Primary Objective : I. To maintain the overall survival (as defined by 4-year \"second-event\" free survival) for subjects with high risk Hodgkin lymphoma at or above 95%. Trial Secondary Objectives : I. To maintain 3-year event-free survival for subjects with high risk Hodgkin lymphoma at or above 93%. II. To maintain comparable overall survival (as defined by 4-year \"second-event\" free survival) between subjects with high risk Hodgkin lymphoma who have a rapid or slow response to the initial 2 cycles of ABVE-PC* by intensifying therapy through the addition of 2 cycles of ifosfamide/vinorelbine in those with a slow early response. III. To investigate whether very early response assessment measured by FDG-PET after 1 cycle of chemotherapy identifies a subject cohort that can be studied in future trials and that is distinguishable from currently defined RER after 2 cycles. IV. To describe the patterns of relapse after ABVE-PC* and risk-adapted radiotherapy. Trial Description and Outcomes The AHOD0831 study for pediatric patients with high risk Hodgkin lymphoma tested a response-based approach designed to limit cumulative alkylator exposure and reduce radiation volumes. 166 patients were enrolled in this study from December 2009 to January 2012, of whom 165 were eligible and 141 completed the trial. This dataset contains the images from the 165 eligible patients. Study dates were approximately 2009-2017. Patients (Stage IIIB/IVB) received two cycles of ABVE-PC (doxorubicin, bleomycin, vincristine, etoposide, prednisone, cyclophosphamide). Rapid early responders [RER, no positron emission tomography (PET) activity above mediastinal blood pool] were consolidated with 2 cycles of ABVE-PC. Slow early responders(SER) received 2 cycles of ifosfamide/vinorelbine and 2 cycles of ABVE-PC. Radiotherapy was administered to sites of initial bulk and/or SER. By intent-to-treat analysis, 4-year second event-free survival (EFS; freedom from second relapse or malignancy) was 91.9% [95% con\ufb01dence interval(CI): 86.1 \u2013 95.3%], below the projected baseline of 95% (P = 0.038). Five-year \ufb01rst EFS and overall survival (OS) rates are 79.1% (95% CI: 71.5 \u201384.8%) and 95% (95% CI: 88.8 \u2013 97.8%). Eight of 11 SER patients with persistent PET positive lesions at the end of chemotherapy had clinical evidence of active disease (3 biopsy-proven, 5 with progressive disease or later relapses). Although this response-directed approach did not reach the ambitiously high pre-speci\ufb01ed target for second EFS, EFS and OS rates are comparable with results of recent trials despite the reduction in radiotherapy volumes from historical involved \ufb01elds. Persistent PET at end of chemotherapy identi\ufb01es a cohort at an especially high risk for relapse/early progression. Trial Publication Results of the trial have been reported in the following publication: Kelly KM, Cole PD, Pei Q, Bush R, Roberts KB, Hodgson DC, McCarten KM, Cho SY, Schwartz C. Response-adapted therapy for the treatment of children with newly diagnosed high risk Hodgkin lymphoma (AHOD0831): a report from the Children's Oncology Group. Br J Haematol. 2019 Oct;187(1):39-48. doi: 10.1111/bjh.16014 . Epub 2019 Jun 10. PMID: 31180135 ; PMCID: PMC6857800.",
+  "url": "https://www.cancerimagingarchive.net/collection/ahod0831/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+  ],
+  "citeAs": "Kelly, K. M., Cole, P. D., Pei, Q., Bush, R., Roberts, K. B., Hodgson, D. C., McCarten, K. M., Cho, S. Y., & Schwartz, C. (2022). Combination Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed Hodgkin Lymphoma (AHOD0831) (Version 1) [Data set]. The Cancer Imaging Archive . https://doi.org/10.7937/CV5M-1H59",
+  "keywords": [
+    "AHOD0831",
+    "Collection",
+    "CR",
+    "CT",
+    "DX",
+    "MR",
+    "NM",
+    "OT",
+    "PT",
+    "SC",
+    "XA",
+    "Hodgkin Lymphoma",
+    "Lymphoid System",
+    "Human"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "odrl:Offer"
+      ],
+      "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "name": "TCIA NIH Controlled Data Access Policy",
+      "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+      "odrl:permission": {
+        "@type": "odrl:Permission",
+        "odrl:action": {
+          "@id": "odrl:use",
+          "name": "Use"
+        },
+        "odrl:duty": {
+          "@type": "odrl:Duty",
+          "odrl:action": {
+            "@id": "odrl:obtainConsent",
+            "name": "Obtain required access approval"
+          }
+        }
+      }
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-41851",
+      "name": "AHOD0831-manifest-June-2022.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/AHOD0831-manifest-June-2022.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "TCIA NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:duty": {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:obtainConsent",
+                "name": "Obtain required access approval"
+              }
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+        }
+      ],
+      "description": "Images",
+      "license": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "41851"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Images"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "controlled"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Radiology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "CT",
+            "PT",
+            "MR",
+            "NM",
+            "CR",
+            "DX",
+            "SC",
+            "XA",
+            "OT"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "450.17 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "NBIA Search"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://nbia.cancerimagingarchive.net/nbia-search/?MinNumberOfStudiesCriteria=1&CollectionCriteria=AHOD0831"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-41851",
+      "name": "Images",
+      "description": "TCIA current download record 41851 for AHOD0831.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-41851/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41851/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-41851/download_id": "41851",
+          "download-41851/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/AHOD0831-manifest-June-2022.tcia",
+          "download-41851/search_url": "https://nbia.cancerimagingarchive.net/nbia-search/?MinNumberOfStudiesCriteria=1&CollectionCriteria=AHOD0831",
+          "download-41851/file_object_id": "file-41851",
+          "download-41851/download_types": [
+            "Radiology Images"
+          ],
+          "download-41851/data_types": [
+            "CT",
+            "PT",
+            "MR",
+            "NM",
+            "CR",
+            "DX",
+            "SC",
+            "XA",
+            "OT"
+          ],
+          "download-41851/file_types": [
+            "DICOM"
+          ],
+          "download-41851/download_artifact_role": "manifest",
+          "download-41851/access_mechanism": "TCIA Data Retriever",
+          "download-41851/search_system": "NBIA Search",
+          "download-41851/access_level": "controlled",
+          "download-41851/license_label": "NIH Controlled Data Access Policy",
+          "download-41851/license_url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "download-41851/subjects": 165,
+          "download-41851/studies": 1650,
+          "download-41851/series": 8231,
+          "download-41851/images": 1097774,
+          "download-41851/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "TCIA NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:duty": {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:obtainConsent",
+                "name": "Obtain required access approval"
+              }
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ahod0831/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/CV5M-1H59"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "AHOD0831"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Collection"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/CV5M-1H59"
+    }
+  ],
+  "dateModified": "2022-06-08",
+  "datePublished": "2022-05-31",
+  "version": "1",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Kelly, K. M., Cole, P. D., Pei, Q., Bush, R., Roberts, K. B., Hodgson, D. C., McCarten, K. M., Cho, S. Y., & Schwartz, C. (2019). Response\u2010adapted therapy for the treatment of children with newly diagnosed high risk Hodgkin lymphoma (AHOD0831): a report from the Children\u2019s Oncology Group. In British Journal of Haematology (Vol. 187, Issue 1, pp. 39\u201348). Wiley. https://doi.org/10.1111/bjh.16014",
+      "identifier": "10.1111/bjh.16014",
+      "url": "https://doi.org/10.1111/bjh.16014"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, K., Vendt, B., Smith, K., Freymann, J., Kirby, J., Koppel, P., Moore, S., Phillips, S., Maffitt, D., Pringle, M., Tarbox, L., & Prior, F. (2013). The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public Information Repository . In Journal of Digital Imaging (Vol. 26, Issue 6, pp. 1045\u20131057). Springer Science and Business Media LLC. https://doi.org/10.1007/s10278-013-9622-7",
+      "identifier": "10.1007/s10278-013-9622-7",
+      "url": "https://doi.org/10.1007/s10278-013-9622-7"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "controlled"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Controlled"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "165"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: NCTN; related_collections: A091105; ACNS0332; AHEP0731; AHOD0831; ARAR0331; AREN0532; AREN0533; AREN0534; CALGB50303; EA1141; S0819; ACRIN 6698; ACRIN-CONTRALATERAL-BREAST-MR; ACRIN-DSC-MR-BRAIN; ACRIN-FLT-BREAST; ACRIN-FMISO-BRAIN; ACRIN-HNSCC-FDG-PET-CT; ACRIN-NSCLC-FDG-PET; CT COLONOGRAPHY; HEAD-NECK-CETUXIMAB; ISPY1; ISPY2; NRG-1308; NSCLC-CETUXIMAB; EAY131; related_analysis_results: CALGB50303-TUMOR-ANNOTATIONS; AHOD0831-TUMOR-ANNOTATIONS; AREN0532-TUMOR-ANNOTATIONS; AREN0534-TUMOR-ANNOTATIONS; AREN0533-TUMOR-ANNOTATIONS; ACNS0332-TUMOR-ANNOTATIONS"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA search systems",
+      "value": [
+        "NBIA Search"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA external resources",
+      "value": [
+        "Clinical"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has external clinical resource",
+      "value": true
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has TCIA clinical download",
+      "value": false
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ahod0831/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "AHOD0831 Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ahod0831/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/collection/ahod0831/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ahod0831/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/collection/ahod0831/"
+          }
+        ]
+      }
+    }
+  ]
+}

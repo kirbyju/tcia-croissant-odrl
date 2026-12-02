@@ -1,0 +1,580 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/k9/tcia.2016.nQF4gpn2",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "QIN GBM Treatment Response",
+  "alternateName": "QIN GBM Treatment Response",
+  "description": "This collection contains \u201cdouble baseline\u201d multi-parametric MRI images collected on patients with newly diagnosed glioblastoma. The value of this collection is to provide clinical image data to establish the test-retest characteristics of parameters calculated from DW-MRI, DCE-MRI, and DSC-MRI such as ADC, Ktrans and rCBV. Data were provided by Dr. Elizabeth Gerstner and Dr. Kalpathy-Cramer (MGH) as part of their participation in the Quantitative Imaging Network. The patients were scanned after surgery but prior to the start of therapy, typically 2-5 days apart. The structural images included T1-weighted pre- and post-contrast images, T2-weighted images, FLAIR and MEMPRAGE images. Advanced MRI sequences included Diffusion Weighted (DW) Imaging, Dynamic Contrast-Enhanced MRI (DCE-MRI), and Dynamic Susceptibility Contrast MRI (DSC-MRI). Note: If there was an issue with the scan it was excluded, so not all patients have every type of scan available. The images were obtained on 32-channel Siemens Trio 3T scanners using Siemens 32-channel head coils. T1-weighted imaging was performed using a 2D FLASH sequence with TR/TE/\u03b1 = 600 ms/12 ms/90\u00b0, matrix size 256 \u00d7 216, field of view (FOV ) 185mm \u00d7 220mm, 23 slices and 5mm slice thickness. T2-weighted imaging was performed using a 3D SPACE spin-echo sequence with TR/TE = 3200 ms/428 ms, matrix size 256 \u00d7 258, FOV 256mm \u00d7 256mm, 176 slices and 1mm slice thickness. FLAIR was performed using a 2D spin-echo inversion-recovery sequence with TR/TI/TE = 10000 ms/2500 ms/70 ms, matrix size 256 \u00d7 162, FOV 185mm \u00d7 220mm, 23 slices and 5mm slice thickness. MEMPRAGE was performed using a 3D multi-echo Magnetization Prepared Rapid Gradient Echo sequence with TR/TI/TE1/TE2/TE3/TE4/\u03b1 =2530 ms/1200 ms/1.64 ms/3.5 ms/5.36 ms/7.22 ms/7\u00b0, matrix size 256 \u00d7 256, FOV 256mm \u00d7 256mm, 176 slices and 1mm slice thickness. A Diffusion-weighted (DW) echo planar imaging sequence with trace diffusion sensitization and b-values of 0 and 700 s/mm 2 , TR/TE = 7980 ms/84 ms, matrix size 128 \u00d7 128, FOV 237mm \u00d7 237mm, 64 slices and 1.86mm slice thickness, provided data for Apparent Diffusion Coefficient (ADC) maps. Dynamic Contrast-enhanced (DCE-MRI) sequences: To estimate pre-contrast T1 relaxation time for DCE quantitation purposes, T1 mapping was performed by using a 3D FLASH sequence before the injection of contrast agent with TR/TE = 7.3 ms/4.41 ms, matrix size 128 \u00d7 128, FOV 230mm \u00d7 230mm, 20 slices, and 2.1mm slice thickness. This sequence was repeated five times at five different flip-angles of 2\u00b0, 5\u00b0,10\u00b0,15\u00b0, and 30\u00b0. DCE MRI utilized a 3D FLASH dual gradient-echo sequence with with TR/TE1/TE2/\u03b1 = 6.8 ms/2.61 ms/3.89 ms/10\u00b0, matrix size 128 \u00d7 128, FOV 230mm \u00d7 230mm, 20 slices and 2.1mm slice thickness. The acquisition was repeated for 60 times (frames) for a total scan time of 6 min, corresponding to a temporal resolution of 6 s. A bolus of 0.1 mmol/kg of Gd-DTPA (gadopentetic acid) was injected 52 s after the scan started. Finally, a combined gradient-echo (ge) and spin-echo (se) 2D EPI sequence was performed to acquire DSC-MRI data with TR/TE(ge)/TE(se)/\u03b1 = 1500 ms/31 ms/95 ms/80\u00b0, matrix size 160 \u00d7 160, FOV 192mm \u00d7 192mm, 12 slices and 5mm slice thickness. The acquisition was repeated 100 times for a total scan time of 2 min and 41 sec, corresponding to a temporal resolution of 1.61 s. A bolus of 0.1 mmol/kg of GD-DTPA was injected 80 s after the scan started. About the NCI QIN The mission of the QIN is to improve the role of quantitative imaging for clinical decision making in oncology by developing and validating data acquisition, analysis methods, and tools to tailor treatment for individual patients and predict or monitor the response to drug or radiation therapy. More information is available on the Quantitative Imaging Network Collections page. Interested investigators can apply to the QIN at: Quantitative Imaging for Evaluation of Responses to Cancer Therapies (U01) PAR-11-150 .",
+  "url": "https://www.cancerimagingarchive.net/collection/qin-gbm-treatment-response/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+  ],
+  "citeAs": "Mamonov AB, Kalpathy-Cramer J. (2016). Data From QIN GBM Treatment Response . The Cancer Imaging Archive. DOI: 10.7937/k9/tcia.2016.nQF4gpn2",
+  "keywords": [
+    "QIN GBM Treatment Response",
+    "Collection",
+    "MR",
+    "Glioblastoma",
+    "Brain",
+    "Human"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "odrl:Offer"
+      ],
+      "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "name": "TCIA NIH Controlled Data Access Policy",
+      "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+      "odrl:permission": {
+        "@type": "odrl:Permission",
+        "odrl:action": {
+          "@id": "odrl:use",
+          "name": "Use"
+        },
+        "odrl:duty": {
+          "@type": "odrl:Duty",
+          "odrl:action": {
+            "@id": "odrl:obtainConsent",
+            "name": "Obtain required access approval"
+          }
+        }
+      }
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-43281",
+      "name": "GC_manifest_QIN-GBM-Treatment-Response_20260326.csv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/GC_manifest_QIN-GBM-Treatment-Response_20260326.csv",
+      "encodingFormat": [
+        "text/csv"
+      ],
+      "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "TCIA NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:duty": {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:obtainConsent",
+                "name": "Obtain required access approval"
+              }
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+        }
+      ],
+      "description": "Images",
+      "license": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "43281"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Images"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "controlled"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Radiology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "MR"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "33.51 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "General Commons"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "General Commons"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://general.datacommons.cancer.gov/#/data/%7B%22studies%22%3A%5B%22QIN%20GBM%20Treatment%20Response%22%5D%2C%22upload%22%3A%5B%5D%2C%22autocomplete%22%3A%5B%5D%2C%22uploadMetadata%22%3A%7B%7D%7D"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/QIN-GBM-Treatment-Response_2015-08-12-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-43281",
+      "name": "Images",
+      "description": "TCIA current download record 43281 for QIN GBM Treatment Response.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-43281/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/download_metadata",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43281/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-43281/download_id": "43281",
+          "download-43281/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/GC_manifest_QIN-GBM-Treatment-Response_20260326.csv",
+          "download-43281/search_url": "https://general.datacommons.cancer.gov/#/data/%7B%22studies%22%3A%5B%22QIN%20GBM%20Treatment%20Response%22%5D%2C%22upload%22%3A%5B%5D%2C%22autocomplete%22%3A%5B%5D%2C%22uploadMetadata%22%3A%7B%7D%7D",
+          "download-43281/file_object_id": "file-43281",
+          "download-43281/download_types": [
+            "Radiology Images"
+          ],
+          "download-43281/data_types": [
+            "MR"
+          ],
+          "download-43281/file_types": [
+            "DICOM"
+          ],
+          "download-43281/download_artifact_role": "manifest",
+          "download-43281/access_mechanism": "TCIA Data Retriever",
+          "download-43281/downstream_access_system": "General Commons",
+          "download-43281/search_system": "General Commons",
+          "download-43281/access_level": "controlled",
+          "download-43281/license_label": "NIH Controlled Data Access Policy",
+          "download-43281/license_url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "download-43281/subjects": 54,
+          "download-43281/studies": 106,
+          "download-43281/series": 1942,
+          "download-43281/images": 589314,
+          "download-43281/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/QIN-GBM-Treatment-Response_2015-08-12-nbia-digest.xlsx",
+          "download-43281/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "TCIA NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:duty": {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:obtainConsent",
+                "name": "Obtain required access approval"
+              }
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/qin-gbm-treatment-response/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/k9/tcia.2016.nQF4gpn2"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "QIN GBM Treatment Response"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Collection"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/k9/tcia.2016.nQF4gpn2"
+    }
+  ],
+  "dateModified": "2020-04-03",
+  "datePublished": "2016-03-30",
+  "version": "2",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Prah MA, Stufflebeam SM, Paulson ES, Kalpathy-Cramer J, Gerstner ER, Batchelor TT, Barboriak DP, Rosen BR, Schmainda KM. (2015). Repeatability of Standardized and Normalized Relative CBV in Patients with Newly Diagnosed Glioblastoma. American Journal of Neuroradiology. American Society of Neuroradiology (ASNR). DOI: 10.3174/ajnr.a4374",
+      "identifier": "10.3174/ajnr.a4374",
+      "url": "https://doi.org/10.3174/ajnr.a4374"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jafari-Khouzani K, Emblem KE, Kalpathy-Cramer J, Bj\u00f8rnerud A, Vangel MG, Gerstner ER, Schmainda KM, Paynabar K, Wu O, Wen PY, Batchelor T, Rosen B, Stufflebeam SM. (2015). Repeatability of Cerebral Perfusion Using Dynamic Susceptibility Contrast MRI in Glioblastoma Patients . Translational Oncology. Elsevier BV. DOI: 10.1016/j.tranon.2015.03.002",
+      "identifier": "10.1016/j.tranon.2015.03.002",
+      "url": "https://doi.org/10.1016/j.tranon.2015.03.002"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, K., Vendt, B., Smith, K., Freymann, J., Kirby, J., Koppel, P., Moore, S., Phillips, S., Maffitt, D., Pringle, M., Tarbox, L., & Prior, F. (2013). The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public Information Repository . In Journal of Digital Imaging (Vol. 26, Issue 6, pp. 1045\u20131057). Springer Science and Business Media LLC. https://doi.org/10.1007/s10278-013-9622-7",
+      "identifier": "10.1007/s10278-013-9622-7",
+      "url": "https://doi.org/10.1007/s10278-013-9622-7"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "controlled"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Controlled"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "54"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: QIN; related_collections: GBM-DSC-MRI-DRO; LUNG-PHANTOM; QIN-BRAIN-DSC-MRI; QIN-BREAST; QIN-BREAST-02; QIN-BREAST-DCE-MRI; QIN-GBM-TREATMENT-RESPONSE; QIN-HEADNECK; QIN-LUNG-CT; QIN-PET-PHANTOM; QIN-PROSTATE; QIN-PROSTATE-REPEATABILITY; QIN-SARCOMA; related_analysis_results: RADIOMIC-FEATURE-STANDARDS; QIN-LUNGCT-SEG"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA downstream access systems",
+      "value": [
+        "General Commons"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA search systems",
+      "value": [
+        "General Commons"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/qin-gbm-treatment-response/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "QIN GBM Treatment Response Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/qin-gbm-treatment-response/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/collection/qin-gbm-treatment-response/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/qin-gbm-treatment-response/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/collection/qin-gbm-treatment-response/"
+          }
+        ]
+      }
+    }
+  ]
+}

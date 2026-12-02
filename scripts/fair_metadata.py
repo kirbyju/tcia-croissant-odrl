@@ -25,10 +25,10 @@ def dataset_keywords(dataset):
     return list(dict.fromkeys(v.strip() for v in values if isinstance(v, str) and v.strip()))
 
 
-def add_metadata_provenance(document):
+def add_metadata_provenance(document, *, metadata_url=None):
     """Describe generation of the metadata document, separately from the data."""
     document["@context"]["prov"] = "http://www.w3.org/ns/prov#"
-    metadata_url = document["url"].rstrip("/") + "/croissant.jsonld"
+    metadata_url = metadata_url or document["url"].rstrip("/") + "/croissant.jsonld"
     activity_id = metadata_url + "#metadata-generation"
     sources = {}
     for recordset in document.get("recordSet", []):

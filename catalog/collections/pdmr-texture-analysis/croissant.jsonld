@@ -1,0 +1,1305 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/3KQ0-YK19",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "Serial Non-contrast Non-gated T2w MRI Datasets of Patient-derived Xenograft Cancer Models for Development of Tissue Characterization Algorithms",
+  "alternateName": "PDMR-Texture-Analysis",
+  "description": "This collection contains serial non-contrast non-gated T2w MRI of 18 patient derived xenograft cancer models. 175 mice were imaged at multiple time points (514 total studies) for researchers to develop algorithms using neural networks, and classification techniques to improve tissue characterization (morphological changes) for the improvement in patient care through advances in precision medicine. Characterization of tissue using non-invasive in vivo imaging techniques is used for detection and measurement of disease burden in oncology. Researchers have developed numerous algorithms, such as neural networks, and classification techniques to improve the characterization (morphological changes) of tissue. Unfortunately, to obtain statistical significance, large datasets are a requirement in this research endeavor due to tumor heterogeneity within the same histologic classification. Pre-clinical patient derived xenograft animal models can be a significant resource by providing collections with a more homogenous tumor genome across the collection with companion genomic and pathologic characterization available ( https://pdmr.cancer.gov/ ), allowing determination of the variability of imaging characteristics. This dataset of a patient derived xenograft model (below table) can be used for training algorithms for evaluating variations in tissue texture with respect to tumor growth and cancer model. PDX Model Characterizations and Biweekly imaging sessions Characterization 1 2 3 4 5 6 7 8 Model ID CTEP SDC Description Disease Body Location Biopsy site Implant Date Passage Sex # Mice imaged per biweekly imaging session 144126-210-T Images Neuroendocrine cancer, NOS Endocrine and Neuroendocrine * Liver 2/14/2020 4 M 8 8 5 5 5 5 146476-266-R Images Urothelial/bladder cancer, NOS Genitourinary Bladder 2/3/2020 4 M 17 16 13 10 11 4 4 165739-295-R Images Adenocarcinoma-pancreas Digestive/Gastrointestinal Pancreas 5/4/2018 2 M 10 10 1 172845-121-T Images Adenocarcinoma-colon Digestive/Gastrointestinal * Liver 10/16/2020 4 F 20 20 172845-142-T Images Adenocarcinoma-colon Digestive/Gastrointestinal * Liver 8/24/2018 3 F 15 13 8 3 287954-098-R Images Ewing sarcoma/Peripheral PNET Musculoskeletal * Pelvis 3/18/2021 6 M 10 8 1 1 1 466636-057-R Images Adenocarcinoma-pancreas Digestive/Gastrointestinal Pancreas 12/15/2017 N/A M 5 4 2 1 521955-158-R4 Images Adenocarcinoma-pancreas Digestive/Gastrointestinal * Tumor in colonic fat 9/30/2021 4 F 10 10 10 8 5 1 1 521955-158-R6 Images Adenocarcinoma-pancreas Digestive/Gastrointestinal * Myometrium 3/27/2018 N/A F 7 7 4 625472-104-R Images Adenocarcinoma-colon Digestive/Gastrointestinal * Shoulder 8/27/2019 2 F 9 1 695669-166-R Images Melanoma Skin Arm 4/16/2021 3 M 7 8 8 6 4 4 2 2 698357-238-R Images Osteosarcoma Musculoskeletal Scapula 3/5/2021 6 F 7 4 765638-272-R Images Squamous cell lung carcinoma Respiratory/Thoracic * Liver 3/26/2021 4 F 7 8 5 3 1 779769-127-R Images Adenocarcinoma-rectum Digestive/Gastrointestinal Rectum 2/19/2020 5 F 5 5 5 5 3 4 833975-119-R Images Adenocarcinoma-pancreas Digestive/Gastrointestinal Pancreas 10/23/2019 2 F 12 12 11 7 894883-131-R Images Squamous cell carcinoma-anus Digestive/Gastrointestinal Buttock 2/25/2022 5 F 6 6 6 1 1 997537-175-T Images Adenocarcinoma-colon Digestive/Gastrointestinal * Liver 10/25/2018 3 M 9 2 BL0382-F1232 Images Urothelial/bladder cancer, NOS Genitourinary Bladder 5/20/2020 4 F 9 6 4 1 1 Note: Biopsy sites labeled with an (*) were obtained from a metastatic site. All other biopsy sites were at the primary tumor site. In this study we performed non-contrast non-gated T2w MRI (SOP50101_MRI), initiated 2 weeks post implantation, and continued biweekly imaging sessions until their tumors reached a size requiring humane termination (ACUC guidance > 2 cm in any linear dimension by caliper or MRI measurement) or their clinical status required euthanasia. Fragments (2x2x2 mm 3 ) from the NCI/DCTD PDMR repository were implanted into 5-10 donor mice (NOD.Cg-Prkdc scid Il2rg tm1Wjl /SzJ (NSG)). When tumors reached enrollment criteria (100 \u2013 300 mm 3 ), tumors were excised, cut into 2x2x2 mm 3 fragments and implanted with Matrigel (per PDMR SOP50101_Tumor Implantation) into NSG study mice. The multi-mouse non-gated DICOM dataset was split according to the method published in Tomography and retained their individual mouse DICOM header information. Structured Reports (SR) were added to the dataset to include fragment implant date, CTEP description, mouse strain (NSG) and model. The genomic and pathologic characteristics of these models, which is available from the National Cancer Institute Patient-Derived Models Repository ( https://pdmr.cancer.gov/ ), can be used in conjunction with this publicly available dataset to guide the development of algorithms for enhanced characterization of tissue for precision medicine.",
+  "url": "https://www.cancerimagingarchive.net/collection/pdmr-texture-analysis/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "citeAs": "Kalen, J. D., Ileva, L. V., Riffle, L. A., Keita, S., Tatum, J. L., Jacobs, P. M., Sanders, C., James, A., Difilippantonio, S., Thang, L., Hollingshead, M. G., Evrard, Y., Clunie, D. A., Miao, T., Wagner, U., Freymann, J., Kirby, J., & Doroshow, J. H. (2023). Serial Non-contrast Non-gated T2w MRI Datasets of Patient Derived Xenograft Cancer Models for Development of Tissue Characterization Algorithms (PDMR-Texture Analysis) (Version 1) [Data set]. The Cancer Imaging Archive. https://doi.org/10.7937/3KQ0-YK19",
+  "keywords": [
+    "PDMR-Texture-Analysis",
+    "Collection",
+    "MR",
+    "SR",
+    "Melanoma",
+    "Neuroendocrine cancer (NOS)",
+    "Osteosarcoma",
+    "Anal Squamous Cell Carcinoma",
+    "Pancreatic Adenocarcinoma",
+    "Rectal Adenocarcinoma",
+    "Colon Adenocarcinoma",
+    "Lung Squamous Cell Carcinoma",
+    "Bladder Urothelial Carcinoma",
+    "Ewing Sarcoma",
+    "Peripheral Primitive Neuroectodermal Tumor",
+    "Arm",
+    "Urinary Bladder",
+    "Buttock",
+    "Colon",
+    "Liver",
+    "Myometrium",
+    "Pancreas",
+    "Rectum",
+    "Shoulder",
+    "Scapula",
+    "Mouse"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-43567",
+      "name": "PDMR-Texture-Analysis.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/PDMR-Texture-Analysis.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Images (Full collection \u2014 Consult the table in the Summary for Model ID subsets)",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "43567"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Images (Full collection \u2014 Consult the table in the Summary for Model ID subsets)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Radiology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "MR",
+            "SR"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "11.78 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://portal.imaging.datacommons.cancer.gov/explore/filters/?collection_id=pdmr_texture_analysis"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/PDMR-Texture-Analysis-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-43569",
+      "name": "SOP50101_MRI-T2-Weighted-Non-Contrast-Protocol_Single-Mouse-Pulmonary-Gated-and-Multi-Mouse-Non-Gated.pdf",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/SOP50101_MRI-T2-Weighted-Non-Contrast-Protocol_Single-Mouse-Pulmonary-Gated-and-Multi-Mouse-Non-Gated.pdf",
+      "encodingFormat": [
+        "application/pdf"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Standard Operating Procedure 50101: MRI T2 Weighted Non-Contrast Protocol Single Mouse Pulmonary Gated and Multi-Mouse Non-Gated",
+      "contentSize": "132.56 KB",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "43569"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Standard Operating Procedure 50101: MRI T2 Weighted Non-Contrast Protocol Single Mouse Pulmonary Gated and Multi-Mouse Non-Gated"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Protocol"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "PDF"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "132.56 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-43571",
+      "name": "SOP50101_Tumor_Implantation_PDX.pdf",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/SOP50101_Tumor_Implantation_PDX.pdf",
+      "encodingFormat": [
+        "application/pdf"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Standard Operating Procedure 50101: Tumor_Implantation_PDX",
+      "contentSize": "328.41 KB",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "43571"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Standard Operating Procedure 50101: Tumor_Implantation_PDX"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Protocol"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "PDF"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "328.41 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-43573",
+      "name": "PDX-stats_V2.xlsx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/PDX-stats_V2.xlsx",
+      "encodingFormat": [
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "PDX Model Characterizations",
+      "contentSize": "26.67 KB",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "43573"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "PDX Model Characterizations"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other",
+            "Image Annotations"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Demographic",
+            "Follow-Up",
+            "Diagnosis",
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLSX"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "26.67 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-43575",
+      "name": "PDMR-LINKS-20230607.docx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/PDMR-LINKS-20230607.docx",
+      "encodingFormat": [
+        "application/octet-stream"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Data related to specific models in the collection at NCI Patient-Derived Models Repository PDMR",
+      "contentSize": "15.86 KB",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "43575"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Data related to specific models in the collection at NCI Patient-Derived Models Repository PDMR"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other",
+            "Clinical Data"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Diagnosis"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DOCX"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "15.86 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-43567",
+      "name": "Images (Full collection \u2014 Consult the table in the Summary for Model ID subsets)",
+      "description": "TCIA current download record 43567 for PDMR-Texture-Analysis.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-43567/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/download_metadata",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43567/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-43567/download_id": "43567",
+          "download-43567/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/PDMR-Texture-Analysis.tcia",
+          "download-43567/search_url": "https://portal.imaging.datacommons.cancer.gov/explore/filters/?collection_id=pdmr_texture_analysis",
+          "download-43567/file_object_id": "file-43567",
+          "download-43567/download_types": [
+            "Radiology Images"
+          ],
+          "download-43567/data_types": [
+            "MR",
+            "SR"
+          ],
+          "download-43567/file_types": [
+            "DICOM"
+          ],
+          "download-43567/download_artifact_role": "manifest",
+          "download-43567/access_mechanism": "TCIA Data Retriever",
+          "download-43567/downstream_access_system": "Imaging Data Commons (IDC)",
+          "download-43567/search_system": "Imaging Data Commons (IDC)",
+          "download-43567/access_level": "open",
+          "download-43567/license_label": "CC BY 4.0",
+          "download-43567/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-43567/subjects": 175,
+          "download-43567/studies": 689,
+          "download-43567/series": 1203,
+          "download-43567/images": 19343,
+          "download-43567/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/PDMR-Texture-Analysis-nbia-digest.xlsx",
+          "download-43567/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/pdmr-texture-analysis/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-43569",
+      "name": "Standard Operating Procedure 50101: MRI T2 Weighted Non-Contrast Protocol Single Mouse Pulmonary Gated and Multi-Mouse Non-Gated",
+      "description": "TCIA current download record 43569 for PDMR-Texture-Analysis.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-43569/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-43569/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43569/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43569/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43569/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43569/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43569/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43569/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43569/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43569/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43569/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43569/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-43569/download_id": "43569",
+          "download-43569/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/SOP50101_MRI-T2-Weighted-Non-Contrast-Protocol_Single-Mouse-Pulmonary-Gated-and-Multi-Mouse-Non-Gated.pdf",
+          "download-43569/file_object_id": "file-43569",
+          "download-43569/download_types": [
+            "Other"
+          ],
+          "download-43569/data_types": [
+            "Protocol"
+          ],
+          "download-43569/file_types": [
+            "PDF"
+          ],
+          "download-43569/download_artifact_role": "data file",
+          "download-43569/access_mechanism": "direct download",
+          "download-43569/access_level": "open",
+          "download-43569/license_label": "CC BY 4.0",
+          "download-43569/license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/pdmr-texture-analysis/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-43571",
+      "name": "Standard Operating Procedure 50101: Tumor_Implantation_PDX",
+      "description": "TCIA current download record 43571 for PDMR-Texture-Analysis.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-43571/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-43571/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43571/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43571/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43571/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43571/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43571/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43571/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43571/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43571/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43571/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43571/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-43571/download_id": "43571",
+          "download-43571/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/SOP50101_Tumor_Implantation_PDX.pdf",
+          "download-43571/file_object_id": "file-43571",
+          "download-43571/download_types": [
+            "Other"
+          ],
+          "download-43571/data_types": [
+            "Protocol"
+          ],
+          "download-43571/file_types": [
+            "PDF"
+          ],
+          "download-43571/download_artifact_role": "data file",
+          "download-43571/access_mechanism": "direct download",
+          "download-43571/access_level": "open",
+          "download-43571/license_label": "CC BY 4.0",
+          "download-43571/license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/pdmr-texture-analysis/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-43573",
+      "name": "PDX Model Characterizations",
+      "description": "TCIA current download record 43573 for PDMR-Texture-Analysis.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-43573/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-43573/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43573/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43573/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43573/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43573/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43573/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43573/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43573/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43573/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43573/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43573/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-43573/download_id": "43573",
+          "download-43573/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/PDX-stats_V2.xlsx",
+          "download-43573/file_object_id": "file-43573",
+          "download-43573/download_types": [
+            "Other",
+            "Image Annotations"
+          ],
+          "download-43573/data_types": [
+            "Demographic",
+            "Follow-Up",
+            "Diagnosis",
+            "Other"
+          ],
+          "download-43573/file_types": [
+            "XLSX"
+          ],
+          "download-43573/download_artifact_role": "data file",
+          "download-43573/access_mechanism": "direct download",
+          "download-43573/access_level": "open",
+          "download-43573/license_label": "CC BY 4.0",
+          "download-43573/license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/pdmr-texture-analysis/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-43575",
+      "name": "Data related to specific models in the collection at NCI Patient-Derived Models Repository PDMR",
+      "description": "TCIA current download record 43575 for PDMR-Texture-Analysis.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-43575/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-43575/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43575/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43575/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43575/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43575/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43575/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43575/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43575/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43575/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43575/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43575/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-43575/download_id": "43575",
+          "download-43575/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/PDMR-LINKS-20230607.docx",
+          "download-43575/file_object_id": "file-43575",
+          "download-43575/download_types": [
+            "Other",
+            "Clinical Data"
+          ],
+          "download-43575/data_types": [
+            "Diagnosis"
+          ],
+          "download-43575/file_types": [
+            "DOCX"
+          ],
+          "download-43575/download_artifact_role": "data file",
+          "download-43575/access_mechanism": "direct download",
+          "download-43575/access_level": "open",
+          "download-43575/license_label": "CC BY 4.0",
+          "download-43575/license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/pdmr-texture-analysis/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/3KQ0-YK19"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "PDMR-Texture-Analysis"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Collection"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/3KQ0-YK19"
+    }
+  ],
+  "dateModified": "2023-06-14",
+  "datePublished": "2023-01-12",
+  "version": "1",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, K., Vendt, B., Smith, K., Freymann, J., Kirby, J., Koppel, P., Moore, S., Phillips, S., Maffitt, D., Pringle, M., Tarbox, L., & Prior, F. (2013). The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public Information Repository . In Journal of Digital Imaging (Vol. 26, Issue 6, pp. 1045\u20131057). Springer Science and Business Media LLC. https://doi.org/10.1007/s10278-013-9622-7",
+      "identifier": "10.1007/s10278-013-9622-7",
+      "url": "https://doi.org/10.1007/s10278-013-9622-7"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "open"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Open (Creative Commons)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "175"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: PDMR; related_collections: PDMR-292921-168-R; PDMR-425362-245-T; PDMR-521955-158-R4; PDMR-833975-119-R; PDMR-997537-175-T; PDMR-BL0293-F563; PDMR-TEXTURE-ANALYSIS"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA downstream access systems",
+      "value": [
+        "Imaging Data Commons (IDC)"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA search systems",
+      "value": [
+        "Imaging Data Commons (IDC)"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA external resources",
+      "value": [
+        "Clinical"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has external clinical resource",
+      "value": true
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has TCIA clinical download",
+      "value": true
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/pdmr-texture-analysis/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "PDMR-Texture-Analysis Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/pdmr-texture-analysis/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/collection/pdmr-texture-analysis/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/pdmr-texture-analysis/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/collection/pdmr-texture-analysis/"
+          }
+        ]
+      }
+    }
+  ]
+}

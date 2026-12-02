@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-02T15:00:06.380370+00:00",
-  "generator_commit": "1ee6a8a22ee6f0f465e9719f3558c4f537c95ac1",
+  "generated_at_utc": "2026-12-02T15:56:36.692474+00:00",
+  "generator_commit": "7c77b6dce4f5e82fa52749b751f9d153e9e69ff8",
   "generator_sources": {
-    "generate_tcia_croissant.py": "36c6b2e5c4f6d5b677f262beeac8b5b7d0aac33eaaf04dbb313de13974c1332f",
+    "generate_tcia_croissant.py": "965079e478b9ecc30b9781527c2e6fe3ce08293ac3dd7f13b30707cbe604e02b",
     "source_collections.py": "a53d2198396b66c344bec69492a890614432f554616d150c80df3388f2bc71c0",
-    "fair_metadata.py": "b565430de3858fd634b299875ab6bfdecfecd51ea1a6dd014d210aed22cc9a3c",
+    "fair_metadata.py": "ae315ee78239f1a1e775ba14a7921155deac14bea8ad871ff22ba9fa0a0f1991",
     "refresh_examples.py": "2585db6367e32cb09b9f7bc1528956d1271e7f30f1e8453a4af9730568c64db6"
   },
   "source_bundle_release_fingerprint": "ed076126214e007ade3135878b7f31eb81eadcc55ca1b3477b78345efbe7b88d",
@@ -14,19 +14,19 @@
   "scope": "Access-summary examples regenerated; pilot Dataset source references refreshed only. Pilot inventories and their original provenance retained.",
   "files": {
     "4d-lung.open-manifest.croissant.jsonld": {
-      "sha256": "ee388be8510040531b25924ae82baf746ef79a269baf90afd4bb9cfe5684d0b4"
+      "sha256": "1733f1fd3a31ae749440324fa8a6b304d06f6cd9a28040e26d92f5d2e5cabb19"
     },
     "breast-cancer-screening-dbt.noncommercial.croissant.jsonld": {
-      "sha256": "d9a83dd24e98d31372edbf6258773bde7acd139233453ee9e858b51fb4911679"
+      "sha256": "da27a5c6adc54605e9a3c5443dff4c2f61aa07f7d7a6fb037f3d77793f5d5972"
     },
     "cmb-aml.radiology-pathology-external-clinical.croissant.jsonld": {
-      "sha256": "93df443e16da4b0f5731f9d143f2b347c9bd9dff67c239d7874032fff6b2a503"
+      "sha256": "fb62edd5c0ab113dd844a7cf977d66077e5001754ab15efd47a3f5f3d75f11d0"
     },
     "hnscc.mixed-access.croissant.jsonld": {
-      "sha256": "b731dee314f5ee1603f387f26749f24ef7cb31a2d0d79cf21ec0dda3597ff1f5"
+      "sha256": "fba855a2ed3975e03336f5ad964db5ee89ea5ba8b8d57942a810c8fca80322eb"
     },
     "saros.analysis-result-nifti-derived.croissant.jsonld": {
-      "sha256": "12e8d80d08cfe8b861d166a8622d520ccea03fd81153a64b16003ae31926b4a7"
+      "sha256": "5e49abda6f8c4b37b94c7830746629192714b8b3da9d935d9b9186410d9e0cd7"
     },
     "recordset-manifests/analysis-results/saros/croissant.jsonld": {
       "sha256": "6045a6e8c79dad632cebe20eac1021d936038dd06e1dd13ba10f5689f4fdd18e"

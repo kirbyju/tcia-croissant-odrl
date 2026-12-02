@@ -139,6 +139,7 @@
           "url": "https://creativecommons.org/licenses/by/3.0/"
         }
       ],
+      "description": "Images and Radiation Therapy Structures",
       "license": "https://creativecommons.org/licenses/by/3.0/",
       "dateModified": "2023-11-20",
       "additionalProperty": [
@@ -146,6 +147,11 @@
           "@type": "PropertyValue",
           "name": "TCIA download id",
           "value": "42107"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Images and Radiation Therapy Structures"
         },
         {
           "@type": "PropertyValue",
@@ -221,7 +227,7 @@
     {
       "@type": "cr:RecordSet",
       "@id": "download-42107",
-      "name": "Radiology Images",
+      "name": "Images and Radiation Therapy Structures",
       "description": "TCIA current download record 42107 for 4D-Lung.",
       "dataType": "sc:DataDownload",
       "key": {

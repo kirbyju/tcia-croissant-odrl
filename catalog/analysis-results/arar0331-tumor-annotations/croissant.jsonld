@@ -1,0 +1,1005 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.25737/H65S-8F58",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "Annotations for Radiation Therapy, Amifostine, and Chemotherapy in Treating Young Patients With Newly Diagnosed Nasopharyngeal Cancer Collection",
+  "alternateName": "ARAR0331-Tumor-Annotations",
+  "description": "This dataset contains image annotations derived from the NCI Clinical Trial \" Radiation Therapy, Amifostine, and Chemotherapy in Treating Young Patients With Newly Diagnosed Nasopharyngeal Cancer (ARAR0331) \u201d. This dataset was generated as part of an NCI project to augment TCIA datasets with annotations that will improve their value for cancer researchers and AI developers. Annotation Protocol For each patient, all scans were reviewed to identify and annotate the clinically relevant time points and sequences/series. Scans were initially annotated by an international team of radiologists holding MBBS degrees or higher, which were then reviewed by US-based board-certified radiologists to ensure accuracy. In a typical patient all available time points were annotated. The following annotation rules were followed: PERCIST criteria was followed for PET imaging. Specifically, the lesions estimated to have the most elevated SUVmax were annotated. RECIST 1.1 was otherwise generally followed for MR and CT imaging. A maximum of 5 lesions were annotated per patient scan (timepoint); no more than 2 per organ. The same 5 lesions were annotated at each time point. Lymph nodes were annotated if >1.5 cm in short axis. Other lesions were annotated if >1 cm. Three-dimensional segmentations of lesions were created in the axial plane. If no axial plane was available, lesions were annotated in the coronal plane. MRIs were annotated using the T1-weighted axial post contrast sequence. Some lesions may cross multiple exams (ie. an MRI of the head and an MRI of the neck). The images portions on each exam were then annotated. If, however, the complete lesion was visualized on either a neck or head exam, then the other exam was not annotated to avoid redundancy. Lesions were labeled separately. The volume of each annotated lesion was calculated and reported in cubic centimeters [cc] in the Annotation Metadata CSV. A \u201cnegative\u201d annotation was created for any exam without findings. At each time point: A seed point (kernel) was created for each segmented structure. The seed points for each segmentation are provided in a separate DICOM RTSTRUCT file. SNOMED-CT \u201cAnatomic Region Sequence\u201d and \u201cSegmented Property Category Code Sequence\u201d and codes were inserted for all segmented structures. \u201cTracking ID\u201d and \u201cTracking UID\u201d tags were inserted for each segmented structure to enable longitudinal lesion tracking. Imaging time point codes were inserted to help identify each annotation in the context of the clinical trial assessment protocol. \u201cClinical Trial Time Point ID\u201d was used to encode time point type using one of the following strings as applicable: \u201cpre-dose\u201d or \u201cpost-chemotherapy\u201d. Content Item in \u201cAcquisition Context Sequence\u201d was added containing \"Time Point Type\" using Concept Code Sequence (0040,A168) selected from: (255235001, SCT, \u201cPre-dose\u201d) (262502001, SCT, \"Post-chemotherapy\") Important supplementary information and sample code A spreadsheet containing key details about the annotations is available in the Data Access section below.",
+  "url": "https://www.cancerimagingarchive.net/analysis-result/arar0331-tumor-annotations/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "citeAs": "Rozenfeld, M., Jordan, P. (2023). Annotations for Radiation Therapy, Amifostine, and Chemotherapy in Treating Young Patients With Newly Diagnosed Nasopharyngeal Cancer Collection (ARAR0331-Tumor-Annotations) (Version 2) [dataset]. The Cancer Imaging Archive. https://doi.org/10.25737/h65s-8f58",
+  "keywords": [
+    "ARAR0331-Tumor-Annotations",
+    "Analysis Result",
+    "Nasopharyngeal Cancer",
+    "Head",
+    "Human"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-46353",
+      "name": "ARAR0331_Tumor-Annotations-manifest_2026-04-21.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/ARAR0331_Tumor-Annotations-manifest_2026-04-21.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "ARAR0331 Annotations - Segmentations, Seed Points, and Negative Findings Assessments",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-04-21",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "46353"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "ARAR0331 Annotations - Segmentations, Seed Points, and Negative Findings Assessments"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "RTSTRUCT"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "37.08 MB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "NBIA Search"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://nbia.cancerimagingarchive.net/nbia-search/?CollectionCriteria=ARAR0331&ThirdPartyCriteria=YES"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/ARAR0331_Tumor-Annotations-manifest_2026-04-21-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-46355",
+      "name": "Metadata_Report_ARAR0331-2026-04-21.csv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Metadata_Report_ARAR0331-2026-04-21.csv",
+      "encodingFormat": [
+        "text/csv"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "ARAR0331 Annotation Metadata",
+      "contentSize": "1.08 MB",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-04-21",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "46355"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "ARAR0331 Annotation Metadata"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Classification",
+            "Measurement"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "CSV"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "1.08 MB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-46353",
+      "name": "ARAR0331 Annotations - Segmentations, Seed Points, and Negative Findings Assessments",
+      "description": "TCIA current download record 46353 for ARAR0331-Tumor-Annotations.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-46353/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/download_metadata",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46353/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-46353/download_id": "46353",
+          "download-46353/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/ARAR0331_Tumor-Annotations-manifest_2026-04-21.tcia",
+          "download-46353/search_url": "https://nbia.cancerimagingarchive.net/nbia-search/?CollectionCriteria=ARAR0331&ThirdPartyCriteria=YES",
+          "download-46353/file_object_id": "file-46353",
+          "download-46353/download_types": [],
+          "download-46353/data_types": [
+            "RTSTRUCT"
+          ],
+          "download-46353/file_types": [
+            "DICOM"
+          ],
+          "download-46353/download_artifact_role": "manifest",
+          "download-46353/access_mechanism": "TCIA Data Retriever",
+          "download-46353/downstream_access_system": "Imaging Data Commons (IDC)",
+          "download-46353/search_system": "NBIA Search",
+          "download-46353/access_level": "open",
+          "download-46353/license_label": "CC BY 4.0",
+          "download-46353/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-46353/subjects": 108,
+          "download-46353/studies": 594,
+          "download-46353/series": 2193,
+          "download-46353/images": 2193,
+          "download-46353/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/ARAR0331_Tumor-Annotations-manifest_2026-04-21-nbia-digest.xlsx",
+          "download-46353/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/arar0331-tumor-annotations/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-46355",
+      "name": "ARAR0331 Annotation Metadata",
+      "description": "TCIA current download record 46355 for ARAR0331-Tumor-Annotations.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-46355/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-46355/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46355/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46355/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46355/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46355/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46355/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46355/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46355/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46355/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46355/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46355/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-46355/download_id": "46355",
+          "download-46355/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Metadata_Report_ARAR0331-2026-04-21.csv",
+          "download-46355/file_object_id": "file-46355",
+          "download-46355/download_types": [],
+          "download-46355/data_types": [
+            "Classification",
+            "Measurement"
+          ],
+          "download-46355/file_types": [
+            "CSV"
+          ],
+          "download-46355/download_artifact_role": "data file",
+          "download-46355/access_mechanism": "direct download",
+          "download-46355/access_level": "open",
+          "download-46355/license_label": "CC BY 4.0",
+          "download-46355/license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/arar0331-tumor-annotations/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "isBasedOn": [
+    {
+      "@type": "Dataset",
+      "name": "Below is a list of the Collections used in these analyses: Source Data Type Download License Original ARAR0331 Images used to create Segmentations and Seed Points (DICOM, 11 GB) Download (Download requires NBIA Data Retriever ) NCTN/NCORP Data Archive License (Without Collaborative Agreement) Original ARAR0331 Images used to create Negative Assessment reports (DICOM, 20.5 GB) Download (Download requires NBIA Data Retriever ) NCTN/NCORP Data Archive License (Without Collaborative Agreement)",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "Below is a list of the Collections used in these analyses:\r\n<table><colgroup> <col /> <col /> <col /></colgroup>\r\n<tbody>\r\n<tr>\r\n<th>Source Data Type</th>\r\n<th>Download</th>\r\n<th>License</th>\r\n</tr>\r\n<tr>\r\n<td>Original <a href=\"https://doi.org/10.7937/WTEC-MN22\">ARAR0331</a> Images used to create Segmentations and Seed Points (DICOM, 11 GB)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"/wp-content/uploads/ARAR0331_SourceImages-SEGSandSeedpoints-manifest_11-13-2023.tcia\"><button><i></i> Download</button></a>\r\n\r\n(Download requires <a href=\"https://wiki.cancerimagingarchive.net/display/NBIA/Downloading+TCIA+Images\">NBIA Data Retriever</a>)\r\n\r\n</div></td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://nctn-data-archive.nci.nih.gov/sites/default/files/DUA/NCTN_NCORP_Data_Archive_DUA_CA_v2019-06-12.pdf?version=1&amp",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "modificationDate=1652964581655&amp",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "api=v2\">NCTN/NCORP Data Archive License (Without Collaborative Agreement)</a>\r\n\r\n</div></td>\r\n</tr>\r\n<tr>\r\n<td>Original <a href=\"https://doi.org/10.7937/WTEC-MN22\">ARAR0331</a> Images used to create Negative Assessment reports (DICOM, 20.5 GB)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"/wp-content/uploads/ARAR0331_SourceImages-NegativeAssessments-manifest_11-13-2023.tcia\"><button><i></i> Download</button></a>\r\n\r\n(Download requires <a href=\"https://wiki.cancerimagingarchive.net/display/NBIA/Downloading+TCIA+Images\">NBIA Data Retriever</a>)\r\n\r\n</div></td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://nctn-data-archive.nci.nih.gov/sites/default/files/DUA/NCTN_NCORP_Data_Archive_DUA_CA_v2019-06-12.pdf?version=1&amp",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "api=v2\">NCTN/NCORP Data Archive License (Without Collaborative Agreement)</a>\r\n\r\n</div></td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "DataDownload",
+      "@id": "source-image-access-46935",
+      "name": "ARAR0331_SourceImages_SEGSandSeedpoints-manifest_2026-04-21.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/ARAR0331_SourceImages_SEGSandSeedpoints-manifest_2026-04-21.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "TCIA NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:duty": {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:obtainConsent",
+                "name": "Obtain required access approval"
+              }
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+        }
+      ],
+      "license": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "dateModified": "2026-04-21",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source image access row",
+          "value": true
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "10.98 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "46935"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "controlled"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "MR",
+            "CT",
+            "PT"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/ARAR0331_SourceImages_SEGSandSeedpoints-manifest_2026-04-21-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA subjects",
+          "value": "108"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA studies",
+          "value": "374"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA series",
+          "value": "389"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA images",
+          "value": "26882"
+        }
+      ]
+    },
+    {
+      "@type": "DataDownload",
+      "@id": "source-image-access-46937",
+      "name": "ARAR0331_SourceImages_NegativeAssessments-manifest_2026-04-21.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/ARAR0331_SourceImages_NegativeAssessments-manifest_2026-04-21.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "TCIA NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:duty": {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:obtainConsent",
+                "name": "Obtain required access approval"
+              }
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+        }
+      ],
+      "license": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "dateModified": "2026-04-21",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source image access row",
+          "value": true
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "20.49 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "46937"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "controlled"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "CT",
+            "MR",
+            "PT"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/ARAR0331_SourceImages_NegativeAssessments-manifest_2026-04-21-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA subjects",
+          "value": "105"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA studies",
+          "value": "238"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA series",
+          "value": "351"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA images",
+          "value": "38862"
+        }
+      ]
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.25737/H65S-8F58"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "ARAR0331-Tumor-Annotations"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Analysis Result"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.25737/H65S-8F58"
+    }
+  ],
+  "dateModified": "2026-04-21",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, K., Vendt, B., Smith, K., Freymann, J., Kirby, J., Koppel, P., Moore, S., Phillips, S., Maffitt, D., Pringle, M., Tarbox, L., & Prior, F. (2013). The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public Information Repository . In Journal of Digital Imaging (Vol. 26, Issue 6, pp. 1045\u20131057). Springer Science and Business Media LLC. https://doi.org/10.1007/s10278-013-9622-7",
+      "identifier": "10.1007/s10278-013-9622-7",
+      "url": "https://doi.org/10.1007/s10278-013-9622-7"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "open"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Open (Creative Commons)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "108"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: NCI Trials; related_analysis_results: ACRIN-6685-TUMOR-ANNOTATIONS; AHEP0731-TUMOR-ANNOTATIONS; S0819-TUMOR-ANNOTATIONS; A091105-TUMOR-ANNOTATIONS; ARAR0331-TUMOR-ANNOTATIONS; EAY131-TUMOR-ANNOTATIONS"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA downstream access systems",
+      "value": [
+        "Imaging Data Commons (IDC)"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA search systems",
+      "value": [
+        "NBIA Search"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source collections",
+      "value": [
+        "Below is a list of the Collections used in these analyses: Source Data Type Download License Original ARAR0331 Images used to create Segmentations and Seed Points (DICOM, 11 GB) Download (Download requires NBIA Data Retriever ) NCTN/NCORP Data Archive License (Without Collaborative Agreement) Original ARAR0331 Images used to create Negative Assessment reports (DICOM, 20.5 GB) Download (Download requires NBIA Data Retriever ) NCTN/NCORP Data Archive License (Without Collaborative Agreement)",
+        "Below is a list of the Collections used in these analyses:\r\n<table><colgroup> <col /> <col /> <col /></colgroup>\r\n<tbody>\r\n<tr>\r\n<th>Source Data Type</th>\r\n<th>Download</th>\r\n<th>License</th>\r\n</tr>\r\n<tr>\r\n<td>Original <a href=\"https://doi.org/10.7937/WTEC-MN22\">ARAR0331</a> Images used to create Segmentations and Seed Points (DICOM, 11 GB)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"/wp-content/uploads/ARAR0331_SourceImages-SEGSandSeedpoints-manifest_11-13-2023.tcia\"><button><i></i> Download</button></a>\r\n\r\n(Download requires <a href=\"https://wiki.cancerimagingarchive.net/display/NBIA/Downloading+TCIA+Images\">NBIA Data Retriever</a>)\r\n\r\n</div></td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://nctn-data-archive.nci.nih.gov/sites/default/files/DUA/NCTN_NCORP_Data_Archive_DUA_CA_v2019-06-12.pdf?version=1&amp",
+        "modificationDate=1652964581655&amp",
+        "api=v2\">NCTN/NCORP Data Archive License (Without Collaborative Agreement)</a>\r\n\r\n</div></td>\r\n</tr>\r\n<tr>\r\n<td>Original <a href=\"https://doi.org/10.7937/WTEC-MN22\">ARAR0331</a> Images used to create Negative Assessment reports (DICOM, 20.5 GB)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"/wp-content/uploads/ARAR0331_SourceImages-NegativeAssessments-manifest_11-13-2023.tcia\"><button><i></i> Download</button></a>\r\n\r\n(Download requires <a href=\"https://wiki.cancerimagingarchive.net/display/NBIA/Downloading+TCIA+Images\">NBIA Data Retriever</a>)\r\n\r\n</div></td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://nctn-data-archive.nci.nih.gov/sites/default/files/DUA/NCTN_NCORP_Data_Archive_DUA_CA_v2019-06-12.pdf?version=1&amp",
+        "api=v2\">NCTN/NCORP Data Archive License (Without Collaborative Agreement)</a>\r\n\r\n</div></td>\r\n</tr>\r\n</tbody>\r\n</table>"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source image access levels",
+      "value": [
+        "controlled"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source image licenses",
+      "value": [
+        "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/arar0331-tumor-annotations/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "ARAR0331-Tumor-Annotations Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/arar0331-tumor-annotations/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/analysis-result/arar0331-tumor-annotations/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/arar0331-tumor-annotations/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/analysis-result/arar0331-tumor-annotations/"
+          }
+        ]
+      }
+    }
+  ]
+}

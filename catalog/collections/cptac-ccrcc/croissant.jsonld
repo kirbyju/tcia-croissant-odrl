@@ -1,0 +1,1302 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/k9/tcia.2018.oblamn27",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "The Clinical Proteomic Tumor Analysis Consortium Clear Cell Renal Cell Carcinoma Collection",
+  "alternateName": "CPTAC-CCRCC",
+  "description": "This collection contains subjects from the National Cancer Institute\u2019s Clinical Proteomic Tumor Analysis Consortium Clear Cell Renal Cell Carcinoma (CPTAC-CCRCC) cohort. CPTAC is a national effort to accelerate the understanding of the molecular basis of cancer through the application of large-scale proteome and genome analysis, or proteogenomics. Radiology and pathology images from CPTAC patients are being collected and made publicly available by The Cancer Imaging Archive to enable researchers to investigate cancer phenotypes which may correlate to corresponding proteomic, genomic and clinical data. Imaging from each cancer type will be contained in its own TCIA Collection, with the collection name \"CPTAC- cancertype \". Radiology imaging is collected from standard of care imaging performed on patients immediately before the pathological diagnosis, and from follow-up scans where available. For this reason the radiology image data sets are heterogeneous in terms of scanner modalities, manufacturers and acquisition protocols. Pathology imaging is collected as part of the CPTAC qualification workflow. All CPTAC cohorts are released as either a single combined cohort, or split into Discovery and Confirmatory where applicable. There are two main types of proteomic studies: discovery proteomics and targeted proteomics. The term \"discovery proteomics\" is in reference to \"untargeted\" identification and quantification of a maximal number of proteins in a biological or clinical sample. The term \u201ctargeted proteomics\u201d refers to quantitative measurements on a defined subset of total proteins in a biological or clinical sample, often following the completion of discovery proteomics studies to confirm interesting targets selected. Commonly used proteomic technologies and platforms are different types of mass spectrometry and protein microarrays depending on the needs, throughput and sample input requirement of an analysis, with further development on nanotechnologies and automation in the pipeline in order to improve the detection of low abundance proteins, increase throughput, and selectively reach a target protein in vivo . Once the protein targets of interest are identified, high-throughput targeted assays are developed for confirmatory studies: tests to affirm that the initial tests were accurate. A summary of CPTAC imaging efforts can be found on the CPTAC Imaging Proteomics page. CPTAC Imaging Special Interest Group You can join the CPTAC Imaging Special Interest Group to be notified of webinars & data releases, collaborate on common data wrangling tasks and seek out partners to explore research hypotheses! Artifacts from previous webinars such as slide decks and video recordings can be found on the CPTAC SIG Webinars page. On February 4, 2020 Dr. David Clarke presented the consortium's proteogenomic analyses of the CPTAC-CCRCC discovery cohort. This deep dive into the CCRCC genomic and proteomic datasets will help researchers better understand how these can be correlated with features derived from the imaging data. ( Download the slides )",
+  "url": "https://www.cancerimagingarchive.net/collection/cptac-ccrcc/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "citeAs": "National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC). (2018). The Clinical Proteomic Tumor Analysis Consortium Clear Cell Renal Cell Carcinoma Collection (CPTAC-CCRCC) (Version 14) [dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/k9/tcia.2018.oblamn27",
+  "keywords": [
+    "CPTAC-CCRCC",
+    "Collection",
+    "CT",
+    "MR",
+    "Clear Cell Carcinoma",
+    "Kidney",
+    "Human"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-44431",
+      "name": "TCIA-CPTAC-CCRCC_v11_20230818.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/TCIA-CPTAC-CCRCC_v11_20230818.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Radiology Images",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "44431"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Radiology Images"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Radiology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "CT",
+            "MR"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "56.58 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://portal.imaging.datacommons.cancer.gov/explore?shared_cart=TCIA-CPTAC-CCRCC_v11_20230818"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/TCIA-CPTAC-CCRCC_v11_20230818-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-44433",
+      "name": "package",
+      "contentUrl": "https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjU4NCIsInBhc3Njb2RlIjoiMTczZGYwYjBmMTI1Y2IxOTY0MmU2NmIyOGIzYzdlMjkwMmJjNWU1MiIsInBhY2thZ2VfaWQiOiI1ODQiLCJlbWFpbCI6ImhlbHBAY2FuY2VyaW1hZ2luZ2FyY2hpdmUubmV0In0=",
+      "encodingFormat": [
+        "image/tiff"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Tissue Slide Images",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "44433"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Tissue Slide Images"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Pathology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Whole Slide Image"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "SVS"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "transfer package"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "190 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "PathDB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://pathdb.cancerimagingarchive.net/eaglescope/dist/?configurl=%2Fsystem%2Ffiles%2Fcollectionmetadata%2F202407%2Fcptac_metadata_07-09-2024.json&filterState=%5B%7B%22id%22%3A%22Tumor%22%2C%22title%22%3A%22Tumor%22%2C%22field%22%3A%22Tumor%22%2C%22operation%22%3A%22eq%22%2C%22values%22%3A%22CCRCC%22%7D%5D"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-48677",
+      "name": "CPTAC-RareKidney_v14_20250707.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/CPTAC-RareKidney_v14_20250707.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "non-CCRCC / Rare Kidney Tumor Radiology Images",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2025-07-07",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "48677"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "non-CCRCC / Rare Kidney Tumor Radiology Images"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Radiology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "MR",
+            "CT"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "6.64 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://portal.imaging.datacommons.cancer.gov/explore/?shared_cart=CPTAC-RareKidney_v14_20250707"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/CPTAC-RareKidney_v14_20250707-nbia-digest-1.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-48675",
+      "name": "package",
+      "contentUrl": "https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6Ijg5OSIsInBhc3Njb2RlIjoiOTQyYjE0OWUzNzIyNTczNjRiYzU4ODA3OTdmZjc5MGM3NWVjYTU0YSIsInBhY2thZ2VfaWQiOiI4OTkiLCJlbWFpbCI6ImhlbHBAY2FuY2VyaW1hZ2luZ2FyY2hpdmUubmV0In0=",
+      "encodingFormat": [
+        "image/tiff"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "non-CCRCC / Rare Kidney Tumor Tissue Slide Images",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2024-05-10",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "48675"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "non-CCRCC / Rare Kidney Tumor Tissue Slide Images"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Pathology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Whole Slide Image"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "SVS"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "transfer package"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "27 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "PathDB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://pathdb.cancerimagingarchive.net/eaglescope/dist/?configurl=%2Fsystem%2Ffiles%2Fcollectionmetadata%2F202407%2Fcptac_metadata_07-09-2024.json&filterState=%5B%7B%22id%22%3A%22Tumor%22%2C%22title%22%3A%22Tumor%22%2C%22field%22%3A%22Tumor%22%2C%22operation%22%3A%22eq%22%2C%22values%22%3A%22CCRCC%22%7D%2C%7B%22id%22%3A%22Disease_Type%22%2C%22title%22%3A%22Disease+Type%22%2C%22field%22%3A%22Disease_Type%22%2C%22operation%22%3A%22eq%22%2C%22values%22%3A%22Non-Clear+Cell+Renal+Cell+Carcinoma%22%7D%5D"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-44431",
+      "name": "Radiology Images",
+      "description": "TCIA current download record 44431 for CPTAC-CCRCC.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-44431/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/download_metadata",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44431/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-44431/download_id": "44431",
+          "download-44431/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/TCIA-CPTAC-CCRCC_v11_20230818.tcia",
+          "download-44431/search_url": "https://portal.imaging.datacommons.cancer.gov/explore?shared_cart=TCIA-CPTAC-CCRCC_v11_20230818",
+          "download-44431/file_object_id": "file-44431",
+          "download-44431/download_types": [
+            "Radiology Images"
+          ],
+          "download-44431/data_types": [
+            "CT",
+            "MR"
+          ],
+          "download-44431/file_types": [
+            "DICOM"
+          ],
+          "download-44431/download_artifact_role": "manifest",
+          "download-44431/access_mechanism": "TCIA Data Retriever",
+          "download-44431/downstream_access_system": "Imaging Data Commons (IDC)",
+          "download-44431/search_system": "Imaging Data Commons (IDC)",
+          "download-44431/access_level": "open",
+          "download-44431/license_label": "CC BY 4.0",
+          "download-44431/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-44431/subjects": 65,
+          "download-44431/studies": 85,
+          "download-44431/series": 727,
+          "download-44431/images": 99098,
+          "download-44431/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/TCIA-CPTAC-CCRCC_v11_20230818-nbia-digest.xlsx",
+          "download-44431/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-ccrcc/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-44433",
+      "name": "Tissue Slide Images",
+      "description": "TCIA current download record 44433 for CPTAC-CCRCC.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-44433/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44433/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-44433/download_id": "44433",
+          "download-44433/download_url": "https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjU4NCIsInBhc3Njb2RlIjoiMTczZGYwYjBmMTI1Y2IxOTY0MmU2NmIyOGIzYzdlMjkwMmJjNWU1MiIsInBhY2thZ2VfaWQiOiI1ODQiLCJlbWFpbCI6ImhlbHBAY2FuY2VyaW1hZ2luZ2FyY2hpdmUubmV0In0=",
+          "download-44433/search_url": "https://pathdb.cancerimagingarchive.net/eaglescope/dist/?configurl=%2Fsystem%2Ffiles%2Fcollectionmetadata%2F202407%2Fcptac_metadata_07-09-2024.json&filterState=%5B%7B%22id%22%3A%22Tumor%22%2C%22title%22%3A%22Tumor%22%2C%22field%22%3A%22Tumor%22%2C%22operation%22%3A%22eq%22%2C%22values%22%3A%22CCRCC%22%7D%5D",
+          "download-44433/file_object_id": "file-44433",
+          "download-44433/download_types": [
+            "Pathology Images"
+          ],
+          "download-44433/data_types": [
+            "Whole Slide Image"
+          ],
+          "download-44433/file_types": [
+            "SVS"
+          ],
+          "download-44433/download_artifact_role": "transfer package",
+          "download-44433/access_mechanism": "Aspera",
+          "download-44433/downstream_access_system": "Aspera",
+          "download-44433/search_system": "PathDB",
+          "download-44433/access_level": "open",
+          "download-44433/license_label": "CC BY 4.0",
+          "download-44433/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-44433/subjects": 222,
+          "download-44433/images": 783,
+          "download-44433/download_requirements": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-ccrcc/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-48677",
+      "name": "non-CCRCC / Rare Kidney Tumor Radiology Images",
+      "description": "TCIA current download record 48677 for CPTAC-CCRCC.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-48677/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/download_metadata",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48677/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-48677/download_id": "48677",
+          "download-48677/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/CPTAC-RareKidney_v14_20250707.tcia",
+          "download-48677/search_url": "https://portal.imaging.datacommons.cancer.gov/explore/?shared_cart=CPTAC-RareKidney_v14_20250707",
+          "download-48677/file_object_id": "file-48677",
+          "download-48677/download_types": [
+            "Radiology Images"
+          ],
+          "download-48677/data_types": [
+            "MR",
+            "CT"
+          ],
+          "download-48677/file_types": [
+            "DICOM"
+          ],
+          "download-48677/download_artifact_role": "manifest",
+          "download-48677/access_mechanism": "TCIA Data Retriever",
+          "download-48677/downstream_access_system": "Imaging Data Commons (IDC)",
+          "download-48677/search_system": "Imaging Data Commons (IDC)",
+          "download-48677/access_level": "open",
+          "download-48677/license_label": "CC BY 4.0",
+          "download-48677/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-48677/subjects": 6,
+          "download-48677/studies": 12,
+          "download-48677/series": 139,
+          "download-48677/images": 14261,
+          "download-48677/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/CPTAC-RareKidney_v14_20250707-nbia-digest-1.xlsx",
+          "download-48677/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-ccrcc/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-48675",
+      "name": "non-CCRCC / Rare Kidney Tumor Tissue Slide Images",
+      "description": "TCIA current download record 48675 for CPTAC-CCRCC.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-48675/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48675/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-48675/download_id": "48675",
+          "download-48675/download_url": "https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6Ijg5OSIsInBhc3Njb2RlIjoiOTQyYjE0OWUzNzIyNTczNjRiYzU4ODA3OTdmZjc5MGM3NWVjYTU0YSIsInBhY2thZ2VfaWQiOiI4OTkiLCJlbWFpbCI6ImhlbHBAY2FuY2VyaW1hZ2luZ2FyY2hpdmUubmV0In0=",
+          "download-48675/search_url": "https://pathdb.cancerimagingarchive.net/eaglescope/dist/?configurl=%2Fsystem%2Ffiles%2Fcollectionmetadata%2F202407%2Fcptac_metadata_07-09-2024.json&filterState=%5B%7B%22id%22%3A%22Tumor%22%2C%22title%22%3A%22Tumor%22%2C%22field%22%3A%22Tumor%22%2C%22operation%22%3A%22eq%22%2C%22values%22%3A%22CCRCC%22%7D%2C%7B%22id%22%3A%22Disease_Type%22%2C%22title%22%3A%22Disease+Type%22%2C%22field%22%3A%22Disease_Type%22%2C%22operation%22%3A%22eq%22%2C%22values%22%3A%22Non-Clear+Cell+Renal+Cell+Carcinoma%22%7D%5D",
+          "download-48675/file_object_id": "file-48675",
+          "download-48675/download_types": [
+            "Pathology Images"
+          ],
+          "download-48675/data_types": [
+            "Whole Slide Image"
+          ],
+          "download-48675/file_types": [
+            "SVS"
+          ],
+          "download-48675/download_artifact_role": "transfer package",
+          "download-48675/access_mechanism": "Aspera",
+          "download-48675/downstream_access_system": "Aspera",
+          "download-48675/search_system": "PathDB",
+          "download-48675/access_level": "open",
+          "download-48675/license_label": "CC BY 4.0",
+          "download-48675/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-48675/subjects": 39,
+          "download-48675/images": 128,
+          "download-48675/download_requirements": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-ccrcc/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/k9/tcia.2018.oblamn27"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "CPTAC-CCRCC"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Collection"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/k9/tcia.2018.oblamn27"
+    }
+  ],
+  "dateModified": "2025-07-07",
+  "datePublished": "2018-02-14",
+  "version": "14",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "The CPTAC program requests that publications using data from this program include the following statement: \u201c Data used in this publication were generated by the National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC) .\u201d"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Li, Y., Lih, T.-S.M., Dhanasekaran, S.M., Mannan, R., Chen, L., Cieslik, M., Wu, Y., Lu, R.J.-H., Clark, D.J., Ko\u0142odziejczak, I., Hong, R., Chen, S., Zhao, Y., Chugh, S., Caravan, W., Naser Al Deen, N., Hosseini, N., Newton, C.J., Krug, K., Xu, Y., Cho, K.-C., Hu, Y., Zhang, Y., Kumar-Sinha, C., Ma, W., Calinawan, A., Wyczalkowski, M.A., Wendl, M.C., Wang, Y., Guo, S., Zhang, C., Le, A., Dagar, A., Hopkins, A., Cho, H., Leprevost, F. da V., Jing, X., Teo, G.C., Liu, W., Reimers, M.A., Pachynski, R., Lazar, A.J., Chinnaiyan, A.M., Van Tine, B.A., Zhang, B., Rodland, K.D., Getz, G., Mani, D.R., Wang, P., Chen, F., Hostetter, G., Thiagarajan, M., Linehan, W.M., Feny\u00f6, D., Jewell, S.D., Omenn, G.S., Mehra, R., Wiznerowicz, M., Robles, A.I., Mesri, M., Hiltke, T., An, E., Rodriguez, H., Chan, D.W., Ricketts, C.J., Nesvizhskii, A.I., Zhang, H., Ding, L., Francis, A., Paulovich, A.G., Antczak, A., Green, A., Colaprico, A., Hakimi, A., Pruetz, B., Hindenach, B., Yadav, B.K., Reva, B., Fevrier-Sullivan, B., Druker, B.J., Szczylik, C., Goldthwaite, C.A., Jr., Birger, C., Jones, C.D., Rohrer, D.C., Tansil, D., Chesla, D., Heiman, D., Duffy, E., Schadt, E.E., Petralia, F., Bromi\u0144ski, G., Quiroga-Garza, G.M., Wilson, G.D., Li, G.X., Zhao, G., Hsiao, Y., Hsieh, J., Lubi\u0144ski, J., Bavarva, J., Huang, J., Hafron, J., Eschbacher, J., Hon, J., Francis, J., Freymann, J., Vo, J., Wang, J., Kirby, J., Zaalishvili, K., Ketchum, K.A., Hoadley, K.A., Um, K.S., Qi, L., Domagalski, M.J., Tobin, M., Dyer, M., Anurag, M., Borucki, M., Gillette, M.A., Birrer, M.J., Ittmann, M.M., Roehrl, M.H., Schnaubelt, M., Smith, M., Fam, M., Roche, N., Vatanian, N., Maunganidze, N., Potapova, O., Paklina, O.V., VanderKolk, P., Castro, P., Kurzawa, P., Hariharan, P., Li, Q., Li, Q.K., Dhir, R., Thangudu, R.R., Montgomery, R., Smith, R.D., Mareedu, S., Payne, S.H., Cerda, S., Cottingham, S., Haynes, S., Satpathy, S., Richey, S., Singh, S., Tsang, S.X., Cai, S., Cao, S., Gabriel, S., Carr, S.A., Liu, T., Bauer, T., Le, T., Chen, X.S., Zhang, X., Shutack, Y. and Zhang, Z. (2023) \u201cHistopathologic and proteogenomic heterogeneity reveals features of clear cell renal cell carcinoma aggressiveness,\u201d Cancer Cell, 41(1), pp. 139-163.e17. Available at: PMID: 36563681 DOI: https://doi.org/10.1016/j.ccell.2022.12.001 .",
+      "identifier": "10.1016/j.ccell.2022.12.001",
+      "url": "https://doi.org/10.1016/j.ccell.2022.12.001"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, D.J., Dhanasekaran, S.M., Petralia, F., Pan, J., Song, X., Hu, Y., da Veiga Leprevost, F., Reva, B., Lih, T.-S.M., Chang, H.-Y., Ma, W., Huang, C., Ricketts, C.J., Chen, L., Krek, A., Li, Y., Rykunov, D., Li, Q.K., Chen, L.S., Ozbek, U., Vasaikar, S., Wu, Y., Yoo, S., Chowdhury, S., Wyczalkowski, M.A., Ji, J., Schnaubelt, M., Kong, A., Sethuraman, S., Avtonomov, D.M., Ao, M., Colaprico, A., Cao, S., Cho, K.-C., Kalayci, S., Ma, S., Liu, W., Ruggles, K., Calinawan, A., G\u00fcm\u00fc\u015f, Z.H., Geiszler, D., Kawaler, E., Teo, G.C., Wen, B., Zhang, Y., Keegan, S., Li, K., Chen, F., Edwards, N., Pierorazio, P.M., Chen, X.S., Pavlovich, C.P., Hakimi, A.A., Brominski, G., Hsieh, J.J., Antczak, A., Omelchenko, T., Lubinski, J., Wiznerowicz, M., Linehan, W.M., Kinsinger, C.R., Thiagarajan, M., Boja, E.S., Mesri, M., Hiltke, T., Robles, A.I., Rodriguez, H., Qian, J., Feny\u00f6, D., Zhang, B., Ding, L., Schadt, E., Chinnaiyan, A.M., Zhang, Z., Omenn, G.S., Cieslik, M., Chan, D.W., Nesvizhskii, A.I., Wang, P., Zhang, H., Hashimi, A.S., Pico, A.R., Karpova, A., Charamut, A., Paulovich, A.G., Perou, A.M., Malovannaya, A., Marrero-Oliveras, A., Agarwal, A., Hindenach, B., Pruetz, B., Kim, B.-J., Druker, B.J., Newton, C.J., Birger, C., Jones, C.D., Tognon, C., Mani, D.R., Valley, D.R., Rohrer, D.C., Zhou, D.C., Tansil, D., Chesla, D., Heiman, D., Wheeler, D., Tan, D., Chan, D., Demir, E., Malc, E., Modugno, F., Getz, G., Hostetter, G., Wilson, G.D., Hart, G.W., Zhu, H., Liu, H., Culpepper, H., Sun, H., Zhou, H., Day, J., Suh, J., Huang, J., McDermott, J., Whiteaker, J.R., Tyner, J.W., Eschbacher, J., Chen, J., McGee, J., Zhu, J., Ketchum, K.A., Rodland, K.D., Clauser, K., Robinson, K., Krug, K., Hoadley, K.A., Um, K.S., Elburn, K., Holloway, K., Wang, L.-B., Blumenberg, L., Hannick, L., Qi, L., Sokoll, L.J., Cornwell, M., Loriaux, M., Domagalski, M.J., Gritsenko, M.A., Anderson, M., Monroe, M.E., Ellis, M.J., Dyer, M., Anurag, M., Burke, M.C., Borucki, M., Gillette, M.A., Birrer, M.J., Lewis, M., Ittmann, M.M., Smith, M., Vernon, M., Chaikin, M., Chheda, M.G., Khan, M., Roche, N., Edwards, N.J., Vatanian, N., Tignor, N., Beckmann, N., Grady, P., Castro, P., Piehowski, P., McGarvey, P.B., Mieczkowski, P., Hariharan, P., Gao, Q., Dhir, R., Kothadia, R.B., Thangudu, R.R., Montgomery, R., Jayasinghe, R.G., Smith, R.D., Edwards, R., Zelt, R., Bremner, R., Liu, R., Hong, R., Mareedu, S., Payne, S.H., Cottingham, S., Markey, S.P., Jewell, S.D., Patel, S., Satpathy, S., Richey, S., Davies, S.R., Cai, S., Boca, S.M., Patil, S., Sengupta, S., Carter, S., Gabriel, S., Thomas, S.N., De Young, S., Stein, S.E., Carr, S.A., Foltz, S.M., Hilsenbeck, S., Krubit, T., Liu, T., Skelly, T., Westbrook, T., Borate, U., Velvulou, U., Petyuk, V.A., Bocik, W.E., Chen, X., Shi, Y., Geffen, Y., Lu, Y., Wang, Y., Maruvka, Y., Li, Z., Shi, Z. and Tu, Z. (2019) \u201cIntegrated Proteogenomic Characterization of Clear Cell Renal Cell Carcinoma,\u201d Cell, 179(4), pp. 964-983.e31. Available at: PMID: 31675502 DOI: https://doi.org/10.1016/j.cell.2019.10.007 .",
+      "identifier": "10.1016/j.cell.2019.10.007",
+      "url": "https://doi.org/10.1016/j.cell.2019.10.007"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Li, G.X., Chen, L., Hsiao, Y., Mannan, R., Zhang, Y., Luo, J., Petralia, F., Cho, H., Hosseini, N., Leprevost, F. da V., Calinawan, A., Li, Y., Anand, S., Dagar, A., Geffen, Y., Kumar-Sinha, C., Chugh, S., Le, A., Ponce, S., Guo, S., Zhang, C., Schnaubelt, M., Al Deen, N.N., Chen, F., Caravan, W., Houston, A., Hopkins, A., Newton, C.J., Wang, X., Polasky, D.A., Haynes, S., Yu, F., Jing, X., Chen, S., Robles, A.I., Mesri, M., Thiagarajan, M., An, E., Getz, G.A., Linehan, W.M., Hostetter, G., Jewell, S.D., Chan, D.W., Wang, P., Omenn, G.S., Mehra, R., Ricketts, C.J., Ding, L., Chinnaiyan, A.M., Cieslik, M.P., Dhanasekaran, S.M., Zhang, H., Nesvizhskii, A.I., Lazar, A.J., Paulovich, A.G., Antczak, A., Green, A., Ma\u2019ayan, A., Pruetz, B., Zhang, B., Reva, B., Druker, B.J., Goldthwaite, C.A., Jr., Birger, C., Mani, D.R., Chesla, D., Feny\u00f6, D., Schadt, E.E., Wilson, G., Ko\u0142odziejczak, I., John, I., Hafron, J., Vo, J., Zaalishvili, K., Ketchum, K.A., Rodland, K.D., Nyce, K., Wiznerowicz, M., Domagalski, M.J., Anurag, M., Borucki, M., Gillette, M.A., Birrer, M.J., Edwards, N.J., Vatanian, N., VanderKolk, P., McGarvey, P.B., Dhir, R., Thangudu, R.R., Crispen, R., Smith, R.D., Payne, S.H., Cottingham, S., Cai, S., Carr, S.A., Liu, T., Le, T., Ma, W., Zhang, X., Lu, Y., Shutack, Y. and Zhang, Z. (2024) \u201cComprehensive proteogenomic characterization of rare kidney tumors,\u201d Cell Reports Medicine, 5(5), p. 101547. Available at: PMID: 38703764 DOI: https://doi.org/10.1016/j.xcrm.2024.101547",
+      "identifier": "10.1016/j.xcrm.2024.101547",
+      "url": "https://doi.org/10.1016/j.xcrm.2024.101547"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, K., Vendt, B., Smith, K., Freymann, J., Kirby, J., Koppel, P., Moore, S., Phillips, S., Maffitt, D., Pringle, M., Tarbox, L., & Prior, F. (2013). The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public Information Repository . In Journal of Digital Imaging (Vol. 26, Issue 6, pp. 1045\u20131057). Springer Science and Business Media LLC. https://doi.org/10.1007/s10278-013-9622-7",
+      "identifier": "10.1007/s10278-013-9622-7",
+      "url": "https://doi.org/10.1007/s10278-013-9622-7"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "open"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Open (Creative Commons)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "262"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: CPTAC; related_collections: CPTAC-AML; CPTAC-BRCA; CPTAC-CCRCC; CPTAC-CM; CPTAC-COAD; CPTAC-GBM; CPTAC-HNSCC; CPTAC-LSCC; CPTAC-LUAD; CPTAC-OV; CPTAC-PDA; CPTAC-SAR; CPTAC-UCEC; CPTAC-STAD; related_analysis_results: CPTAC-HNSCC-TUMOR-ANNOTATIONS; CPTAC-UCEC-TUMOR-ANNOTATIONS; CPTAC-PDA-TUMOR-ANNOTATIONS; CPTAC-CCRCC-TUMOR-ANNOTATIONS; CPTAC-GLIOBLASTOMA-CODEX"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA downstream access systems",
+      "value": [
+        "Imaging Data Commons (IDC)",
+        "Aspera"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA search systems",
+      "value": [
+        "Imaging Data Commons (IDC)",
+        "PathDB"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA external resources",
+      "value": [
+        "Clinical",
+        "Genomics",
+        "Proteomics"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has external clinical resource",
+      "value": true
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has TCIA clinical download",
+      "value": false
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-ccrcc/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "CPTAC-CCRCC Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-ccrcc/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/collection/cptac-ccrcc/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-ccrcc/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/collection/cptac-ccrcc/"
+          }
+        ]
+      }
+    }
+  ]
+}

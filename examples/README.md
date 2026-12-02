@@ -77,3 +77,10 @@ python3 scripts/validate_croissant.py examples --report /tmp/croissant-validatio
 Use `--require-stock-reader` when whole-file interoperability with the pinned
 reader is a publication gate. Without that flag, the JSON report still records
 every stock-reader failure or wrong-root result separately.
+
+
+The catalog-publication update also preserves the URL filename and extension in
+`FileObject.name`. Human download labels remain in RecordSet names, descriptions
+and `TCIA download title`. For instance, a `Patient Mapping` access row can save
+as `Pseudo-PHI-DICOM-Dataset-patid_crosswalk-1-1-1.csv` without changing the
+WordPress title. These refreshed examples use the same mapping as the catalog.

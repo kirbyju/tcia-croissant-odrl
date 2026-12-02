@@ -1,0 +1,1114 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/TCIA.2018.ow6ce3ml",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "DICOM-SEG Conversions for TCGA-LGG and TCGA-GBM Segmentation Datasets",
+  "alternateName": "DICOM-Glioma-SEG",
+  "description": "This dataset contains DICOM-SEG (DSO) conversions of the Segmentation Labels and Radiomic Features for the Pre-operative Scans of the TCGA-LGG collection and Segmentation Labels and Radiomic Features for the Pre-operative Scans of the TCGA-GBM collection analysis datasets. The MR volumes and segmentations provided in the original segmentation datasets (T1 pre-contrast, T1 post-contrast, T2, FLAIR) are in NIfTI format, co-registered to an atlas space, and re-sampled to 1mm isotropic resolution. This dataset contains DICOM-SEG versions of the same segmentations, transformed back into the original patient resolutions and orientations found in the TCIA\u2019s TCGA-GBM and TCGA-LGG datasets. This allows users to extract features from MR sequences without introducing interpolation artifacts from isotropic resampling. The process for creating these DSO objects is as follows. Patient data from the original NIfTI datasets were registered and resampled from isotropic space to patient space and resolution using 3DSlicer\u2019s BRAINSFit module . The affine transformation files from these registrations are used to register and resample both the semi-automatic and automatic NIfTI segmentations into the spaces of each original MR DICOM dataset. These transformed NIfTI segmentations are then converted into DICOM-SEG datasets using the software package dcmqi . Because each MR sequence has a unique patient space and resolution, the resulting dataset contains four DSO segmentations for each original NIfTI segmentation. Included in this dataset are the converted DSO volumes, DSO metadata values used in the DSO conversion program dcmqi , and affine transformation files from isotropic space to the original patient space saved in ITK format. Original patient DICOM volumes are also available for download below. A key is provided that maps individual DSO objects to their corresponding DICOM Series UID, to facilitate easier data analysis.",
+  "url": "https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "citeAs": "Beers, A., Gerstner, E., Rosen, B., Clunie, D., Pieper, S., Fedorov, A., & Kalpathy-Cramer, J. (2018). DICOM-SEG Conversions for TCGA-LGG and TCGA-GBM Segmentation Datasets [Data set]. The Cancer Imaging Archive. https://doi.org/10.7937/TCIA.2018.ow6ce3ml",
+  "keywords": [
+    "DICOM-Glioma-SEG",
+    "Analysis Result",
+    "Glioblastoma",
+    "Low Grade Glioma",
+    "Brain",
+    "Human"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Mixed open and controlled access. Review each TCIA download row for its license, access mechanism, and controlled-access requirements.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-45837",
+      "name": "DICOM-GLIOMA-SEG_20240410.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/DICOM-GLIOMA-SEG_20240410.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "TCIA NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:duty": {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:obtainConsent",
+                "name": "Obtain required access approval"
+              }
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+        }
+      ],
+      "description": "Segmentations",
+      "license": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "dateModified": "2020-04-22",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "45837"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Segmentations"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "controlled"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "SEG"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "3.8 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "NBIA Search"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://nbia.cancerimagingarchive.net/nbia-search/?MinNumberOfStudiesCriteria=1&DateRange=04/10/2020-04/25/2020&CollectionCriteria=TCGA-LGG,TCGA-GBM&ThirdPartyCriteria=YES"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/DICOM-GLIOMA-SEG_20240410-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-45839",
+      "name": "TCGA_Segmentation-DCMQI-Metadata.zip",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/TCGA_Segmentation-DCMQI-Metadata.zip",
+      "encodingFormat": [
+        "application/zip"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "DCMQI Metadata",
+      "contentSize": "2.95 MB",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "45839"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "DCMQI Metadata"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "JSON",
+            "TXT",
+            "ZIP"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "2.95 MB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-45837",
+      "name": "Segmentations",
+      "description": "TCIA current download record 45837 for DICOM-Glioma-SEG.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-45837/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/download_metadata",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45837/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-45837/download_id": "45837",
+          "download-45837/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/DICOM-GLIOMA-SEG_20240410.tcia",
+          "download-45837/search_url": "https://nbia.cancerimagingarchive.net/nbia-search/?MinNumberOfStudiesCriteria=1&DateRange=04/10/2020-04/25/2020&CollectionCriteria=TCGA-LGG,TCGA-GBM&ThirdPartyCriteria=YES",
+          "download-45837/file_object_id": "file-45837",
+          "download-45837/download_types": [],
+          "download-45837/data_types": [
+            "SEG"
+          ],
+          "download-45837/file_types": [
+            "DICOM"
+          ],
+          "download-45837/download_artifact_role": "manifest",
+          "download-45837/access_mechanism": "TCIA Data Retriever",
+          "download-45837/search_system": "NBIA Search",
+          "download-45837/access_level": "controlled",
+          "download-45837/license_label": "NIH Controlled Data Access Policy",
+          "download-45837/license_url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "download-45837/subjects": 167,
+          "download-45837/studies": 168,
+          "download-45837/series": 1304,
+          "download-45837/images": 1304,
+          "download-45837/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/DICOM-GLIOMA-SEG_20240410-nbia-digest.xlsx",
+          "download-45837/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "TCIA NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:duty": {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:obtainConsent",
+                "name": "Obtain required access approval"
+              }
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/dicom-glioma-seg/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-45839",
+      "name": "DCMQI Metadata",
+      "description": "TCIA current download record 45839 for DICOM-Glioma-SEG.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-45839/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-45839/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45839/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45839/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45839/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45839/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45839/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45839/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45839/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45839/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45839/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45839/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-45839/subjects",
+          "dataType": "sc:Integer"
+        }
+      ],
+      "data": [
+        {
+          "download-45839/download_id": "45839",
+          "download-45839/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/TCGA_Segmentation-DCMQI-Metadata.zip",
+          "download-45839/file_object_id": "file-45839",
+          "download-45839/download_types": [],
+          "download-45839/data_types": [
+            "Other"
+          ],
+          "download-45839/file_types": [
+            "JSON",
+            "TXT",
+            "ZIP"
+          ],
+          "download-45839/download_artifact_role": "data file",
+          "download-45839/access_mechanism": "direct download",
+          "download-45839/access_level": "open",
+          "download-45839/license_label": "CC BY 4.0",
+          "download-45839/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-45839/subjects": 102
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/dicom-glioma-seg/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "isBasedOn": [
+    {
+      "@type": "Dataset",
+      "name": "Below is a list of the Collections used in these analyses: Some data in this collection contains images that could potentially be used to reconstruct a human face. To safeguard the privacy of participants, users must sign and submit a TCIA Restricted License Agreement to help@cancerimagingarchive.net before accessing the data. Data Type Download all or Query/Filter License Corresponding Original MR Images from TCGA-LGG images 65 subjects (DICOM, MR, 17 GB) Download Search (Download requires the NBIA Data Retriever and permission) TCIA Restricted Corresponding Original MR Images from TCGA-GBM images 102 subjects (DICOM, MR, 32 GB) Download Search (Download requires the NBIA Data Retriever and permission) TCIA Restricted",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "Below is a list of the Collections used in these analyses:\r\n\r\nSome data in this collection contains images that could potentially be used to reconstruct a human face. To safeguard the privacy of participants, users must sign and submit a <a href=\"https://wiki.cancerimagingarchive.net/download/attachments/4556915/TCIA%20Restricted%20License%2020220519.pdf?version=1&amp",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "modificationDate=1652964581655&amp",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "api=v2\">TCIA Restricted License Agreement</a> to <a href=\"mailto:help@cancerimagingarchive.net\">help@cancerimagingarchive.net</a> before accessing the data.\r\n<table><colgroup> <col /> <col /> <col /></colgroup>\r\n<tbody>\r\n<tr>\r\n<th>Data Type</th>\r\n<th>Download all or Query/Filter</th>\r\n<th>License</th>\r\n</tr>\r\n<tr>\r\n<td>Corresponding Original MR Images from <a href=\"https://cancerimagingarchive.net/collection/tcga-lgg/\" target=\"_blank\" rel=\"noopener\">TCGA-LGG</a> images 65 subjects (DICOM, MR, 17 GB)</td>\r\n<td>\r\n<div></div>\r\n<a href=\"/wp-content/uploads/doiJNLP-JAMS4RFq.tcia\"><button><i></i> Download</button></a>\r\n\r\n<a href=\"https://nbia.cancerimagingarchive.net/nbia-search/?ImageModalityCriteria=MR&amp",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "MinNumberOfStudiesCriteria=1&amp",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "PatientCriteria=TCGA-CS-4942,TCGA-CS-4944,TCGA-CS-5393,TCGA-CS-5396,TCGA-CS-5397,TCGA-CS-6186,TCGA-CS-6188,TCGA-CS-6665,TCGA-CS-6666,TCGA-CS-6668,TCGA-CS-6669,TCGA-DU-5851,TCGA-DU-5854,TCGA-DU-5855,TCGA-DU-5872,TCGA-DU-5874,TCGA-DU-6404,TCGA-DU-6542,TCGA-DU-7008,TCGA-DU-7010,TCGA-DU-7014,TCGA-DU-7015,TCGA-DU-7018,TCGA-DU-7019,TCGA-DU-7294,TCGA-DU-7298,TCGA-DU-7299,TCGA-DU-7300,TCGA-DU-7301,TCGA-DU-7302,TCGA-DU-7304,TCGA-DU-7306,TCGA-DU-7309,TCGA-DU-8162,TCGA-DU-8164,TCGA-DU-8166,TCGA-DU-8167,TCGA-DU-8168,TCGA-DU-A5TR,TCGA-DU-A5TS,TCGA-DU-A5TT,TCGA-DU-A5TU,TCGA-DU-A5TW,TCGA-DU-A5TY,TCGA-DU-A6S7,TCGA-DU-A6S8,TCGA-FG-5964,TCGA-FG-6689,TCGA-FG-6691,TCGA-FG-6692,TCGA-FG-7634,TCGA-FG-A4MT,TCGA-HT-7473,TCGA-HT-7602,TCGA-HT-7680,TCGA-HT-7686,TCGA-HT-7690,TCGA-HT-7694,TCGA-HT-7879,TCGA-HT-7884,TCGA-HT-8018,TCGA-HT-8111,TCGA-HT-8114,TCGA-HT-8563,TCGA-HT-A61A\"><button><i></i> Search</button></a>\r\n\r\n(Download requires the <a href=\"https://wiki.cancerimagingarchive.net/display/NBIA/Downloading+TCIA+Images\">NBIA Data Retriever</a> and permission)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://wiki.cancerimagingarchive.net/download/attachments/4556915/TCIA%20Restricted%20License%2020220519.pdf?version=1&amp",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "api=v2\">TCIA Restricted</a>\r\n\r\n</div></td>\r\n</tr>\r\n<tr>\r\n<td>Corresponding Original MR Images from\u00a0<a href=\"https://cancerimagingarchive.net/collection/tcga-gbm/\" target=\"_blank\" rel=\"noopener\">TCGA-GBM</a> images 102 subjects (DICOM, MR, 32 GB)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"/wp-content/uploads/doiJNLP-QoOaKUdn.tcia\"><button><i></i> Download</button></a>\r\n\r\n</div>\r\n<a href=\"https://nbia.cancerimagingarchive.net/nbia-search/?ImageModalityCriteria=MR&amp",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "PatientCriteria=TCGA-02-0006,TCGA-02-0009,TCGA-02-0011,TCGA-02-0027,TCGA-02-0033,TCGA-02-0034,TCGA-02-0037,TCGA-02-0046,TCGA-02-0047,TCGA-02-0054,TCGA-02-0059,TCGA-02-0064,TCGA-02-0068,TCGA-02-0069,TCGA-02-0070,TCGA-02-0075,TCGA-02-0085,TCGA-02-0086,TCGA-02-0087,TCGA-02-0102,TCGA-02-0106,TCGA-02-0116,TCGA-06-0119,TCGA-06-0122,TCGA-06-0130,TCGA-06-0137,TCGA-06-0138,TCGA-06-0139,TCGA-06-0142,TCGA-06-0145,TCGA-06-0149,TCGA-06-0154,TCGA-06-0158,TCGA-06-0162,TCGA-06-0164,TCGA-06-0176,TCGA-06-0177,TCGA-06-0179,TCGA-06-0182,TCGA-06-0184,TCGA-06-0185,TCGA-06-0187,TCGA-06-0188,TCGA-06-0190,TCGA-06-0192,TCGA-06-0238,TCGA-06-0240,TCGA-06-0644,TCGA-06-0646,TCGA-06-1084,TCGA-06-1802,TCGA-06-2570,TCGA-06-5408,TCGA-06-5413,TCGA-06-5417,TCGA-06-6389,TCGA-08-0355,TCGA-08-0356,TCGA-08-0359,TCGA-08-0360,TCGA-08-0385,TCGA-08-0389,TCGA-08-0390,TCGA-08-0392,TCGA-08-0509,TCGA-08-0512,TCGA-08-0520,TCGA-08-0522,TCGA-12-0616,TCGA-12-0776,TCGA-12-0829,TCGA-12-1094,TCGA-12-1098,TCGA-12-1598,TCGA-12-1601,TCGA-12-3650,TCGA-14-1456,TCGA-14-1794,TCGA-14-1825,TCGA-14-3477,TCGA-19-0963,TCGA-19-1789,TCGA-19-2624,TCGA-19-2631,TCGA-19-5951,TCGA-19-5954,TCGA-19-5958,TCGA-19-5960,TCGA-76-4932,TCGA-76-4934,TCGA-76-4935,TCGA-76-6191,TCGA-76-6193,TCGA-76-6280,TCGA-76-6282,TCGA-76-6285,TCGA-76-6656,TCGA-76-6657,TCGA-76-6661,TCGA-76-6662,TCGA-76-6663,TCGA-76-6664\"><button><i></i> Search</button></a>\r\n\r\n(Download requires the <a href=\"https://wiki.cancerimagingarchive.net/display/NBIA/Downloading+TCIA+Images\">NBIA Data Retriever</a> and permission)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://wiki.cancerimagingarchive.net/download/attachments/4556915/TCIA%20Restricted%20License%2020220519.pdf?version=1&amp",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "api=v2\">TCIA Restricted</a>\r\n\r\n</div></td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "DataDownload",
+      "@id": "source-image-access-45843",
+      "name": "GC_manifest_TCGA-LGG-doiJNLP-JAMS4RFq.csv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/GC_manifest_TCGA-LGG-doiJNLP-JAMS4RFq.csv",
+      "encodingFormat": [
+        "text/csv"
+      ],
+      "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "TCIA NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:duty": {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:obtainConsent",
+                "name": "Obtain required access approval"
+              }
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+        }
+      ],
+      "license": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source image access row",
+          "value": true
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "9.17 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "45843"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "controlled"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "MR"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "General Commons"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/doiJNLP-JAMS4RFq-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA subjects",
+          "value": "108"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA studies",
+          "value": "110"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA series",
+          "value": "432"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA images",
+          "value": "28295"
+        }
+      ]
+    },
+    {
+      "@type": "DataDownload",
+      "@id": "source-image-access-45845",
+      "name": "GC_manifest_TCGA-GBM-doiJNLP-QoOaKUdn.csv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/GC_manifest_TCGA-GBM-doiJNLP-QoOaKUdn.csv",
+      "encodingFormat": [
+        "text/csv"
+      ],
+      "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "TCIA NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:duty": {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:obtainConsent",
+                "name": "Obtain required access approval"
+              }
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+        }
+      ],
+      "license": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source image access row",
+          "value": true
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "6.48 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "45845"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "controlled"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "MR"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "General Commons"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/doiJNLP-QoOaKUdn-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA subjects",
+          "value": "135"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA studies",
+          "value": "137"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA series",
+          "value": "540"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA images",
+          "value": "27754"
+        }
+      ]
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/TCIA.2018.ow6ce3ml"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "DICOM-Glioma-SEG"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Analysis Result"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/TCIA.2018.ow6ce3ml"
+    }
+  ],
+  "dateModified": "2020-04-30",
+  "datePublished": "2018-11-20",
+  "version": "1",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Bakas, S., Akbari, H., Sotiras, A., Bilello, M., Rozycki, M., Kirby, J. S., Freymann, J. B., Farahani, K., & Davatzikos, C. (2017). Advancing The Cancer Genome Atlas glioma MRI collections with expert segmentation labels and radiomic features. Scientific Data, 4(1). https://doi.org/10.1038/sdata.2017.117 https://www.nature.com/articles/sdata2017117",
+      "identifier": "10.1038/sdata.2017.117",
+      "url": "https://doi.org/10.1038/sdata.2017.117"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, K., Vendt, B., Smith, K., Freymann, J., Kirby, J., Koppel, P., Moore, S., Phillips, S., Maffitt, D., Pringle, M., Tarbox, L., & Prior, F. (2013). The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public Information Repository . In Journal of Digital Imaging (Vol. 26, Issue 6, pp. 1045\u20131057). Springer Science and Business Media LLC. https://doi.org/10.1007/s10278-013-9622-7",
+      "identifier": "10.1007/s10278-013-9622-7",
+      "url": "https://doi.org/10.1007/s10278-013-9622-7"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "mixed"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Mixed open/controlled"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "167"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: Community; related_collections: 4D-LUNG; AAPM-RT-MAC; ADRENAL-ACC-KI67-SEG; AML-CYTOMORPHOLOGY_LMU; AML-CYTOMORPHOLOGY_MLL_HELMHOLTZ; ANTI-PD-1_LUNG; ANTI-PD-1_MELANOMA; B-MODE-AND-CEUS-LIVER; BONE-MARROW-CYTOMORPHOLOGY_MLL_HELMHOLTZ_FRAUNHOFER; BRAIN-TR-GAMMAKNIFE; BRAIN-TUMOR-PROGRESSION; BREAST-CANCER-SCREENING-DBT; BREAST-DIAGNOSIS; BREAST-MRI-NACT-PILOT; BURDENKO-GBM-PROGRESSION; C4KC-KITS; CBIS-DDSM; CC-RADIOMICS-PHANTOM; CC-RADIOMICS-PHANTOM-2; CC-RADIOMICS-PHANTOM-3; CC-TUMOR-HETEROGENEITY; CMMD; C-NMC-2019; COLORECTAL-LIVER-METASTASES; CRC_FFPE-CODEX_CELLNEIGHS; CT-LYMPH-NODES; CT-ORG; CT-PHANTOM4RADIOMICS; CTPRED-SUNITINIB-PANNET; CT-VS-PET-VENTILATION-IMAGING; DRO-TOOLKIT; DUKE-BREAST-CANCER-MRI; EXACT; HCC-TACE-SEG; HEAD-NECK-PET-CT; HEAD-NECK-RADIOMICS-HN1; HNSCC; HNSCC-3DCT-RT; HNSCC-MIF-MIHC-COMPARISON; IVYGAP; LCTSC; LDCT-AND-PROJECTION-DATA; LGG-1P19QDELETION; LIDC-IDRI; LUNG-FUSED-CT-PATHOLOGY; LUNG-PET-CT-DX; LUNGCT-DIAGNOSIS; MIMM_SBILAB; MOUSE-ASTROCYTOMA; MOUSE-MAMMARY; MRI-DIR; NAF-PROSTATE; NSCLC-RADIOGENOMICS; NSCLC-RADIOMICS; NSCLC-RADIOMICS-GENOMICS; NSCLC-RADIOMICS-INTEROBSERVER1; OPC-RADIOMICS; OSTEOSARCOMA-TUMOR-ASSESSMENT; PANCREAS-CT; PANCREATIC-CT-CBCT-SEG; PEDIATRIC-CT-SEG; PELVIC-REFERENCE-DATA; POST-NAT-BRCA; PROSTATE-FUSED-MRI-PATHOLOGY; PROSTATE-3T; PROSTATE-ANATOMICAL-EDGE-CASES; PROSTATE-DIAGNOSIS; PROSTATE-MRI; PROSTATE-MRI-US-BIOPSY; PROSTATEX; REMBRANDT; SLN-BREAST; SN-AM; SOFT-TISSUE-SARCOMA; SPIE-AAPM-LUNG-CT-CHALLENGE; STAGEII-COLORECTAL-CT; UCSF-PDGM; UPENN-GBM; VESTIBULAR-SCHWANNOMA-SEG; RHUH-GBM; CATCH; CDD-CESM; DLBCL-MORPHOLOGY; FDG-PET-CT-LESIONS; GAMMAKNIFE-HIPPOCAMPAL; GLIS-RT; HEALTHY-TOTAL-BODY-CTS; HER2-TUMOR-ROIS; HUNGARIAN-COLORECTAL-SCREENING; MENINGIOMA-SEG-CLASS; NADT-PROSTATE; OVARIAN-BEVACIZUMAB-RESPONSE; PCA_BX_3DPATHOLOGY; RADCURE; REMIND; VESTIBULAR-SCHWANNOMA-MC-RC; HE-VS-MPM; BREAST-LESIONS-USG; ADVANCED-MRI-BREAST-LESIONS; PRETREAT-METSTOBRAIN-MASKS; PTRC-HGSOC; CODEX-IMAGING-OF-HCC; Spine-Mets-CT-SEG; DFCI-BCH-BWH-PEDs-HGG; HNC-IMRT-70-33; MEDIASTINAL-LYMPH-NODE-SEG; HISTOLOGYHSI-GB; BRATS-AFRICA; UCSD-PTGBM; RPA-Head-and-Neck-Lymph-Nodes; BCBM-RadioGenomics; MU-Glioma-Post; Brain-Mets-Lung-MRI-Path-Segs; Yale-Brain-Mets-Longitudinal; CT4Harmonization-Multicentric; PSMA-PET-CT-Lesions; Capsule-Endoscopy-SB-NET; HistologyHSI-BC-Recurrence; AURORA-Metastatic-Breast-Multiomics; VESTIBULAR-SCHWANNOMA-MC-RC2; HANCOCK; BraTS-PEDs; TP53-Precursor-Lesions; QIBA-CT-1C; QIBA-CT-LIVER-PHANTOM; UTSW-Glioma; Spinal-Multiple-Myeloma-SEG; UCSD-VS-Longitudinal; Pedi-Cranial-CT-Healthy; UCSD-BMETS-Longitudinal; FHCC-PTRC-Melanoma; related_analysis_results: BRATS-TCGA-GBM; BRATS-TCGA-LGG; HEAD-NECK-CT-ATLAS; Oropharyngeal-Radiomics-Outcomes; MRQY-QUALITY-MEASURES; RSNA-ASNR-MICCAI-BRATS-2021; ISPY1-TUMOR-SEG-RADIOMICS; PROSTATEX-SEG-ZONES; IVYGAP-RADIOMICS; PLETHORA; PAN-CANCER-NUCLEI-SEG; TCGA-OV-PROTEOGENOMICS; RADIOMICS-TUMOR-PHENOTYPES; ISBI-MR-PROSTATE-2013; LUMINALB-BREAST-MR-ENHANCEMENT; SAROS; PROSTATEX-SEG-HIRES; DI-CUBED-REPORTS; CROWDS-CURE-2018; DICOM-SR-BREAST-CLINICAL; RIDER-LUNGCT-SEG; DICOM-LIDC-IDRI-NODULES; DICOM-GLIOMA-SEG; CROWDS-CURE-2017; TIL-WSI-TCGA; NSCLC-RADIOGENOMICS-STANFORD; LUAD-CT-SURVIVAL; TCGA-LGG-MASK; GLIOBLASTOMA-GENOMIC-MAPPING; PULMONARY-NODULES-SEGMENTATION; TCGA-GBM-QI-RADIOGENOMICS; TOMPEI-CMMD; NLST-New-lesion-LongCT; QIBA-VOLCT-1B; LIDC-annot-NLST501"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA search systems",
+      "value": [
+        "NBIA Search"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source collections",
+      "value": [
+        "Below is a list of the Collections used in these analyses: Some data in this collection contains images that could potentially be used to reconstruct a human face. To safeguard the privacy of participants, users must sign and submit a TCIA Restricted License Agreement to help@cancerimagingarchive.net before accessing the data. Data Type Download all or Query/Filter License Corresponding Original MR Images from TCGA-LGG images 65 subjects (DICOM, MR, 17 GB) Download Search (Download requires the NBIA Data Retriever and permission) TCIA Restricted Corresponding Original MR Images from TCGA-GBM images 102 subjects (DICOM, MR, 32 GB) Download Search (Download requires the NBIA Data Retriever and permission) TCIA Restricted",
+        "Below is a list of the Collections used in these analyses:\r\n\r\nSome data in this collection contains images that could potentially be used to reconstruct a human face. To safeguard the privacy of participants, users must sign and submit a <a href=\"https://wiki.cancerimagingarchive.net/download/attachments/4556915/TCIA%20Restricted%20License%2020220519.pdf?version=1&amp",
+        "modificationDate=1652964581655&amp",
+        "api=v2\">TCIA Restricted License Agreement</a> to <a href=\"mailto:help@cancerimagingarchive.net\">help@cancerimagingarchive.net</a> before accessing the data.\r\n<table><colgroup> <col /> <col /> <col /></colgroup>\r\n<tbody>\r\n<tr>\r\n<th>Data Type</th>\r\n<th>Download all or Query/Filter</th>\r\n<th>License</th>\r\n</tr>\r\n<tr>\r\n<td>Corresponding Original MR Images from <a href=\"https://cancerimagingarchive.net/collection/tcga-lgg/\" target=\"_blank\" rel=\"noopener\">TCGA-LGG</a> images 65 subjects (DICOM, MR, 17 GB)</td>\r\n<td>\r\n<div></div>\r\n<a href=\"/wp-content/uploads/doiJNLP-JAMS4RFq.tcia\"><button><i></i> Download</button></a>\r\n\r\n<a href=\"https://nbia.cancerimagingarchive.net/nbia-search/?ImageModalityCriteria=MR&amp",
+        "MinNumberOfStudiesCriteria=1&amp",
+        "PatientCriteria=TCGA-CS-4942,TCGA-CS-4944,TCGA-CS-5393,TCGA-CS-5396,TCGA-CS-5397,TCGA-CS-6186,TCGA-CS-6188,TCGA-CS-6665,TCGA-CS-6666,TCGA-CS-6668,TCGA-CS-6669,TCGA-DU-5851,TCGA-DU-5854,TCGA-DU-5855,TCGA-DU-5872,TCGA-DU-5874,TCGA-DU-6404,TCGA-DU-6542,TCGA-DU-7008,TCGA-DU-7010,TCGA-DU-7014,TCGA-DU-7015,TCGA-DU-7018,TCGA-DU-7019,TCGA-DU-7294,TCGA-DU-7298,TCGA-DU-7299,TCGA-DU-7300,TCGA-DU-7301,TCGA-DU-7302,TCGA-DU-7304,TCGA-DU-7306,TCGA-DU-7309,TCGA-DU-8162,TCGA-DU-8164,TCGA-DU-8166,TCGA-DU-8167,TCGA-DU-8168,TCGA-DU-A5TR,TCGA-DU-A5TS,TCGA-DU-A5TT,TCGA-DU-A5TU,TCGA-DU-A5TW,TCGA-DU-A5TY,TCGA-DU-A6S7,TCGA-DU-A6S8,TCGA-FG-5964,TCGA-FG-6689,TCGA-FG-6691,TCGA-FG-6692,TCGA-FG-7634,TCGA-FG-A4MT,TCGA-HT-7473,TCGA-HT-7602,TCGA-HT-7680,TCGA-HT-7686,TCGA-HT-7690,TCGA-HT-7694,TCGA-HT-7879,TCGA-HT-7884,TCGA-HT-8018,TCGA-HT-8111,TCGA-HT-8114,TCGA-HT-8563,TCGA-HT-A61A\"><button><i></i> Search</button></a>\r\n\r\n(Download requires the <a href=\"https://wiki.cancerimagingarchive.net/display/NBIA/Downloading+TCIA+Images\">NBIA Data Retriever</a> and permission)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://wiki.cancerimagingarchive.net/download/attachments/4556915/TCIA%20Restricted%20License%2020220519.pdf?version=1&amp",
+        "api=v2\">TCIA Restricted</a>\r\n\r\n</div></td>\r\n</tr>\r\n<tr>\r\n<td>Corresponding Original MR Images from\u00a0<a href=\"https://cancerimagingarchive.net/collection/tcga-gbm/\" target=\"_blank\" rel=\"noopener\">TCGA-GBM</a> images 102 subjects (DICOM, MR, 32 GB)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"/wp-content/uploads/doiJNLP-QoOaKUdn.tcia\"><button><i></i> Download</button></a>\r\n\r\n</div>\r\n<a href=\"https://nbia.cancerimagingarchive.net/nbia-search/?ImageModalityCriteria=MR&amp",
+        "PatientCriteria=TCGA-02-0006,TCGA-02-0009,TCGA-02-0011,TCGA-02-0027,TCGA-02-0033,TCGA-02-0034,TCGA-02-0037,TCGA-02-0046,TCGA-02-0047,TCGA-02-0054,TCGA-02-0059,TCGA-02-0064,TCGA-02-0068,TCGA-02-0069,TCGA-02-0070,TCGA-02-0075,TCGA-02-0085,TCGA-02-0086,TCGA-02-0087,TCGA-02-0102,TCGA-02-0106,TCGA-02-0116,TCGA-06-0119,TCGA-06-0122,TCGA-06-0130,TCGA-06-0137,TCGA-06-0138,TCGA-06-0139,TCGA-06-0142,TCGA-06-0145,TCGA-06-0149,TCGA-06-0154,TCGA-06-0158,TCGA-06-0162,TCGA-06-0164,TCGA-06-0176,TCGA-06-0177,TCGA-06-0179,TCGA-06-0182,TCGA-06-0184,TCGA-06-0185,TCGA-06-0187,TCGA-06-0188,TCGA-06-0190,TCGA-06-0192,TCGA-06-0238,TCGA-06-0240,TCGA-06-0644,TCGA-06-0646,TCGA-06-1084,TCGA-06-1802,TCGA-06-2570,TCGA-06-5408,TCGA-06-5413,TCGA-06-5417,TCGA-06-6389,TCGA-08-0355,TCGA-08-0356,TCGA-08-0359,TCGA-08-0360,TCGA-08-0385,TCGA-08-0389,TCGA-08-0390,TCGA-08-0392,TCGA-08-0509,TCGA-08-0512,TCGA-08-0520,TCGA-08-0522,TCGA-12-0616,TCGA-12-0776,TCGA-12-0829,TCGA-12-1094,TCGA-12-1098,TCGA-12-1598,TCGA-12-1601,TCGA-12-3650,TCGA-14-1456,TCGA-14-1794,TCGA-14-1825,TCGA-14-3477,TCGA-19-0963,TCGA-19-1789,TCGA-19-2624,TCGA-19-2631,TCGA-19-5951,TCGA-19-5954,TCGA-19-5958,TCGA-19-5960,TCGA-76-4932,TCGA-76-4934,TCGA-76-4935,TCGA-76-6191,TCGA-76-6193,TCGA-76-6280,TCGA-76-6282,TCGA-76-6285,TCGA-76-6656,TCGA-76-6657,TCGA-76-6661,TCGA-76-6662,TCGA-76-6663,TCGA-76-6664\"><button><i></i> Search</button></a>\r\n\r\n(Download requires the <a href=\"https://wiki.cancerimagingarchive.net/display/NBIA/Downloading+TCIA+Images\">NBIA Data Retriever</a> and permission)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://wiki.cancerimagingarchive.net/download/attachments/4556915/TCIA%20Restricted%20License%2020220519.pdf?version=1&amp",
+        "api=v2\">TCIA Restricted</a>\r\n\r\n</div></td>\r\n</tr>\r\n</tbody>\r\n</table>"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source image access levels",
+      "value": [
+        "controlled"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source image licenses",
+      "value": [
+        "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source image access systems",
+      "value": [
+        "General Commons"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/dicom-glioma-seg/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "DICOM-Glioma-SEG Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/dicom-glioma-seg/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/dicom-glioma-seg/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/"
+          }
+        ]
+      }
+    }
+  ]
+}

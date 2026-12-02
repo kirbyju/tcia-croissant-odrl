@@ -1,0 +1,1306 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/fwv2-dt74",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "The University of California San Diego annotated post-treatment high-grade glioma multimodal MRI dataset",
+  "alternateName": "UCSD-PTGBM",
+  "description": "Abstract While there is a growing number of publicly available pre-operative MRI datasets for high-grade gliomas, very few post-operative datasets are available. Here we present the University of California San Diego post-operative high-grade glioma multimodal MRI (UCSD-PTGBM) dataset. The UCSD-PTGBM dataset includes 243 timepoints from 178 subjects (mean age 56 +/- 13 years [std], 116 men, 62 women) with histopathologically-proven high-grade gliomas who were imaged with an advanced brain tumor protocol on 3 Tesla MRI scanners. Sequences include standard 3D imaging, as well as multishell diffusion and perfusion imaging techniques (ASL and DSC), and neuroradiologist approved voxelwise tumor segmentations. The dataset also includes IDH mutation status and MGMT promoter methylation status, as well as overall survival and progression free survival information for several cases. We hope that researchers around the world will use these data to continue to improve analysis of post-operative MRI on high grade glioma patients. Methods Patient population and demographic data: Patients diagnosed with high grade glioma from January 2010 to June 2022 from UCSD were identified from chart review of the institutional medical record. Inclusion criteria included post-treatment MRI with the multishell diffusion sequence Restricted Spectrum Imaging (RSI). The pathology database was searched to enrich the sample for cases with pathology proven progression and treatment-related changes. 244 unique patients (315 timepoints) were initially identified, but 54 time points were rejected due to missing MRI sequences and 18 time points were rejected due to inability to distinguish treatment-related changes from residual/recurrent tumor with confidence. The final dataset consisted of 178 patients (243 timepoints) with overall mean age 56 +/- 13 years [std], 116 men, 62 women. 192 timepoints had residual or recurrent tumor (45 pathology proven), while the remaining 51 timepoints had only post treatment changes (including 4 pathology-proven pseudoprogression (PsP), 9 clinically-confirmed PsP, 10 radiation necrosis, and 28 non-specific post-treatment changes). Overall survival (OS) and progression free survival (PFS) information is available for a subset of 94 patients (58 +/- 13 years, 67 men) with an MRI scan with RSI within 90 days following surgery. Image acquisition: Imaging protocol included pre- and postgadolinium 3D volumetric T1-weighted inversion recovery spoiled gradient-recalled sequences (TE/TR = 2.8/6.5 ms, TI = 450 ms, flip angle = 8 \u00b0, FOV = 24 cm, matrix = 0.93 x 0.93 x 1.2 mm) and a 3D T2- weighted FLAIR sequence (TE/TR = 126/6000 ms, TI = 1863 ms, FOV = 24 cm, matrix = 0.93 x 0.93 x 1.2 mm). For RSI, a single-shot pulsed-field gradient spin-echo echo-planar imaging sequence was used (TE/TR 1\u20444 96 ms/17 s; FOV 1\u20444 24 cm, matrix = 128\u00d7128\u00d748; slice thickness = 2.5 mm) with 4 b-values (b = 0, 500, 1500, and 4000 s/mm2), and 6, 6, and 15 unique diffusion directions for each nonzero b-value, respectively (28 total volumes, ~8 min scan time). DSC perfusion MRI was performed using a gradient-echo echo-planar-imaging (EPI) sequence (TE/TR = 35/1600 ms; FA = 90\u00b0; slice thickness 5 mm with intersection gap of 1 mm; 22 axial slices; FOV = 25 cm; matrix = 96 \u00d7 96) 0.1 mmol/kg of gadobenate dimeglumine (Bracco Diagnostics) or gadobutrol (Bayer AG), was injected intravenously with an MR-compatible power injector at a rate of 2\u20133 mL/s through an antecubital angiocatheter, followed immediately by a 20-mL continuous saline flush. The multi-section image set was acquired every 1\u20132 s during the first pass of the contrast agent until 60 time points were obtained. Arterial Spin Labeling (ASL) was acquired using the standard GE protocol with in-line analysis. All patients were scanned on 3T clinical scanners (GE Signa Excite HDx and GE Discovery MR750 with 8-channel head coil) at 2 different institutions affiliated with UCSD. Image pre-processing: The RSI images were processed using a standard processing pipeline described in White et al [1] to derive cellularity maps. The diffusion signal in each voxel was fit using a linear mixture model of restricted and hindered water compartments with spherical and cylindrical geometries. The resulting spherically restricted water fraction formed the basis of our RSI cellularity maps. To maximize sensitivity and specificity to the spherically restricted water fraction, a beam-forming filter was applied to our cellularity maps to reduce residual signal contamination from cylindrically restricted and hindered water compartments. DSC images were processed using the Matlab DSC toolbox to compute Cerebral Blood Volume (CBV) using a leakage correction algorithm. Images from all modalities were registered and resampled to a 256x256x256 1 mm isotropic resolution MNI brain atlas. A brain mask was obtained from the FLAIR images using an inhouse custom nnUNet skull stripping network and was subsequently applied to the other modalities. Tumor segmentation: Standard BraTS segmentation: Multicompartment tumor segmentation was done using the BraTS challenge [2] standard annotation. Image first underwent automated segmentation by a Deep Learning software (OnQTM Neuro, Cortechs.ai , San Diego). Images were then manually corrected by trained radiologists. Segmentation included four major tumor compartments: enhancing tumor, non-enhancing/necrotic tumor, surrounding FLAIR abnormality, and tumor resection cavity. Cellular tumor segmentation: For each patient, cellular tumor was manually segmented by an attending Neuroradiologist (with three years of experience of post fellowship and extensive segmentation experience), as well as a neuroradiology fellow. Segmentations were performed based on all available clinical, pathological and imaging history including a thorough review of prior and subsequent MRIs. All cases with post-treatment changes (pseudoprogression, radiation necrosis, and post-treatment changes only) were reviewed by a third neuroradiologist (with 13 years of experience post fellowship). The neuroradiologists manually segmented total cellular tumor (TCT), representing both enhancing and nonenhancing cellular tumor, while the ground truth enhancing cellular tumor (ECT) was extracted by masking the manual segmentation with a conventional enhancing tumor mask (ET) generated by a Deep Learning software (OnQTM Neuro, Cortechs.ai , San Diego). The non-enhancing cellular tumor (NECT) mask was obtained by masking out ECT from TCT. Benefit to Researchers: The UCSD-PTGBM will add on to a relatively small amount of publicly available post-operative high grade glioma datasets. The UCSD-PTGBM is the first dataset to include multishell diffusion MRI to separate tumor cellularity from free water (oedema) maps. It is also the first dataset to provide cellular tumor (both enhancing and non-enhancing) annotations by radiologists on top of standard (BraTS) tumor segmentation. The UCSD-PTGBM is one of very few datasets to include multiple perfusion techniques (DSC and ASL). It is also one of very few datasets to include progression free survival information on top of more conventional overall survival information. We believe that the UCSD-PTGBM dataset will extend radiology AI research to post-operative analysis and to the use of advanced imaging, as opposed to the more conventional preoperative standard multimodal MRI datasets used in the BraTS challenge. We look forward to the new discoveries that the UCSD-PTGBM will generate.",
+  "url": "https://www.cancerimagingarchive.net/collection/ucsd-ptgbm/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "citeAs": "Gagnon, L., Gupta, D., Mastorakos, G., White, N., Goodwill, V., McDonald, C., Beaumont, T., Conlin, C., Seibert, T., Nguyen, U., Hattangadi-Gluth, J., Kesari, S., Schulte, J., Piccioni, D., Schmainda, K., Farid, N., Dale, A., Rudie, J. (2025). The University of California San Diego annotated post-treatment high-grade glioma multimodal MRI dataset (UCSD-PTGBM) (Version 3) [dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/fwv2-dt74",
+  "keywords": [
+    "UCSD-PTGBM",
+    "Collection",
+    "MR",
+    "Segmentation",
+    "Glioblastoma",
+    "Brain",
+    "Human"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-51324",
+      "name": "faspex",
+      "contentUrl": "https://faspex.cancerimagingarchive.net/aspera/faspex?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjEwMTkiLCJwYXNzY29kZSI6ImExZTQ0MjFiZTY1OWUxNDMwZDgyZDM4ZGQwOTg5ZDI1ODkxMmU0MTkiLCJwYWNrYWdlX2lkIjoiMTAxOSIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
+      "encodingFormat": [
+        "application/octet-stream"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Images and Segmentations",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2025-02-21",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "51324"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Images and Segmentations"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Radiology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "MR",
+            "Segmentation"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "NIfTI"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA external resources",
+          "value": [
+            "Clinical"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "transfer package"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "33.1 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-51596",
+      "name": "UCSD-PTGBM-download-2",
+      "contentUrl": "https://faspex.cancerimagingarchive.net/?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjEyMjEiLCJwYXNzY29kZSI6ImYyNTE0N2Q3MGIxMTE4Mjg0ZGI0MWYyMGM0MTYyZDI4NzczMDAzNDkiLCJwYWNrYWdlX2lkIjoiMTIyMSIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
+      "encodingFormat": [
+        "application/octet-stream"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "BraTS-GLI 2024 Test Data",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-01-22",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "51596"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "BraTS-GLI 2024 Test Data"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Radiology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "MR",
+            "Segmentation"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "NIfTI"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "transfer package"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "11.88 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-51570",
+      "name": "UCSD_PTGBM-clinical-information_v3_2026-12-Mar.xlsx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/UCSD_PTGBM-clinical-information_v3_2026-12-Mar.xlsx",
+      "encodingFormat": [
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Clinical Data",
+      "contentSize": "83.8 KB",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-03-12",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "51570"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Clinical Data"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Clinical Data"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Diagnosis",
+            "Demographic",
+            "Treatment",
+            "Follow-Up",
+            "Molecular Test"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLSX"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA external resources",
+          "value": [
+            "Clinical"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "83.8 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-52555",
+      "name": "details_of_negative_cases_TCIA.xlsx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/details_of_negative_cases_TCIA.xlsx",
+      "encodingFormat": [
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Negative Case categories",
+      "contentSize": "10 KB",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2025-09-15",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "52555"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Negative Case categories"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Clinical Data"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Diagnosis"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLSX"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "10 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-53854",
+      "name": "UCSD-PTGBM-bval_bvec_20260109.txt",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/UCSD-PTGBM-bval_bvec_20260109.txt",
+      "encodingFormat": [
+        "application/octet-stream"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "bval and bvec",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-01-09",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "53854"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "bval and bvec"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "TXT"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-51324",
+      "name": "Images and Segmentations",
+      "description": "TCIA current download record 51324 for UCSD-PTGBM.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-51324/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/download_requirements",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51324/external_resources",
+          "dataType": "sc:Text",
+          "isArray": true
+        }
+      ],
+      "data": [
+        {
+          "download-51324/download_id": "51324",
+          "download-51324/download_url": "https://faspex.cancerimagingarchive.net/aspera/faspex?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjEwMTkiLCJwYXNzY29kZSI6ImExZTQ0MjFiZTY1OWUxNDMwZDgyZDM4ZGQwOTg5ZDI1ODkxMmU0MTkiLCJwYWNrYWdlX2lkIjoiMTAxOSIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
+          "download-51324/file_object_id": "file-51324",
+          "download-51324/download_types": [
+            "Radiology Images"
+          ],
+          "download-51324/data_types": [
+            "MR",
+            "Segmentation"
+          ],
+          "download-51324/file_types": [
+            "NIfTI"
+          ],
+          "download-51324/download_artifact_role": "transfer package",
+          "download-51324/access_mechanism": "Aspera",
+          "download-51324/downstream_access_system": "Aspera",
+          "download-51324/access_level": "open",
+          "download-51324/license_label": "CC BY 4.0",
+          "download-51324/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-51324/subjects": 136,
+          "download-51324/studies": 184,
+          "download-51324/images": 4047,
+          "download-51324/download_requirements": "Download requires the IBM-Aspera-Connect plugin",
+          "download-51324/external_resources": [
+            "Clinical"
+          ]
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ucsd-ptgbm/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-51596",
+      "name": "BraTS-GLI 2024 Test Data",
+      "description": "TCIA current download record 51596 for UCSD-PTGBM.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-51596/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51596/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-51596/download_id": "51596",
+          "download-51596/download_url": "https://faspex.cancerimagingarchive.net/?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjEyMjEiLCJwYXNzY29kZSI6ImYyNTE0N2Q3MGIxMTE4Mjg0ZGI0MWYyMGM0MTYyZDI4NzczMDAzNDkiLCJwYWNrYWdlX2lkIjoiMTIyMSIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
+          "download-51596/file_object_id": "file-51596",
+          "download-51596/download_types": [
+            "Radiology Images"
+          ],
+          "download-51596/data_types": [
+            "MR",
+            "Segmentation"
+          ],
+          "download-51596/file_types": [
+            "NIfTI"
+          ],
+          "download-51596/download_artifact_role": "transfer package",
+          "download-51596/access_mechanism": "Aspera",
+          "download-51596/downstream_access_system": "Aspera",
+          "download-51596/access_level": "open",
+          "download-51596/license_label": "CC BY 4.0",
+          "download-51596/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-51596/subjects": 42,
+          "download-51596/studies": 59,
+          "download-51596/images": 1322,
+          "download-51596/download_requirements": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ucsd-ptgbm/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-51570",
+      "name": "Clinical Data",
+      "description": "TCIA current download record 51570 for UCSD-PTGBM.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-51570/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-51570/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51570/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51570/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51570/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51570/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51570/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51570/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51570/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51570/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51570/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51570/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51570/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51570/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-51570/external_resources",
+          "dataType": "sc:Text",
+          "isArray": true
+        }
+      ],
+      "data": [
+        {
+          "download-51570/download_id": "51570",
+          "download-51570/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/UCSD_PTGBM-clinical-information_v3_2026-12-Mar.xlsx",
+          "download-51570/file_object_id": "file-51570",
+          "download-51570/download_types": [
+            "Clinical Data"
+          ],
+          "download-51570/data_types": [
+            "Diagnosis",
+            "Demographic",
+            "Treatment",
+            "Follow-Up",
+            "Molecular Test"
+          ],
+          "download-51570/file_types": [
+            "XLSX"
+          ],
+          "download-51570/download_artifact_role": "data file",
+          "download-51570/access_mechanism": "direct download",
+          "download-51570/access_level": "open",
+          "download-51570/license_label": "CC BY 4.0",
+          "download-51570/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-51570/subjects": 178,
+          "download-51570/studies": 243,
+          "download-51570/external_resources": [
+            "Clinical"
+          ]
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ucsd-ptgbm/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-52555",
+      "name": "Negative Case categories",
+      "description": "TCIA current download record 52555 for UCSD-PTGBM.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-52555/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-52555/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52555/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52555/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52555/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52555/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52555/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52555/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52555/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52555/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52555/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52555/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52555/subjects",
+          "dataType": "sc:Integer"
+        }
+      ],
+      "data": [
+        {
+          "download-52555/download_id": "52555",
+          "download-52555/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/details_of_negative_cases_TCIA.xlsx",
+          "download-52555/file_object_id": "file-52555",
+          "download-52555/download_types": [
+            "Clinical Data"
+          ],
+          "download-52555/data_types": [
+            "Diagnosis"
+          ],
+          "download-52555/file_types": [
+            "XLSX"
+          ],
+          "download-52555/download_artifact_role": "data file",
+          "download-52555/access_mechanism": "direct download",
+          "download-52555/access_level": "open",
+          "download-52555/license_label": "CC BY 4.0",
+          "download-52555/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-52555/subjects": 51
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ucsd-ptgbm/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-53854",
+      "name": "bval and bvec",
+      "description": "TCIA current download record 53854 for UCSD-PTGBM.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-53854/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-53854/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-53854/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-53854/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-53854/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-53854/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-53854/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-53854/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-53854/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-53854/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-53854/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-53854/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-53854/download_id": "53854",
+          "download-53854/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/UCSD-PTGBM-bval_bvec_20260109.txt",
+          "download-53854/file_object_id": "file-53854",
+          "download-53854/download_types": [
+            "Other"
+          ],
+          "download-53854/data_types": [
+            "Other"
+          ],
+          "download-53854/file_types": [
+            "TXT"
+          ],
+          "download-53854/download_artifact_role": "data file",
+          "download-53854/access_mechanism": "direct download",
+          "download-53854/access_level": "open",
+          "download-53854/license_label": "CC BY 4.0",
+          "download-53854/license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ucsd-ptgbm/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/fwv2-dt74"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "UCSD-PTGBM"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Collection"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/fwv2-dt74"
+    }
+  ],
+  "dateModified": "2026-03-13",
+  "datePublished": "2024-09-25",
+  "version": "3",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Gagnon, L., Gupta, D., Nguyen, U., Correia de Verdier, M., Saluja, R., Mastorakos, G., White, N., Goodwill, V., McDonald, C. R., Beaumont, T., Conlin, C., Seibert, T. M., Hattangadi-Gluth, J., Kesari, S., Schulte, J. D., Piccioni, D., Schmainda, K. M., Farid, N., Dale, A. M., & Rudie, J. D. (2026). The University of California San Diego Post-Treatment Glioblastoma (UCSD-PTGBM) annotated multimodal MRI Dataset. Scientific Data, 13(1). https://doi.org/10.1038/s41597-025-06499-z",
+      "identifier": "10.1038/s41597-025-06499-z",
+      "url": "https://doi.org/10.1038/s41597-025-06499-z"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "open"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Open (Creative Commons)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "178"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: Community; related_collections: 4D-LUNG; AAPM-RT-MAC; ADRENAL-ACC-KI67-SEG; AML-CYTOMORPHOLOGY_LMU; AML-CYTOMORPHOLOGY_MLL_HELMHOLTZ; ANTI-PD-1_LUNG; ANTI-PD-1_MELANOMA; B-MODE-AND-CEUS-LIVER; BONE-MARROW-CYTOMORPHOLOGY_MLL_HELMHOLTZ_FRAUNHOFER; BRAIN-TR-GAMMAKNIFE; BRAIN-TUMOR-PROGRESSION; BREAST-CANCER-SCREENING-DBT; BREAST-DIAGNOSIS; BREAST-MRI-NACT-PILOT; BURDENKO-GBM-PROGRESSION; C4KC-KITS; CBIS-DDSM; CC-RADIOMICS-PHANTOM; CC-RADIOMICS-PHANTOM-2; CC-RADIOMICS-PHANTOM-3; CC-TUMOR-HETEROGENEITY; CMMD; C-NMC-2019; COLORECTAL-LIVER-METASTASES; CRC_FFPE-CODEX_CELLNEIGHS; CT-LYMPH-NODES; CT-ORG; CT-PHANTOM4RADIOMICS; CTPRED-SUNITINIB-PANNET; CT-VS-PET-VENTILATION-IMAGING; DRO-TOOLKIT; DUKE-BREAST-CANCER-MRI; EXACT; HCC-TACE-SEG; HEAD-NECK-PET-CT; HEAD-NECK-RADIOMICS-HN1; HNSCC; HNSCC-3DCT-RT; HNSCC-MIF-MIHC-COMPARISON; IVYGAP; LCTSC; LDCT-AND-PROJECTION-DATA; LGG-1P19QDELETION; LIDC-IDRI; LUNG-FUSED-CT-PATHOLOGY; LUNG-PET-CT-DX; LUNGCT-DIAGNOSIS; MIMM_SBILAB; MOUSE-ASTROCYTOMA; MOUSE-MAMMARY; MRI-DIR; NAF-PROSTATE; NSCLC-RADIOGENOMICS; NSCLC-RADIOMICS; NSCLC-RADIOMICS-GENOMICS; NSCLC-RADIOMICS-INTEROBSERVER1; OPC-RADIOMICS; OSTEOSARCOMA-TUMOR-ASSESSMENT; PANCREAS-CT; PANCREATIC-CT-CBCT-SEG; PEDIATRIC-CT-SEG; PELVIC-REFERENCE-DATA; POST-NAT-BRCA; PROSTATE-FUSED-MRI-PATHOLOGY; PROSTATE-3T; PROSTATE-ANATOMICAL-EDGE-CASES; PROSTATE-DIAGNOSIS; PROSTATE-MRI; PROSTATE-MRI-US-BIOPSY; PROSTATEX; REMBRANDT; SLN-BREAST; SN-AM; SOFT-TISSUE-SARCOMA; SPIE-AAPM-LUNG-CT-CHALLENGE; STAGEII-COLORECTAL-CT; UCSF-PDGM; UPENN-GBM; VESTIBULAR-SCHWANNOMA-SEG; RHUH-GBM; CATCH; CDD-CESM; DLBCL-MORPHOLOGY; FDG-PET-CT-LESIONS; GAMMAKNIFE-HIPPOCAMPAL; GLIS-RT; HEALTHY-TOTAL-BODY-CTS; HER2-TUMOR-ROIS; HUNGARIAN-COLORECTAL-SCREENING; MENINGIOMA-SEG-CLASS; NADT-PROSTATE; OVARIAN-BEVACIZUMAB-RESPONSE; PCA_BX_3DPATHOLOGY; RADCURE; REMIND; VESTIBULAR-SCHWANNOMA-MC-RC; HE-VS-MPM; BREAST-LESIONS-USG; ADVANCED-MRI-BREAST-LESIONS; PRETREAT-METSTOBRAIN-MASKS; PTRC-HGSOC; CODEX-IMAGING-OF-HCC; Spine-Mets-CT-SEG; DFCI-BCH-BWH-PEDs-HGG; HNC-IMRT-70-33; MEDIASTINAL-LYMPH-NODE-SEG; HISTOLOGYHSI-GB; BRATS-AFRICA; UCSD-PTGBM; RPA-Head-and-Neck-Lymph-Nodes; BCBM-RadioGenomics; MU-Glioma-Post; Brain-Mets-Lung-MRI-Path-Segs; Yale-Brain-Mets-Longitudinal; CT4Harmonization-Multicentric; PSMA-PET-CT-Lesions; Capsule-Endoscopy-SB-NET; HistologyHSI-BC-Recurrence; AURORA-Metastatic-Breast-Multiomics; VESTIBULAR-SCHWANNOMA-MC-RC2; HANCOCK; BraTS-PEDs; TP53-Precursor-Lesions; QIBA-CT-1C; QIBA-CT-LIVER-PHANTOM; UTSW-Glioma; Spinal-Multiple-Myeloma-SEG; UCSD-VS-Longitudinal; Pedi-Cranial-CT-Healthy; UCSD-BMETS-Longitudinal; FHCC-PTRC-Melanoma; related_analysis_results: BRATS-TCGA-GBM; BRATS-TCGA-LGG; HEAD-NECK-CT-ATLAS; Oropharyngeal-Radiomics-Outcomes; MRQY-QUALITY-MEASURES; RSNA-ASNR-MICCAI-BRATS-2021; ISPY1-TUMOR-SEG-RADIOMICS; PROSTATEX-SEG-ZONES; IVYGAP-RADIOMICS; PLETHORA; PAN-CANCER-NUCLEI-SEG; TCGA-OV-PROTEOGENOMICS; RADIOMICS-TUMOR-PHENOTYPES; ISBI-MR-PROSTATE-2013; LUMINALB-BREAST-MR-ENHANCEMENT; SAROS; PROSTATEX-SEG-HIRES; DI-CUBED-REPORTS; CROWDS-CURE-2018; DICOM-SR-BREAST-CLINICAL; RIDER-LUNGCT-SEG; DICOM-LIDC-IDRI-NODULES; DICOM-GLIOMA-SEG; CROWDS-CURE-2017; TIL-WSI-TCGA; NSCLC-RADIOGENOMICS-STANFORD; LUAD-CT-SURVIVAL; TCGA-LGG-MASK; GLIOBLASTOMA-GENOMIC-MAPPING; PULMONARY-NODULES-SEGMENTATION; TCGA-GBM-QI-RADIOGENOMICS; TOMPEI-CMMD; NLST-New-lesion-LongCT; QIBA-VOLCT-1B; LIDC-annot-NLST501"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA downstream access systems",
+      "value": [
+        "Aspera"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ucsd-ptgbm/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "UCSD-PTGBM Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ucsd-ptgbm/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/collection/ucsd-ptgbm/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ucsd-ptgbm/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/collection/ucsd-ptgbm/"
+          }
+        ]
+      }
+    }
+  ]
+}

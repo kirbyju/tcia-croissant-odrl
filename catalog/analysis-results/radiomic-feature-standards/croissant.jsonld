@@ -1,0 +1,1487 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/tcia.2020.9era-gg29",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "Standardization in Quantitative Imaging: A Multi-center Comparison of Radiomic Feature Values",
+  "alternateName": "Radiomic-Feature-Standards",
+  "description": "This dataset was used by the NCI's Quantitative Imaging Network (QIN) PET-CT Subgroup for their project titled: Multi-center Comparison of Radiomic Features from Different Software Packages on Digital Reference Objects and Patient Datasets . The purpose of this project was to assess the agreement among radiomic features when computed by several groups by using different software packages under very tightly controlled conditions, which included common image data sets and standardized feature definitions. The image datasets (and Volumes of Interest \u2013 VOIs) provided here are the same ones used in that project and reported in the publication listed below (ISSN 2379-1381 https://doi.org/10.18383/j.tom.2019.00031 ). In addition, we have provided detailed information about the software packages used (Table 1 in that publication) as well as the individual feature value results for each image dataset and each software package that was used to create the summary tables (Tables 2, 3 and 4) in that publication. For that project, nine common quantitative imaging features were selected for comparison including features that describe morphology, intensity, shape, and texture and that are described in detail in the International Biomarker Standardisation Initiative (IBSI, https://arxiv.org/abs/1612.07003 and publication (Zwanenburg A. Valli\u00e8res M, et al, The Image Biomarker Standardization Initiative: Standardized Quantitative Radiomics for High-Throughput Image-based Phenotyping . Radiology. 2020 May;295(2):328-338. doi: https://doi.org/10.1148/radiol.2020191145 ). There are three datasets provided \u2013 two image datasets and one dataset consisting of four excel spreadsheets containing feature values. The first image dataset is a set of three Digital Reference Objects (DROs) used in the project, which are: (a) a sphere with uniform intensity, (b) a sphere with intensity variation (c) a nonspherical (but mathematically defined) object with uniform intensity. These DROs were created by the team at Stanford University and are described in (Jaggi A, Mattonen SA, McNitt-Gray M, Napel S. Stanford DRO Toolkit: digital reference objects for standardization of radiomic features. Tomography. 2019;6:\u2013.) and are a subset of the DROs described in DRO Toolkit . Each DRO is represented in both DICOM and NIfTI format and the VOI was provided in each format as well (DICOM Segmentation Object (DSO) as well as NIfTI segmentation boundary). The second image dataset is the set of 10 patient CT scans, originating from the LIDC-IDRI dataset, that were used in the QIN multi-site collection of Lung CT data with Nodule Segmentations project ( https://doi.org/10.7937/K9/TCIA.2015.1BUVFJR7 ). In that QIN study, a single lesion from each case was identified for analysis and then nine VOIs were generated using three repeat runs of three segmentation algorithms (one from each of three academic institutions) on each lesion. To eliminate one source of variability in our project, only one of the VOIs previously created for each lesion was identified and all sites used that same VOI definition. The specific VOI chosen for each lesion was the first run of the first algorithm (algorithm 1, run 1). DICOM images were provided for each dataset and the VOI was provided in both DICOM Segmentation Object (DSO) and NIfTI segmentation formats. The third dataset is a collection of four excel spreadsheets, each of which contains detailed information corresponding to each of the four tables in the publication. For example, the raw feature values and the summary tables for Tables 2,3 and 4 reported in the publication cited ( https://doi.org/10.18383/j.tom.2019.00031 ). These tables are: Software Package details : This table contains detailed information about the software packages used in the study (and listed in Table 1 in the publication) including version number and any parameters specified in the calculation of the features reported. DRO results : This contains the original feature values obtained for each software package for each DRO as well as the table summarizing results across software packages (Table 2 in the publication) . Patient Dataset results : This contains the original feature values for each software package for each patient dataset (1 lesion per case) as well as the table summarizing results across software packages and patient datasets (Table 3 in the publication). Harmonized GLCM Entropy Results : This contains the values for the \u201cHarmonized\u201d GLCM Entropy feature for each patient dataset and each software package as well as the summary across software packages (Table 4 in the publication).",
+  "url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://creativecommons.org/licenses/by/3.0/"
+  ],
+  "citeAs": "McNitt-Gray, M.*, Napel, S.*, Jaggi, A., Mattonen, S.A., Hadjiiski, L., Muzi, M., Goldgof, D., Balagurunathan, Y., Pierce, L.A., Kinahan, P.E., Jones, E.F., Nguyen, A., Virkud, A., Chan, H-P., Emaminejad, N., Wahi-Anwar, M., Daly, M., Abdalah, M., Yang, H., Lu, L., Lv, W., Rahmim, A., Gastounioti, A., Pati, S., Bakas, S., Kontos, D., Zhao, B., Kalpathy-Cramer, J., Farahani, K. (2020). Data from the Standardization in Quantitative Imaging: A Multi-center Comparison of Radiomic Feature Values [Data set] . The Cancer Imaging Archive. DOI: https://doi.org/10.7937/tcia.2020.9era-gg29 .",
+  "keywords": [
+    "Radiomic-Feature-Standards",
+    "Analysis Result",
+    "Malignant Lung Neoplasm",
+    "Chest",
+    "Lung",
+    "Human",
+    "Computational Phantom"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-46067",
+      "name": "DRO-Toolkit-3-Subjects-SEG-and-QIN-multi-site-10-Subjects-SEG-NIfTI.zip",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/DRO-Toolkit-3-Subjects-SEG-and-QIN-multi-site-10-Subjects-SEG-NIfTI.zip",
+      "encodingFormat": [
+        "application/zip"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "description": "Segmentation",
+      "contentSize": "3.79 MB",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "46067"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Segmentation"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Segmentation"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "NIfTI",
+            "ZIP"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "3.79 MB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-46069",
+      "name": "Table-1-Feature-Variability-Software-Details_v2.xlsx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Table-1-Feature-Variability-Software-Details_v2.xlsx",
+      "encodingFormat": [
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "description": "Feature Variability Software Package details",
+      "contentSize": "12.73 KB",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "46069"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Feature Variability Software Package details"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLSX"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "12.73 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-46071",
+      "name": "DRO-Results-Table-2-QIN-PET-CT-WG-DRO-Feature-Values_Table2_supporting_data.xlsx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/DRO-Results-Table-2-QIN-PET-CT-WG-DRO-Feature-Values_Table2_supporting_data.xlsx",
+      "encodingFormat": [
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "description": "DRO Results",
+      "contentSize": "30.56 KB",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "46071"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "DRO Results"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Radiomic Feature"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLSX"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "30.56 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-46073",
+      "name": "Patient-Dataset-Results-QIN-PET-CT-WG-Patient-Dataset-Feature-Values_Table3_supporting_data.xlsx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Patient-Dataset-Results-QIN-PET-CT-WG-Patient-Dataset-Feature-Values_Table3_supporting_data.xlsx",
+      "encodingFormat": [
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "description": "Patient Dataset Results",
+      "contentSize": "399.88 KB",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "46073"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Patient Dataset Results"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Radiomic Feature"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLSX"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "399.88 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-46075",
+      "name": "Harmonized-GLCM-Entropy-Results-QIN-PET-CT-WG-Patient-Dataset-Feature-Values_Table4_supporting_data.xlsx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Harmonized-GLCM-Entropy-Results-QIN-PET-CT-WG-Patient-Dataset-Feature-Values_Table4_supporting_data.xlsx",
+      "encodingFormat": [
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "description": "Harmonized GLCM Entropy Results",
+      "contentSize": "16.57 KB",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "46075"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Harmonized GLCM Entropy Results"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Radiomic Feature"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLSX"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "16.57 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-46067",
+      "name": "Segmentation",
+      "description": "TCIA current download record 46067 for Radiomic-Feature-Standards.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-46067/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-46067/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46067/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46067/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46067/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46067/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46067/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46067/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46067/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46067/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46067/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46067/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-46067/download_id": "46067",
+          "download-46067/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/DRO-Toolkit-3-Subjects-SEG-and-QIN-multi-site-10-Subjects-SEG-NIfTI.zip",
+          "download-46067/file_object_id": "file-46067",
+          "download-46067/download_types": [],
+          "download-46067/data_types": [
+            "Segmentation"
+          ],
+          "download-46067/file_types": [
+            "NIfTI",
+            "ZIP"
+          ],
+          "download-46067/download_artifact_role": "data file",
+          "download-46067/access_mechanism": "direct download",
+          "download-46067/access_level": "open",
+          "download-46067/license_label": "CC BY 3.0",
+          "download-46067/license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/radiomic-feature-standards/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-46069",
+      "name": "Feature Variability Software Package details",
+      "description": "TCIA current download record 46069 for Radiomic-Feature-Standards.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-46069/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-46069/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46069/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46069/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46069/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46069/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46069/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46069/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46069/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46069/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46069/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46069/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-46069/download_id": "46069",
+          "download-46069/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Table-1-Feature-Variability-Software-Details_v2.xlsx",
+          "download-46069/file_object_id": "file-46069",
+          "download-46069/download_types": [],
+          "download-46069/data_types": [
+            "Other"
+          ],
+          "download-46069/file_types": [
+            "XLSX"
+          ],
+          "download-46069/download_artifact_role": "data file",
+          "download-46069/access_mechanism": "direct download",
+          "download-46069/access_level": "open",
+          "download-46069/license_label": "CC BY 3.0",
+          "download-46069/license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/radiomic-feature-standards/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-46071",
+      "name": "DRO Results",
+      "description": "TCIA current download record 46071 for Radiomic-Feature-Standards.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-46071/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-46071/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46071/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46071/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46071/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46071/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46071/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46071/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46071/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46071/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46071/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46071/license_url",
+          "dataType": "sc:URL"
+        }
+      ],
+      "data": [
+        {
+          "download-46071/download_id": "46071",
+          "download-46071/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/DRO-Results-Table-2-QIN-PET-CT-WG-DRO-Feature-Values_Table2_supporting_data.xlsx",
+          "download-46071/file_object_id": "file-46071",
+          "download-46071/download_types": [],
+          "download-46071/data_types": [
+            "Radiomic Feature"
+          ],
+          "download-46071/file_types": [
+            "XLSX"
+          ],
+          "download-46071/download_artifact_role": "data file",
+          "download-46071/access_mechanism": "direct download",
+          "download-46071/access_level": "open",
+          "download-46071/license_label": "CC BY 3.0",
+          "download-46071/license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/radiomic-feature-standards/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-46073",
+      "name": "Patient Dataset Results",
+      "description": "TCIA current download record 46073 for Radiomic-Feature-Standards.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-46073/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-46073/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46073/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46073/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46073/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46073/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46073/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46073/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46073/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46073/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46073/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46073/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46073/subjects",
+          "dataType": "sc:Integer"
+        }
+      ],
+      "data": [
+        {
+          "download-46073/download_id": "46073",
+          "download-46073/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Patient-Dataset-Results-QIN-PET-CT-WG-Patient-Dataset-Feature-Values_Table3_supporting_data.xlsx",
+          "download-46073/file_object_id": "file-46073",
+          "download-46073/download_types": [],
+          "download-46073/data_types": [
+            "Radiomic Feature"
+          ],
+          "download-46073/file_types": [
+            "XLSX"
+          ],
+          "download-46073/download_artifact_role": "data file",
+          "download-46073/access_mechanism": "direct download",
+          "download-46073/access_level": "open",
+          "download-46073/license_label": "CC BY 3.0",
+          "download-46073/license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "download-46073/subjects": 10
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/radiomic-feature-standards/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-46075",
+      "name": "Harmonized GLCM Entropy Results",
+      "description": "TCIA current download record 46075 for Radiomic-Feature-Standards.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-46075/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-46075/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46075/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46075/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46075/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46075/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46075/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46075/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46075/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46075/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46075/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46075/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-46075/subjects",
+          "dataType": "sc:Integer"
+        }
+      ],
+      "data": [
+        {
+          "download-46075/download_id": "46075",
+          "download-46075/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/Harmonized-GLCM-Entropy-Results-QIN-PET-CT-WG-Patient-Dataset-Feature-Values_Table4_supporting_data.xlsx",
+          "download-46075/file_object_id": "file-46075",
+          "download-46075/download_types": [],
+          "download-46075/data_types": [
+            "Radiomic Feature"
+          ],
+          "download-46075/file_types": [
+            "XLSX"
+          ],
+          "download-46075/download_artifact_role": "data file",
+          "download-46075/access_mechanism": "direct download",
+          "download-46075/access_level": "open",
+          "download-46075/license_label": "CC BY 3.0",
+          "download-46075/license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "download-46075/subjects": 10
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/radiomic-feature-standards/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "isBasedOn": [
+    {
+      "@type": "Dataset",
+      "name": "Below is a list of the Collections used in these analyses: Source Data Type Download License Corresponding Original CT images from LIDC-IDRI and DRO-Toolkit (DICOM, 2.0 GB) Download Search (Requires NBIA Data Retriever .) CC BY 3.0 Corresponding second-generation SEG images from QIN-LungCT-Seg (DICOM, 123 MB) Download Search (Requires NBIA Data Retriever .) CC BY 3.0",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "Below is a list of the Collections used in these analyses:\r\n<table><colgroup> <col /> <col /> <col /></colgroup>\r\n<tbody>\r\n<tr>\r\n<th scope=\"col\">Source Data Type</th>\r\n<th scope=\"col\">Download</th>\r\n<th scope=\"col\">License</th>\r\n</tr>\r\n<tr>\r\n<td>Corresponding Original CT images from <a href=\"https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX\">LIDC-IDRI</a> and <a href=\"https://doi.org/10.7937/t062-8262\">DRO-Toolkit</a> (DICOM, 2.0 GB)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://wiki.cancerimagingarchive.net/download/attachments/70222123/Radiomic-Feature-Standards-DICOM%20CTs%203%20Subjects%20DRO%20Toolkit%2010%20Subjects%20QIN.tcia?api=v2\"><button><i></i> Download</button></a>\r\n\r\n<a href=\"https://nbia.cancerimagingarchive.net/nbia-search/?ImageModalityCriteria=CT&amp",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "MinNumberOfStudiesCriteria=1&amp",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "PatientCriteria=Phantom-100.0-1.0-1.0-1.0-9.0-0.0-100.0-10.0-0.0-0.0,Phantom-100.0-1.0-1.0-1.0-9.0-0.0-100.0-10.0-50.0-0.0,Phantom-100.0-1.0-1.0-1.0-9.0-0.2-100.0-10.0-0.0-0.0,LIDC-IDRI-0314,LIDC-IDRI-0325,LIDC-IDRI-0580,LIDC-IDRI-0766,LIDC-IDRI-0771,LIDC-IDRI-0811,LIDC-IDRI-0905,LIDC-IDRI-0963,LIDC-IDRI-0965,LIDC-IDRI-1012\"><button><i></i> Search</button></a>\r\n\r\n</div>\r\n(Requires <a href=\"https://wiki.cancerimagingarchive.net/display/NBIA/Downloading+TCIA+Images\">NBIA Data Retriever</a>.)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>\r\n\r\n</div></td>\r\n</tr>\r\n<tr>\r\n<td>Corresponding second-generation SEG images from <a href=\"https://doi.org/10.7937/k9/tcia.2015.1buvfjr7\">QIN-LungCT-Seg</a> (DICOM, 123 MB)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://wiki.cancerimagingarchive.net/download/attachments/70222123/Radiomic-Feature-Standards-DICOM%20Segs%203%20Subjects%20DRO%20Toolkit%2010%20Subjects%20QIN.tcia?api=v2\"><button><i></i> Download</button></a>\r\n\r\n<a href=\"https://nbia.cancerimagingarchive.net/nbia-search/?ImageModalityCriteria=SEG&amp",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "PatientCriteria=Phantom-100.0-1.0-1.0-1.0-9.0-0.0-100.0-10.0-0.0-0.0,Phantom-100.0-1.0-1.0-1.0-9.0-0.0-100.0-10.0-50.0-0.0,Phantom-100.0-1.0-1.0-1.0-9.0-0.2-100.0-10.0-0.0-0.0,LIDC-IDRI-0314,LIDC-IDRI-0325,LIDC-IDRI-0580,LIDC-IDRI-0766,LIDC-IDRI-0771,LIDC-IDRI-0811,LIDC-IDRI-0905,LIDC-IDRI-0963,LIDC-IDRI-0965,LIDC-IDRI-1012\"><button><i></i> Search</button></a>\r\n(Requires <a href=\"https://wiki.cancerimagingarchive.net/display/NBIA/Downloading+TCIA+Images\">NBIA Data Retriever</a>.)\r\n\r\n</div></td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>\r\n\r\n</div></td>\r\n</tr>\r\n</tbody>\r\n</table>",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source collection identity resolution",
+          "value": "Unmatched source collection"
+        }
+      ]
+    },
+    {
+      "@type": "DataDownload",
+      "@id": "source-image-access-46077",
+      "name": "Standardization-in-Quantitative-Imaging-DICOM-CTs-3-Subjects-DRO-Toolkit-10-Subjects-QIN.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Standardization-in-Quantitative-Imaging-DICOM-CTs-3-Subjects-DRO-Toolkit-10-Subjects-QIN.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source image access row",
+          "value": true
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "2.03 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "46077"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "CT"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/Standardization-in-Quantitative-Imaging-DICOM-CTs-3-Subjects-DRO-Toolkit-10-Subjects-QIN-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA subjects",
+          "value": "13"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA studies",
+          "value": "13"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA series",
+          "value": "13"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA images",
+          "value": "3854"
+        }
+      ]
+    },
+    {
+      "@type": "DataDownload",
+      "@id": "source-image-access-46079",
+      "name": "Standardization-in-Quatitative-Imaging-DICOM-Segs-3-Subjects-DRO-Toolkit-10-Subjects-QIN.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/Standardization-in-Quatitative-Imaging-DICOM-Segs-3-Subjects-DRO-Toolkit-10-Subjects-QIN.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/3.0/",
+          "name": "CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA source image access row",
+          "value": true
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "128.83 MB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "46079"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "SEG"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/Standardization-in-Quatitative-Imaging-DICOM-Segs-3-Subjects-DRO-Toolkit-10-Subjects-QIN-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA subjects",
+          "value": "13"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA studies",
+          "value": "13"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA series",
+          "value": "13"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA images",
+          "value": "13"
+        }
+      ]
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/tcia.2020.9era-gg29"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "Radiomic-Feature-Standards"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Analysis Result"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/tcia.2020.9era-gg29"
+    }
+  ],
+  "dateModified": "2020-06-09",
+  "datePublished": "2020-04-01",
+  "version": "1",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "McNitt-Gray, M., Napel, S., Jaggi, A., Mattonen, S.A., Hadjiiski, L., Muzi, M., Goldgof, D., Balagurunathan, Y., Pierce, L.A., Kinahan, P.E., Jones, E.F., Nguyen, A., Virkud, A., Chan, H-P., Emaminejad, N., Wahi-Anwar, M., Daly, M., Abdalah, M., Yang, H., Lu, L., Lv, W., Rahmim, A., Gastounioti, A., Pati, S., Bakas, S., Kontos, D., Zhao, B., Kalpathy-Cramer, J., Farahani, K. (2020). Standardization in Quantitative Imaging: A Multi-center Comparison of Radiomic Feature Values, Tomography. https://doi.org/10.18383/j.tom.2019.00031 .",
+      "identifier": "10.18383/j.tom.2019.00031",
+      "url": "https://doi.org/10.18383/j.tom.2019.00031"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, K., Vendt, B., Smith, K., Freymann, J., Kirby, J., Koppel, P., Moore, S., Phillips, S., Maffitt, D., Pringle, M., Tarbox, L., & Prior, F. (2013). The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public Information Repository . In Journal of Digital Imaging (Vol. 26, Issue 6, pp. 1045\u20131057). Springer Science and Business Media LLC. https://doi.org/10.1007/s10278-013-9622-7",
+      "identifier": "10.1007/s10278-013-9622-7",
+      "url": "https://doi.org/10.1007/s10278-013-9622-7"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "David Geffen School of Medicine at UCLA - U01CA181156"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Stanford University School of Medicine \u2013 U01CA187947 and U24CA180927"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "University of Michigan - U01CA232931"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "University of Washington \u2013 R50CA211270, U01CA148131"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "University of South Florida - U24CA180927, U01CA200464"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Moffitt Cancer Center \u2013 U01CA143062, U01CA200464, P30CA076292"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "UC San Francisco - U01CA225427"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "BC Cancer Research Centre - NSERC Discovery Grant: RGPIN-2019-06467"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Columbia University- U01CA225431"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Center for Biomedical Image Computing and Analytics at the University of Pennsylvania - U24CA189523, R01NS042645"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Massachusetts General Hospital- U01CA154601, U24CA180927"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "open"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Open (Creative Commons)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "13"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: QIN; related_collections: GBM-DSC-MRI-DRO; LUNG-PHANTOM; QIN-BRAIN-DSC-MRI; QIN-BREAST; QIN-BREAST-02; QIN-BREAST-DCE-MRI; QIN-GBM-TREATMENT-RESPONSE; QIN-HEADNECK; QIN-LUNG-CT; QIN-PET-PHANTOM; QIN-PROSTATE; QIN-PROSTATE-REPEATABILITY; QIN-SARCOMA; related_analysis_results: RADIOMIC-FEATURE-STANDARDS; QIN-LUNGCT-SEG"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source collections",
+      "value": [
+        "Below is a list of the Collections used in these analyses: Source Data Type Download License Corresponding Original CT images from LIDC-IDRI and DRO-Toolkit (DICOM, 2.0 GB) Download Search (Requires NBIA Data Retriever .) CC BY 3.0 Corresponding second-generation SEG images from QIN-LungCT-Seg (DICOM, 123 MB) Download Search (Requires NBIA Data Retriever .) CC BY 3.0",
+        "Below is a list of the Collections used in these analyses:\r\n<table><colgroup> <col /> <col /> <col /></colgroup>\r\n<tbody>\r\n<tr>\r\n<th scope=\"col\">Source Data Type</th>\r\n<th scope=\"col\">Download</th>\r\n<th scope=\"col\">License</th>\r\n</tr>\r\n<tr>\r\n<td>Corresponding Original CT images from <a href=\"https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX\">LIDC-IDRI</a> and <a href=\"https://doi.org/10.7937/t062-8262\">DRO-Toolkit</a> (DICOM, 2.0 GB)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://wiki.cancerimagingarchive.net/download/attachments/70222123/Radiomic-Feature-Standards-DICOM%20CTs%203%20Subjects%20DRO%20Toolkit%2010%20Subjects%20QIN.tcia?api=v2\"><button><i></i> Download</button></a>\r\n\r\n<a href=\"https://nbia.cancerimagingarchive.net/nbia-search/?ImageModalityCriteria=CT&amp",
+        "MinNumberOfStudiesCriteria=1&amp",
+        "PatientCriteria=Phantom-100.0-1.0-1.0-1.0-9.0-0.0-100.0-10.0-0.0-0.0,Phantom-100.0-1.0-1.0-1.0-9.0-0.0-100.0-10.0-50.0-0.0,Phantom-100.0-1.0-1.0-1.0-9.0-0.2-100.0-10.0-0.0-0.0,LIDC-IDRI-0314,LIDC-IDRI-0325,LIDC-IDRI-0580,LIDC-IDRI-0766,LIDC-IDRI-0771,LIDC-IDRI-0811,LIDC-IDRI-0905,LIDC-IDRI-0963,LIDC-IDRI-0965,LIDC-IDRI-1012\"><button><i></i> Search</button></a>\r\n\r\n</div>\r\n(Requires <a href=\"https://wiki.cancerimagingarchive.net/display/NBIA/Downloading+TCIA+Images\">NBIA Data Retriever</a>.)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>\r\n\r\n</div></td>\r\n</tr>\r\n<tr>\r\n<td>Corresponding second-generation SEG images from <a href=\"https://doi.org/10.7937/k9/tcia.2015.1buvfjr7\">QIN-LungCT-Seg</a> (DICOM, 123 MB)</td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://wiki.cancerimagingarchive.net/download/attachments/70222123/Radiomic-Feature-Standards-DICOM%20Segs%203%20Subjects%20DRO%20Toolkit%2010%20Subjects%20QIN.tcia?api=v2\"><button><i></i> Download</button></a>\r\n\r\n<a href=\"https://nbia.cancerimagingarchive.net/nbia-search/?ImageModalityCriteria=SEG&amp",
+        "PatientCriteria=Phantom-100.0-1.0-1.0-1.0-9.0-0.0-100.0-10.0-0.0-0.0,Phantom-100.0-1.0-1.0-1.0-9.0-0.0-100.0-10.0-50.0-0.0,Phantom-100.0-1.0-1.0-1.0-9.0-0.2-100.0-10.0-0.0-0.0,LIDC-IDRI-0314,LIDC-IDRI-0325,LIDC-IDRI-0580,LIDC-IDRI-0766,LIDC-IDRI-0771,LIDC-IDRI-0811,LIDC-IDRI-0905,LIDC-IDRI-0963,LIDC-IDRI-0965,LIDC-IDRI-1012\"><button><i></i> Search</button></a>\r\n(Requires <a href=\"https://wiki.cancerimagingarchive.net/display/NBIA/Downloading+TCIA+Images\">NBIA Data Retriever</a>.)\r\n\r\n</div></td>\r\n<td>\r\n<div>\r\n\r\n<a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>\r\n\r\n</div></td>\r\n</tr>\r\n</tbody>\r\n</table>"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source image access levels",
+      "value": [
+        "open"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source image licenses",
+      "value": [
+        "https://creativecommons.org/licenses/by/3.0/"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA source image access systems",
+      "value": [
+        "Imaging Data Commons (IDC)"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/radiomic-feature-standards/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "Radiomic-Feature-Standards Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/radiomic-feature-standards/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/radiomic-feature-standards/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"
+          }
+        ]
+      }
+    }
+  ]
+}

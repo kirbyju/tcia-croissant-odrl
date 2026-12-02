@@ -1,0 +1,519 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/TCIA.CAEM-YS80",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "The Clinical Proteomic Tumor Analysis Consortium Breast Invasive Carcinoma Collection",
+  "alternateName": "CPTAC-BRCA",
+  "description": "This collection contains subjects from the National Cancer Institute\u2019s Clinical Proteomic Tumor Analysis Consortium CPTAC Breast Invasive Carcinoma cohort. CPTAC is a national effort to accelerate the understanding of the molecular basis of cancer through the application of large-scale proteome and genome analysis, or proteogenomics. Radiology and pathology images from CPTAC patients are being collected and made publicly available by The Cancer Imaging Archive to enable researchers to investigate cancer phenotypes which may correlate to corresponding proteomic, genomic and clinical data. Imaging from each cancer type will be contained in its own TCIA Collection, with the collection name \"CPTAC- cancertype \". Radiology imaging is collected from standard of care imaging performed on patients immediately before the pathological diagnosis, and from follow-up scans where available. For this reason the radiology image data sets are heterogeneous in terms of scanner modalities, manufacturers and acquisition protocols. Pathology imaging is collected as part of the CPTAC qualification workflow. All CPTAC cohorts are released as either a single combined cohort, or split into Discovery and Confirmatory where applicable. There are two main types of proteomic studies: discovery proteomics and targeted proteomics. The term \"discovery proteomics\" is in reference to \"untargeted\" identification and quantification of a maximal number of proteins in a biological or clinical sample. The term \u201ctargeted proteomics\u201d refers to quantitative measurements on a defined subset of total proteins in a biological or clinical sample, often following the completion of discovery proteomics studies to confirm interesting targets selected. Commonly used proteomic technologies and platforms are different types of mass spectrometry and protein microarrays depending on the needs, throughput and sample input requirement of an analysis, with further development on nanotechnologies and automation in the pipeline in order to improve the detection of low abundance proteins, increase throughput, and selectively reach a target protein in vivo . Once the protein targets of interest are identified, high-throughput targeted assays are developed for confirmatory studies: tests to affirm that the initial tests were accurate. A summary of CPTAC imaging efforts can be found on the CPTAC Imaging Proteomics page. CPTAC Imaging Special Interest Group You can join the CPTAC Imaging Special Interest Group to be notified of webinars & data releases, collaborate on common data wrangling tasks and seek out partners to explore research hypotheses! Artifacts from previous webinars such as slide decks and video recordings can be found on the CPTAC SIG Webinars page.",
+  "url": "https://www.cancerimagingarchive.net/collection/cptac-brca/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "citeAs": "National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC). (2020). The Clinical Proteomic Tumor Analysis Consortium Breast Invasive Carcinoma Collection (CPTAC-BRCA) (Version 1) [Data set]. The Cancer Imaging Archive. https://doi.org/10.7937/TCIA.CAEM-YS80",
+  "keywords": [
+    "CPTAC-BRCA",
+    "Collection",
+    "Breast Cancer",
+    "Breast",
+    "Human"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-44423",
+      "name": "package",
+      "contentUrl": "https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjU4MyIsInBhc3Njb2RlIjoiNTc5NmFiNGY2MzA1MzBlYTE2YTA3YjQxYzM5NmYzMDgzZDcwODkxOSIsInBhY2thZ2VfaWQiOiI1ODMiLCJlbWFpbCI6ImhlbHBAY2FuY2VyaW1hZ2luZ2FyY2hpdmUubmV0In0=",
+      "encodingFormat": [
+        "image/tiff"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Tissue Slide Images",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "44423"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Tissue Slide Images"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Pathology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Whole Slide Image"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "SVS"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "transfer package"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "113.29 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "PathDB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://pathdb.cancerimagingarchive.net/eaglescope/dist/?configurl=%2Fsystem%2Ffiles%2Fcollectionmetadata%2F202401%2Fcohort_builder_01-27-2024.json&filterState=%5B%7B%22id%22%3A%22collection%22%2C%22title%22%3A%22TCIA+Collection%22%2C%22field%22%3A%22collection%22%2C%22operation%22%3A%22eq%22%2C%22values%22%3A%22CPTAC-BRCA%22%7D%5D"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-44423",
+      "name": "Tissue Slide Images",
+      "description": "TCIA current download record 44423 for CPTAC-BRCA.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-44423/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44423/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-44423/download_id": "44423",
+          "download-44423/download_url": "https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjU4MyIsInBhc3Njb2RlIjoiNTc5NmFiNGY2MzA1MzBlYTE2YTA3YjQxYzM5NmYzMDgzZDcwODkxOSIsInBhY2thZ2VfaWQiOiI1ODMiLCJlbWFpbCI6ImhlbHBAY2FuY2VyaW1hZ2luZ2FyY2hpdmUubmV0In0=",
+          "download-44423/search_url": "https://pathdb.cancerimagingarchive.net/eaglescope/dist/?configurl=%2Fsystem%2Ffiles%2Fcollectionmetadata%2F202401%2Fcohort_builder_01-27-2024.json&filterState=%5B%7B%22id%22%3A%22collection%22%2C%22title%22%3A%22TCIA+Collection%22%2C%22field%22%3A%22collection%22%2C%22operation%22%3A%22eq%22%2C%22values%22%3A%22CPTAC-BRCA%22%7D%5D",
+          "download-44423/file_object_id": "file-44423",
+          "download-44423/download_types": [
+            "Pathology Images"
+          ],
+          "download-44423/data_types": [
+            "Whole Slide Image"
+          ],
+          "download-44423/file_types": [
+            "SVS"
+          ],
+          "download-44423/download_artifact_role": "transfer package",
+          "download-44423/access_mechanism": "Aspera",
+          "download-44423/downstream_access_system": "Aspera",
+          "download-44423/search_system": "PathDB",
+          "download-44423/access_level": "open",
+          "download-44423/license_label": "CC BY 4.0",
+          "download-44423/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-44423/subjects": 134,
+          "download-44423/images": 642,
+          "download-44423/download_requirements": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-brca/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/TCIA.CAEM-YS80"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "CPTAC-BRCA"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Collection"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/TCIA.CAEM-YS80"
+    }
+  ],
+  "dateModified": "2021-02-02",
+  "datePublished": "2020-11-10",
+  "version": "1",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "The CPTAC program requests that publications using data from this program include the following statement: \u201c Data used in this publication were generated by the National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC) .\u201d"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Krug, K., Jaehnig, E.J., Satpathy, S., Blumenberg, L., Karpova, A., Anurag, M., Miles, G., Mertins, P., Geffen, Y., Tang, L.C., Heiman, D.I., Cao, S., Maruvka, Y.E., Lei, J.T., Huang, C., Kothadia, R.B., Colaprico, A., Birger, C., Wang, J., Dou, Y., Wen, B., Shi, Z., Liao, Y., Wiznerowicz, M., Wyczalkowski, M.A., Chen, X.S., Kennedy, J.J., Paulovich, A.G., Thiagarajan, M., Kinsinger, C.R., Hiltke, T., Boja, E.S., Mesri, M., Robles, A.I., Rodriguez, H., Westbrook, T.F., Ding, L., Getz, G., Clauser, K.R., Feny\u00f6, D., Ruggles, K.V., Zhang, B., Mani, D.R., Carr, S.A., Ellis, M.J., Gillette, M.A., Avanessian, S.C., Cai, S., Chan, D., Chen, X., Edwards, N.J., Hoofnagle, A.N., Kane, M.H., Ketchum, K.A., Kuhn, E., Levine, D.A., Li, S., Liebler, D.C., Liu, T., Luo, J., Madhavan, S., Maher, C., McDermott, J.E., McGarvey, P.B., Oberti, M., Pandey, A., Payne, S.H., Ransohoff, D.F., Rivers, R.C., Rodland, K.D., Rudnick, P., Sanders, M.E., Shaw, K.M., Shih, I.-M., Slebos, R.J.C., Smith, R.D., Snyder, M., Stein, S.E., Tabb, D.L., Thangudu, R.R., Thomas, S., Wang, Y., White, F.M., Whiteaker, J.R., Whiteley, G.A., Zhang, H., Zhang, Z., Zhao, Y., Zhu, H. and Zimmerman, L.J. (2020) \u201cProteogenomic Landscape of Breast Cancer Tumorigenesis and Targeted Therapy,\u201d Cell, 183(5), pp. 1436-1456.e31. Available at: PMID: 33212010 DOI: 10.1016/j.cell.2020.10.036",
+      "identifier": "10.1016/j.cell.2020.10.036",
+      "url": "https://doi.org/10.1016/j.cell.2020.10.036"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jaehnig, E.J., Fernandez-Martinez, A., Vashist, T.D., Holt, M.V., Williams, L., Lei, J.T., Moon, C.I., Kim, B.-J., Dou, Y., Zhao, H., Korchina, V., Gibbs, R.A., Muzny, D.M., Doddapaneni, H., Perou, C.M., Carey, L.A., Robles, A.I., Hyslop, T., Wen, Y., McCart, L., Krek, A., Petralia, F., Miles, G., Kavuri, S.M., Gillette, M.A., Mani, D.R., Carr, S.A., Zhang, B., Ellis, M.J., Satpathy, S. and Anurag, M. (2025) \u201cProteogenomic analysis of the CALGB 40601 (Alliance) HER2+ breast cancer neoadjuvant trial reveals resistance biomarkers,\u201d Cell Reports Medicine, 6(6), p. 102154. Available at: PMID: 40480221 DOI: 10.1016/j.xcrm.2025.102154",
+      "identifier": "10.1016/j.xcrm.2025.102154",
+      "url": "https://doi.org/10.1016/j.xcrm.2025.102154"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Anurag, M., Jaehnig, E.J., Krug, K., Lei, J.T., Bergstrom, E.J., Kim, B.-J., Vashist, T.D., Huynh, A.M.T., Dou, Y., Gou, X., Huang, C., Shi, Z., Wen, B., Korchina, V., Gibbs, R.A., Muzny, D.M., Doddapaneni, H., Dobrolecki, L.E., Rodriguez, H., Robles, A.I., Hiltke, T., Lewis, M.T., Nangia, J.R., Nemati Shafaee, M., Li, S., Hagemann, I.S., Hoog, J., Lim, B., Osborne, C.K., Mani, D.R., Gillette, M.A., Zhang, B., Echeverria, G.V., Miles, G., Rimawi, M.F., Carr, S.A., Ademuyiwa, F.O., Satpathy, S. and Ellis, M.J. (2022) \u201cProteogenomic Markers of Chemotherapy Resistance and Response in Triple-Negative Breast Cancer,\u201d Cancer Discovery, 12(11), pp. 2586\u20132605. Available at: PMID: 36001024 DOI: https://doi.org/10.1158/2159-8290.cd-22-0200",
+      "identifier": "10.1158/2159-8290.cd-22-0200",
+      "url": "https://doi.org/10.1158/2159-8290.cd-22-0200"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Satpathy, S., Jaehnig, E.J., Krug, K., Kim, B.-J., Saltzman, A.B., Chan, D.W., Holloway, K.R., Anurag, M., Huang, C., Singh, P., Gao, A., Namai, N., Dou, Y., Wen, B., Vasaikar, S.V., Mutch, D., Watson, M.A., Ma, C., Ademuyiwa, F.O., Rimawi, M.F., Schiff, R., Hoog, J., Jacobs, S., Malovannaya, A., Hyslop, T., Clauser, K.R., Mani, D.R., Perou, C.M., Miles, G., Zhang, B., Gillette, M.A., Carr, S.A. and Ellis, M.J. (2020) \u201cMicroscaled proteogenomic methods for precision oncology,\u201d Nature Communications, 11(1). Available at: PMID: 31988290 DOI: https://doi.org/10.1038/s41467-020-14381-2 .",
+      "identifier": "10.1038/s41467-020-14381-2",
+      "url": "https://doi.org/10.1038/s41467-020-14381-2"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, K., Vendt, B., Smith, K., Freymann, J., Kirby, J., Koppel, P., Moore, S., Phillips, S., Maffitt, D., Pringle, M., Tarbox, L., & Prior, F. (2013). The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public Information Repository . In Journal of Digital Imaging (Vol. 26, Issue 6, pp. 1045\u20131057). Springer Science and Business Media LLC. https://doi.org/10.1007/s10278-013-9622-7",
+      "identifier": "10.1007/s10278-013-9622-7",
+      "url": "https://doi.org/10.1007/s10278-013-9622-7"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "open"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Open (Creative Commons)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "134"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: CPTAC; related_collections: CPTAC-AML; CPTAC-BRCA; CPTAC-CCRCC; CPTAC-CM; CPTAC-COAD; CPTAC-GBM; CPTAC-HNSCC; CPTAC-LSCC; CPTAC-LUAD; CPTAC-OV; CPTAC-PDA; CPTAC-SAR; CPTAC-UCEC; CPTAC-STAD; related_analysis_results: CPTAC-HNSCC-TUMOR-ANNOTATIONS; CPTAC-UCEC-TUMOR-ANNOTATIONS; CPTAC-PDA-TUMOR-ANNOTATIONS; CPTAC-CCRCC-TUMOR-ANNOTATIONS; CPTAC-GLIOBLASTOMA-CODEX"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA downstream access systems",
+      "value": [
+        "Aspera"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA search systems",
+      "value": [
+        "PathDB"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA external resources",
+      "value": [
+        "Clinical",
+        "Genomics",
+        "Proteomics"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has external clinical resource",
+      "value": true
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has TCIA clinical download",
+      "value": false
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-brca/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "CPTAC-BRCA Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-brca/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/collection/cptac-brca/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-brca/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/collection/cptac-brca/"
+          }
+        ]
+      }
+    }
+  ]
+}

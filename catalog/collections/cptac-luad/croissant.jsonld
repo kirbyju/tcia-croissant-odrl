@@ -1,0 +1,782 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/K9/TCIA.2018.PAT12TBS",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "The Clinical Proteomic Tumor Analysis Consortium Lung Adenocarcinoma Collection",
+  "alternateName": "CPTAC-LUAD",
+  "description": "This collection contains subjects from the National Cancer Institute\u2019s Clinical Proteomic Tumor Analysis Consortium Lung Adenocarcinoma (CPTAC-LUAD) cohort. CPTAC is a national effort to accelerate the understanding of the molecular basis of cancer through the application of large-scale proteome and genome analysis, or proteogenomics. Radiology and pathology images from CPTAC patients are being collected and made publicly available by The Cancer Imaging Archive to enable researchers to investigate cancer phenotypes which may correlate to corresponding proteomic, genomic and clinical data. Imaging from each cancer type will be contained in its own TCIA Collection, with the collection name \"CPTAC- cancertype \". Radiology imaging is collected from standard of care imaging performed on patients immediately before the pathological diagnosis, and from follow-up scans where available. For this reason the radiology image data sets are heterogeneous in terms of scanner modalities, manufacturers and acquisition protocols. Pathology imaging is collected as part of the CPTAC qualification workflow. All CPTAC cohorts are released as either a single combined cohort, or split into Discovery and Confirmatory where applicable. There are two main types of proteomic studies: discovery proteomics and targeted proteomics. The term \"discovery proteomics\" is in reference to \"untargeted\" identification and quantification of a maximal number of proteins in a biological or clinical sample. The term \u201ctargeted proteomics\u201d refers to quantitative measurements on a defined subset of total proteins in a biological or clinical sample, often following the completion of discovery proteomics studies to confirm interesting targets selected. Commonly used proteomic technologies and platforms are different types of mass spectrometry and protein microarrays depending on the needs, throughput and sample input requirement of an analysis, with further development on nanotechnologies and automation in the pipeline in order to improve the detection of low abundance proteins, increase throughput, and selectively reach a target protein in vivo . Once the protein targets of interest are identified, high-throughput targeted assays are developed for confirmatory studies: tests to affirm that the initial tests were accurate. A summary of CPTAC imaging efforts can be found on the CPTAC Imaging Proteomics page. CPTAC Imaging Special Interest Group You can join the CPTAC Imaging Special Interest Group to be notified of webinars & data releases, collaborate on common data wrangling tasks and seek out partners to explore research hypotheses! Artifacts from previous webinars such as slide decks and video recordings can be found on the CPTAC SIG Webinars page. On July 22, 2020 Shankha Satpathy presented about the consortium's proteogenomic analyses of CPTAC-LUAD. This deep dive into the LUAD genomic and proteomic datasets will help researchers better understand how these can be correlated with features derived from the imaging data. ( Download the slides )",
+  "url": "https://www.cancerimagingarchive.net/collection/cptac-luad/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "citeAs": "National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC). (2018). The Clinical Proteomic Tumor Analysis Consortium Lung Adenocarcinoma Collection (CPTAC-LUAD) (Version 13) [dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/k9/tcia.2018.pat12tbs",
+  "keywords": [
+    "CPTAC-LUAD",
+    "Collection",
+    "CT",
+    "MR",
+    "PT",
+    "Lung Adenocarcinoma",
+    "Lung",
+    "Human"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-44835",
+      "name": "TCIA-CPTAC-LUAD_v13_20250801.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/TCIA-CPTAC-LUAD_v13_20250801.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Images",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "44835"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Images"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Radiology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "CT",
+            "PT",
+            "MR"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "45.32 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "Imaging Data Commons (IDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://portal.imaging.datacommons.cancer.gov/explore/filters/?collection_id=cptac_luad&Modality=CT&Modality=MR&Modality=PT"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/TCIA-CPTAC-LUAD_v13_20250801-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-44839",
+      "name": "faspex",
+      "contentUrl": "https://faspex.cancerimagingarchive.net/aspera/faspex?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjEwOTUiLCJwYXNzY29kZSI6ImZkNDdkZGNmMGZiZTQyNWFlYWFhYmFiNzBjMTAxNzkzODcyZjcxODMiLCJwYWNrYWdlX2lkIjoiMTA5NSIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
+      "encodingFormat": [
+        "image/tiff"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Tissue Slide Images",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2025-08-01",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "44839"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Tissue Slide Images"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Pathology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Whole Slide Image"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "SVS"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "transfer package"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "431.5 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "PathDB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://pathdb.cancerimagingarchive.net/eaglescope/dist/?configurl=%2Fsystem%2Ffiles%2Fcollectionmetadata%2F202407%2Fcptac_metadata_07-09-2024.json&filterState=%5B%7B%22id%22%3A%22Tumor%22%2C%22title%22%3A%22Tumor%22%2C%22field%22%3A%22Tumor%22%2C%22operation%22%3A%22eq%22%2C%22values%22%3A%22LUAD%22%7D%5D"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-44835",
+      "name": "Images",
+      "description": "TCIA current download record 44835 for CPTAC-LUAD.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-44835/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/download_metadata",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44835/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-44835/download_id": "44835",
+          "download-44835/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/TCIA-CPTAC-LUAD_v13_20250801.tcia",
+          "download-44835/search_url": "https://portal.imaging.datacommons.cancer.gov/explore/filters/?collection_id=cptac_luad&Modality=CT&Modality=MR&Modality=PT",
+          "download-44835/file_object_id": "file-44835",
+          "download-44835/download_types": [
+            "Radiology Images"
+          ],
+          "download-44835/data_types": [
+            "CT",
+            "PT",
+            "MR"
+          ],
+          "download-44835/file_types": [
+            "DICOM"
+          ],
+          "download-44835/download_artifact_role": "manifest",
+          "download-44835/access_mechanism": "TCIA Data Retriever",
+          "download-44835/downstream_access_system": "Imaging Data Commons (IDC)",
+          "download-44835/search_system": "Imaging Data Commons (IDC)",
+          "download-44835/access_level": "open",
+          "download-44835/license_label": "CC BY 4.0",
+          "download-44835/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-44835/subjects": 38,
+          "download-44835/studies": 75,
+          "download-44835/series": 448,
+          "download-44835/images": 72555,
+          "download-44835/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/TCIA-CPTAC-LUAD_v13_20250801-nbia-digest.xlsx",
+          "download-44835/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-luad/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-44839",
+      "name": "Tissue Slide Images",
+      "description": "TCIA current download record 44839 for CPTAC-LUAD.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-44839/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-44839/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-44839/download_id": "44839",
+          "download-44839/download_url": "https://faspex.cancerimagingarchive.net/aspera/faspex?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjEwOTUiLCJwYXNzY29kZSI6ImZkNDdkZGNmMGZiZTQyNWFlYWFhYmFiNzBjMTAxNzkzODcyZjcxODMiLCJwYWNrYWdlX2lkIjoiMTA5NSIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
+          "download-44839/search_url": "https://pathdb.cancerimagingarchive.net/eaglescope/dist/?configurl=%2Fsystem%2Ffiles%2Fcollectionmetadata%2F202407%2Fcptac_metadata_07-09-2024.json&filterState=%5B%7B%22id%22%3A%22Tumor%22%2C%22title%22%3A%22Tumor%22%2C%22field%22%3A%22Tumor%22%2C%22operation%22%3A%22eq%22%2C%22values%22%3A%22LUAD%22%7D%5D",
+          "download-44839/file_object_id": "file-44839",
+          "download-44839/download_types": [
+            "Pathology Images"
+          ],
+          "download-44839/data_types": [
+            "Whole Slide Image"
+          ],
+          "download-44839/file_types": [
+            "SVS"
+          ],
+          "download-44839/download_artifact_role": "transfer package",
+          "download-44839/access_mechanism": "Aspera",
+          "download-44839/downstream_access_system": "Aspera",
+          "download-44839/search_system": "PathDB",
+          "download-44839/access_level": "open",
+          "download-44839/license_label": "CC BY 4.0",
+          "download-44839/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-44839/subjects": 243,
+          "download-44839/images": 1137,
+          "download-44839/download_requirements": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-luad/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/K9/TCIA.2018.PAT12TBS"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "CPTAC-LUAD"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Collection"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/K9/TCIA.2018.PAT12TBS"
+    }
+  ],
+  "dateModified": "2025-08-01",
+  "datePublished": "2018-02-14",
+  "version": "13",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "The CPTAC program requests that publications using data from this program include the following statement: \u201c Data used in this publication were generated by the National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC) .\u201d"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Satpathy, S., Clark, N.M., Chen, Y.-J., Hosseini, N., Chang, Y.-H., Hsiao, Y., Lei, J.T., Petralia, F., Chen, J.-S., Geffen, Y., Heiman, D.I., Paul, I., Cho, H., Hollenberg, M., Marino, G.B., Lin, K.-T., Mannan, R., White, C.J., Allen, J., Avanessian, S.C., Kane, M.H., Wolfe, A., Kinarivala, M., Liu, W., Anand, S., Lin, M.-W., Haines, M., Bergstrom, E.J., Hussey, G., Li, G.X., Mani, D.C., Fang, H., Jaehnig, E.J., Keshishian, H., Miller, B., Su, K.-Y., Hsiao, Y.-J., Hsu, H.-H., Hsieh, M.-S., Hsu, K.-H., Monovoukas, A., Gohsman, S., Thorup, J.R., Deng, Y., Akiyama, Y., Deng, E., Chen, E.S.-W., Krek, A., Espinoza, R., Ma, W., Charytonowicz, D., Sebra, R., Lin, J.-H., Chen, Y.-S., Hsu, Y.-C., Lin, Z.-S., Chen, K.-C., Yeh, C.-W., Wang, Y.-T., Lazar, A.J., Mesri, M., An, E., Zhang, X., Clauser, K.R., Feny\u00f6, D., Chinnaiyan, A.M., Zhang, B., Ding, L., Ruggles, K., Newton, C., Zhang, H., Wang, P., Hostetter, G., Omenn, G.S., Kumar-Sinha, C., Thiagarajan, M., Govindan, R., Paik, P., Parolia, A., Li, Q.K., Ma\u2019ayan, A., Getz, G.A., Dhanasekaran, S.M., Robles, A.I., Chang, G.-C., Yang, P.-C., Sung-Liang Yu, S.-L., Chen, H.-Y., Nesvizhskii, A.I., Carr, S.A., Mani, D.R., Cieslik, M.P., Chen, Y.-J., Gillette, M.A.*, the Taiwan Cancer Moonshot Program, Clinical Proteomic Tumor Analysis Consortium, Andric, Z. (2025). Integrative analysis of lung adenocarcinoma across diverse ethnicities and exposures. Cancer Cell. PMID: 40749670 DOI: 10.1016/j.ccell.2025.07.011",
+      "identifier": "10.1016/j.ccell.2025.07.011",
+      "url": "https://doi.org/10.1016/j.ccell.2025.07.011"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Gillette, M.A., Satpathy, S., Cao, S., Dhanasekaran, S.M., Vasaikar, S.V., Krug, K., Petralia, F., Li, Y., Liang, W.-W., Reva, B., Krek, A., Ji, J., Song, X., Liu, W., Hong, R., Yao, L., Blumenberg, L., Savage, S.R., Wendl, M.C., Wen, B., Li, K., Tang, L.C., MacMullan, M.A., Avanessian, S.C., Kane, M.H., Newton, C.J., Cornwell, M., Kothadia, R.B., Ma, W., Yoo, S., Mannan, R., Vats, P., Kumar-Sinha, C., Kawaler, E.A., Omelchenko, T., Colaprico, A., Geffen, Y., Maruvka, Y.E., da Veiga Leprevost, F., Wiznerowicz, M., G\u00fcm\u00fc\u015f, Z.H., Veluswamy, R.R., Hostetter, G., Heiman, D.I., Wyczalkowski, M.A., Hiltke, T., Mesri, M., Kinsinger, C.R., Boja, E.S., Omenn, G.S., Chinnaiyan, A.M., Rodriguez, H., Li, Q.K., Jewell, S.D., Thiagarajan, M., Getz, G., Zhang, B., Feny\u00f6, D., Ruggles, K.V., Cieslik, M.P., Robles, A.I., Clauser, K.R., Govindan, R., Wang, P., Nesvizhskii, A.I., Ding, L., Mani, D.R., Carr, S.A., Webster, A., Francis, A., Charamut, A., Paulovich, A.G., Perou, A.M., Godwin, A.K., Karnuta, A., Marrero-Oliveras, A., Hindenach, B., Pruetz, B., Kubisa, B., Druker, B.J., Birger, C., Jones, C.D., Valley, D.R., Rohrer, D.C., Zhou, D.C., Chan, D.W., Chesla, D., Clark, D.J., Rykunov, D., Tan, D., Ponomareva, E.V., Duffy, E., Burks, E.J., Schadt, E.E., Bergstrom, E.J., Fedorov, E.S., Malc, E., Wilson, G.D., Chen, H.-Q., Krzystek, H.M., Liu, H., Culpepper, H., Sun, H., Zhang, H., Day, J., Suh, J., Whiteaker, J.R., Eschbacher, J., McGee, J., Ketchum, K.A., Rodland, K.D., Robinson, K., Hoadley, K.A., Suzuki, K., Um, K.S., Elburn, K., Wang, L.-B., Chen, L., Hannick, L., Qi, L., Sokoll, L.J., Wojty\u015b, M., Domagalski, M.J., Gritsenko, M.A., Beasley, M.B., Monroe, M.E., Ellis, M.J., Dyer, M., Burke, M.C., Borucki, M., Sun, M.-H., Roehrl, M.H., Birrer, M.J., Noble, M., Schnaubelt, M., Vernon, M., Chaikin, M., Krotevich, M., Khan, M., Selvan, M.E., Roche, N., Edwards, N.J., Vatanian, N., Potapova, O., Grady, P., McGarvey, P.B., Mieczkowski, P., Hariharan, P., Madan, R., Thangudu, R.R., Smith, R.D., Welsh, R.J., Zelt, R., Mehra, R., Matteotti, R., Mareedu, S., Payne, S.H., Cottingham, S., Markey, S.P., Chugh, S., Smith, S., Tsang, S., Cai, S., Boca, S.M., Carter, S., Gabriel, S., De Young, S., Stein, S.E., Shankar, S., Krubit, T., Liu, T., Skelly, T., Bauer, T., Velvulou, U., Ozbek, U., Petyuk, V.A., Sovenko, V., Bocik, W.E., Maggio, W.W., Chen, X., Shi, Y., Wu, Y., Hu, Y., Liao, Y., Zhang, Z. and Shi, Z. (2020) \u201cProteogenomic Characterization Reveals Therapeutic Vulnerabilities in Lung Adenocarcinoma,\u201d Cell, 182(1), pp. 200-225.e35. Available at: PMID: 32649874 DOI: https://doi.org/10.1016/j.cell.2020.06.013"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, K., Vendt, B., Smith, K., Freymann, J., Kirby, J., Koppel, P., Moore, S., Phillips, S., Maffitt, D., Pringle, M., Tarbox, L., & Prior, F. (2013). The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public Information Repository . In Journal of Digital Imaging (Vol. 26, Issue 6, pp. 1045\u20131057). Springer Science and Business Media LLC. https://doi.org/10.1007/s10278-013-9622-7",
+      "identifier": "10.1007/s10278-013-9622-7",
+      "url": "https://doi.org/10.1007/s10278-013-9622-7"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "open"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Open (Creative Commons)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "244"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: CPTAC; related_collections: CPTAC-AML; CPTAC-BRCA; CPTAC-CCRCC; CPTAC-CM; CPTAC-COAD; CPTAC-GBM; CPTAC-HNSCC; CPTAC-LSCC; CPTAC-LUAD; CPTAC-OV; CPTAC-PDA; CPTAC-SAR; CPTAC-UCEC; CPTAC-STAD; related_analysis_results: CPTAC-HNSCC-TUMOR-ANNOTATIONS; CPTAC-UCEC-TUMOR-ANNOTATIONS; CPTAC-PDA-TUMOR-ANNOTATIONS; CPTAC-CCRCC-TUMOR-ANNOTATIONS; CPTAC-GLIOBLASTOMA-CODEX"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA downstream access systems",
+      "value": [
+        "Imaging Data Commons (IDC)",
+        "Aspera"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA search systems",
+      "value": [
+        "Imaging Data Commons (IDC)",
+        "PathDB"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA external resources",
+      "value": [
+        "Clinical",
+        "Genomics",
+        "Proteomics"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has external clinical resource",
+      "value": true
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has TCIA clinical download",
+      "value": false
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-luad/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "CPTAC-LUAD Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-luad/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/collection/cptac-luad/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-luad/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/collection/cptac-luad/"
+          }
+        ]
+      }
+    }
+  ]
+}

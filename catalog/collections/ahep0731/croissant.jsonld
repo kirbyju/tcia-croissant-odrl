@@ -1,0 +1,574 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/F2DB-8826",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "Risk-Based Therapy in Treating Younger Patients With Newly Diagnosed Liver Cancer",
+  "alternateName": "AHEP0731",
+  "description": "Demographic Summary of Available Imaging Characteristic Value (N = 190) Age (months) Mean \u00b1 SD: 25.3 \u00b1 29 Median (IQR): 17 (10-30.2) Range: 0-189 Sex Male: 120 (63%) Female: 70 (37%) Race Not Available Ethnicity Not Available This collection contains data from the National Cancer Institute Clinical Trial NCT00980460 , \"Risk-Based Therapy in Treating Younger Patients With Newly Diagnosed Liver Cancer.\" It was sponsored by NCI's Children\u2019s Oncology Group (COG) under study number AHEP0731. This phase III trial studies the side effects and how well risk-based therapy works in treating younger patients with newly diagnosed liver cancer. Select individual patient-level data from this trial can be requested from the NCTN/NCORP Data Archive. Trial Description Surgery, chemotherapy drugs (cancer fighting medicines), and when necessary, liver transplant, are the main current treatments for hepatoblastoma. The stage of the cancer is one factor used to decide the best treatment. Treating patients according to the risk group they are in may help get rid of the cancer, keep it from coming back, and decrease the side effects of chemotherapy. Hepatoblastoma treatment with curative intent requires surgical resection, but only about a third of newly diagnosed patients with hepatoblastoma have resectable disease at diagnosis. Patients who have upfront resection typically receive a total of 4\u20136 cycles of adjuvant chemotherapy post-surgery, with the combination of cisplatin, fluorouracil, and vincristine. The aim is to investigate whether event-free survival in children with hepatoblastoma who had complete resection at diagnosis could be maintained with two cycles of adjuvant chemotherapy. This multicentre, phase 3 trial was designed to test a risk-based treatment approach for children with hepatoblastoma, to diminish toxicity in low-risk patients, improve survival in intermediate-risk patients, and identify new agents that may be used in high-risk and recurrent patients. Patients were staged for risk classification using the Children\u2019s Oncology Group staging guidelines before the initiation of chemotherapy, with stage IV indicating metastatic disease. Pretreatment extent of disease (PRETEXT) grouping also was performed at the time of diagnosis and with any subsequent abdominal computed tomography or magnetic resonance imaging and was used to guide the surgical management but was not used for risk classification. The response rate and outcome to the combination of vincristine and irinotecan administered in an upfront window to children newly diagnosed with high-risk hepatoblastoma was determined. For Low-Risk patients CT chest was used for metastatic tumor response assessment. Abdominal Ultrasound was obtained at baseline. For Intermediate- and High-Risk patients abdominal ultrasound, CT and/or MRI was used for primary tumor response assessment and CT chest for metastatic tumor response assessment. Trial Outcomes Results of the trial for Low-Risk patients have been reported in the following publication: Katzenstein, H. M., Langham, M. R., Malogolowkin, M. H., Krailo, M. D., Towbin, A. J., McCarville, M. B., Finegold, M. J., Ranganathan, S., Dunn, S., McGahren, E. D., Tiao, G. M., O\u2019Neill, A. F., Qayed, M., Furman, W. L., Xia, C., Rodriguez-Galindo, C., & Meyers, R. L. (2019). Minimal adjuvant chemotherapy for children with hepatoblastoma resected at diagnosis (AHEP0731): a Children\u2019s Oncology Group, multicentre, phase 3 trial. The Lancet Oncology, 20(5), 719\u2013727. DOI: https://doi.org/10.1016/s1470-2045(18)30895-7 . Epub 2019 Apr 8. Erratum in: Lancet Oncol. 2019 May;20(5):e243. PMID: 30975630; PMCID: PMC6499702. Epub 2019 Apr 8. Erratum in: Lancet Oncol. 2019 May;20(5):e243. PMID: 30975630; PMCID: PMC6499702.",
+  "url": "https://www.cancerimagingarchive.net/collection/ahep0731/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+  ],
+  "citeAs": "Katzenstein, H., Langham, M., Malogolowkin, M., Krailo, M., Towbin, A., McCarville, M., Finegold, M., Ranganathan, S., Dunn, S., McGahren, E., Tiao, G., O'Neill, A., Qayed, M., Furman, W., Xia, C., Rodriguez-Galindo, C., Meyers, R. (2021). Risk-Based Therapy in Treating Younger Patients With Newly Diagnosed Liver Cancer (AHEP0731) (Version 3) [dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/f2db-8826",
+  "keywords": [
+    "AHEP0731",
+    "Collection",
+    "CT",
+    "MR",
+    "US",
+    "PT",
+    "XA",
+    "Hepatoblastoma",
+    "Liver",
+    "Human"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "odrl:Offer"
+      ],
+      "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "name": "TCIA NIH Controlled Data Access Policy",
+      "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+      "odrl:permission": {
+        "@type": "odrl:Permission",
+        "odrl:action": {
+          "@id": "odrl:use",
+          "name": "Use"
+        },
+        "odrl:duty": {
+          "@type": "odrl:Duty",
+          "odrl:action": {
+            "@id": "odrl:obtainConsent",
+            "name": "Obtain required access approval"
+          }
+        }
+      }
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-43507",
+      "name": "AHEP0731_CTDC_manifest_v03_20251104.csv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/AHEP0731_CTDC_manifest_v03_20251104.csv",
+      "encodingFormat": [
+        "text/csv"
+      ],
+      "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "TCIA NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:duty": {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:obtainConsent",
+                "name": "Obtain required access approval"
+              }
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+        }
+      ],
+      "description": "Images",
+      "license": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "dateModified": "2025-11-04",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "43507"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Images"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "controlled"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Radiology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "CT",
+            "US",
+            "MR",
+            "PT",
+            "XA"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "220.94 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Clinical Translational Data Commons (CTDC)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/AHEP0731_v3_20251104_Restricted-nbia-digest.xlsx"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-43507",
+      "name": "Images",
+      "description": "TCIA current download record 43507 for AHEP0731.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-43507/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/download_metadata",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-43507/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-43507/download_id": "43507",
+          "download-43507/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/AHEP0731_CTDC_manifest_v03_20251104.csv",
+          "download-43507/file_object_id": "file-43507",
+          "download-43507/download_types": [
+            "Radiology Images"
+          ],
+          "download-43507/data_types": [
+            "CT",
+            "US",
+            "MR",
+            "PT",
+            "XA"
+          ],
+          "download-43507/file_types": [
+            "DICOM"
+          ],
+          "download-43507/download_artifact_role": "manifest",
+          "download-43507/access_mechanism": "TCIA Data Retriever",
+          "download-43507/downstream_access_system": "Clinical Translational Data Commons (CTDC)",
+          "download-43507/access_level": "controlled",
+          "download-43507/license_label": "NIH Controlled Data Access Policy",
+          "download-43507/license_url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "download-43507/subjects": 190,
+          "download-43507/studies": 855,
+          "download-43507/series": 5704,
+          "download-43507/images": 417972,
+          "download-43507/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/AHEP0731_v3_20251104_Restricted-nbia-digest.xlsx",
+          "download-43507/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "TCIA NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:duty": {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:obtainConsent",
+                "name": "Obtain required access approval"
+              }
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ahep0731/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/F2DB-8826"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "AHEP0731"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Collection"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/F2DB-8826"
+    }
+  ],
+  "dateModified": "2025-11-04",
+  "datePublished": "2020-12-18",
+  "version": "3",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Katzenstein, H. M., Langham, M. R., Malogolowkin, M. H., Krailo, M. D., Towbin, A. J., McCarville, M. B., Finegold, M. J., Ranganathan, S., Dunn, S., McGahren, E. D., Tiao, G. M., O\u2019Neill, A. F., Qayed, M., Furman, W. L., Xia, C., Rodriguez-Galindo, C., & Meyers, R. L. (2019). Minimal adjuvant chemotherapy for children with hepatoblastoma resected at diagnosis (AHEP0731): a Children\u2019s Oncology Group, multicentre, phase 3 trial . The Lancet Oncology, 20(5), 719\u2013727. https://doi.org/10.1016/s1470-2045(18)30895-7",
+      "identifier": "10.1016/s1470-2045(18)30895-7",
+      "url": "https://doi.org/10.1016/s1470-2045(18)30895-7"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, K., Vendt, B., Smith, K., Freymann, J., Kirby, J., Koppel, P., Moore, S., Phillips, S., Maffitt, D., Pringle, M., Tarbox, L., & Prior, F. (2013). The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public Information Repository . In Journal of Digital Imaging (Vol. 26, Issue 6, pp. 1045\u20131057). Springer Science and Business Media LLC. https://doi.org/10.1007/s10278-013-9622-7",
+      "identifier": "10.1007/s10278-013-9622-7",
+      "url": "https://doi.org/10.1007/s10278-013-9622-7"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "controlled"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Controlled"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "190"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: NCTN; related_collections: A091105; ACNS0332; AHEP0731; AHOD0831; ARAR0331; AREN0532; AREN0533; AREN0534; CALGB50303; EA1141; S0819; ACRIN 6698; ACRIN-CONTRALATERAL-BREAST-MR; ACRIN-DSC-MR-BRAIN; ACRIN-FLT-BREAST; ACRIN-FMISO-BRAIN; ACRIN-HNSCC-FDG-PET-CT; ACRIN-NSCLC-FDG-PET; CT COLONOGRAPHY; HEAD-NECK-CETUXIMAB; ISPY1; ISPY2; NRG-1308; NSCLC-CETUXIMAB; EAY131; related_analysis_results: CALGB50303-TUMOR-ANNOTATIONS; AHOD0831-TUMOR-ANNOTATIONS; AREN0532-TUMOR-ANNOTATIONS; AREN0534-TUMOR-ANNOTATIONS; AREN0533-TUMOR-ANNOTATIONS; ACNS0332-TUMOR-ANNOTATIONS"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA downstream access systems",
+      "value": [
+        "Clinical Translational Data Commons (CTDC)"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA external resources",
+      "value": [
+        "Clinical"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has external clinical resource",
+      "value": true
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has TCIA clinical download",
+      "value": false
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ahep0731/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "AHEP0731 Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ahep0731/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/collection/ahep0731/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ahep0731/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/collection/ahep0731/"
+          }
+        ]
+      }
+    }
+  ]
+}

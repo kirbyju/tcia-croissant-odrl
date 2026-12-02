@@ -168,6 +168,7 @@
           "url": "https://creativecommons.org/licenses/by/4.0/"
         }
       ],
+      "description": "SAROS Segmentations",
       "contentSize": "86.97 MB",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "dateModified": "2023-11-20",
@@ -176,6 +177,11 @@
           "@type": "PropertyValue",
           "name": "TCIA download id",
           "value": "46289"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "SAROS Segmentations"
         },
         {
           "@type": "PropertyValue",
@@ -237,6 +243,7 @@
           "url": "https://creativecommons.org/licenses/by/4.0/"
         }
       ],
+      "description": "Segmentation Information Spreadsheet",
       "contentSize": "176.55 KB",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "dateModified": "2023-11-20",
@@ -245,6 +252,11 @@
           "@type": "PropertyValue",
           "name": "TCIA download id",
           "value": "46291"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Segmentation Information Spreadsheet"
         },
         {
           "@type": "PropertyValue",
@@ -287,7 +299,7 @@
     {
       "@type": "cr:RecordSet",
       "@id": "download-46289",
-      "name": "Segmentation",
+      "name": "SAROS Segmentations",
       "description": "TCIA current download record 46289 for SAROS.",
       "dataType": "sc:DataDownload",
       "key": {
@@ -407,7 +419,7 @@
     {
       "@type": "cr:RecordSet",
       "@id": "download-46291",
-      "name": "Radiomic Feature",
+      "name": "Segmentation Information Spreadsheet",
       "description": "TCIA current download record 46291 for SAROS.",
       "dataType": "sc:DataDownload",
       "key": {

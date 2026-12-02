@@ -15,6 +15,19 @@ download recordset. Croissant formally defines the CSV fields, keys, access
 conditions, and provenance; the CSV supplies the retrieval inventory and
 detailed metadata.
 
+## Current catalog
+
+The [published catalog](catalog/README.md) contains access-summary Croissant
+files for every visible dataset in its validated stable snapshot, with a
+[machine-readable index](catalog/tcia_croissant_index.json) and
+[source/output manifest](catalog/tcia_croissant_manifest.json). It is refreshed
+hourly when the stable source release or generator changes, including updates
+and withdrawals. See [publication and automation details](docs/catalog-publication.md).
+
+FileObject names now retain the linked file's URL basename and extension;
+human download labels remain in RecordSet names and metadata. This lets TDR
+save a `Patient Mapping` attachment under its actual WordPress CSV filename.
+
 ## What Is Included
 
 ```text

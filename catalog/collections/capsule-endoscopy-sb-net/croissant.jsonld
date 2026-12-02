@@ -1,0 +1,456 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/3gtw-y703",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "Diagnostic Utility of Small Bowel Capsule Endoscopy in Small Bowel Neuroendocrine Tumors: Imaging and Correlation with Surgical Resection",
+  "alternateName": "Capsule-Endoscopy-SB-NET",
+  "description": "Abstract The Small Bowel Neuroendocrine Tumors (SB-NET) imaging dataset is derived from a prospective observational study of the Natural History of Familial Carcinoid Tumor ( NCT00646022 ) which included 174 asymptomatic subjects. Patients underwent screening including history, physical examination; laboratory evaluation; upper and lower endoscopy; Small Bowel Capsule Endoscopy (SB-CE); and radiologic imaging. Patients with an abnormal SB-CE and/or 18F-DOPA PET scan suggestive of NET were recommended for surgical exploration. Of the patients who underwent surgery 32 had positive SB-CE and had small intestinal neuroendocrine tumors at surgery. Archived SB-CE full length videos from 20 patients were retrieved and reviewed. Abnormalities consistent with Small Intestine Neuroendocrine Tumors (SI-NET) tumors were identified by expert readers. For each abnormality a .jpg and .mpg image was de-identified and stored. The dataset is made available as a training or test set of curated images to improve automated detection of SB-NET tumors. Introduction Malignant neuroendocrine tumors (NETs) are the most common malignancies in the small intestine (SI) (see Tang 2024 , Kacmaz 2021 , Scott 2020 ). SI-NETs are clinically silent tumors because of their location and slow growth arising from serotonin-producing enterochromaffin cells. Tumors are often detected late when they are symptomatic due to advanced disease because of increased tumor burden. Most SI-NET tumors are sporadic (non-familial) and usually present with a single tumor causing obstruction, pain or bleeding and an intra-abdominal mass on imaging. More recent studies suggest that these tumors can be familial in 26% of cases and are characterized by the presence of multiple synchronous tumors (see Gangi 2018 , Sei 2015 ). The non-specific symptomatology, rarity of the tumor and early spread accounts for the delay in diagnosis (average delay of 9.2 years) and advanced stage at presentation (see Basuroy 2018 ). Thus, a majority of patients will present with regional or distant disease. Fortunately, because of the slow growing nature of neuroendocrine tumors the 5 year relative survival rates can be as high as 72% for patients with metastatic disease (see Kacmaz 2021 ). However, patients over age 50, with poorly differentiated histology and tumor size greater than 2 cm have shorter 5 year relative survival rates of 45.3%. (see Kacmaz 2021 , Scott 2020 ) . Since its introduction in 2001, small bowel capsule endoscopy (SB-CE) is a non-invasive method that enables remote video examination of the small bowel (see Iddan 2000 ). Because it is less traumatic than Device Assisted Enteroscopy (DAE) and more sensitive than contrast enterography, it is indicated as a method of evaluating obscure gastrointestinal bleeding, abnormal small bowel imaging and for diagnosing or staging inflammatory bowel disease (see Ma 2016 , Gerson 2015 ). Current guideline recommendations regarding the specific roles of SB-CE and DAE (see Gerson 2015 ) in evaluating SI-NETs are not well defined because of the rare nature of this entity (see Noujaim 2017 , van Tuyl 2006 , Frilling 2014 ). Although SB-CE and DAE are often part of the diagnostic evaluation for suspected SI-NET tumors, the utility of these two procedures was highly variable in their accuracy. The variation in diagnostic yield (33%-80%) can be attributed to the limited and small number of retrospective studies available (see Noujaim 2017 , van Tuyl 2006 , Frilling 2014 ). The familial form identifies an at-risk group for whom screening and surveillance allows an early detection approach to this rare disease. Because first -degree relatives in affected families have an overall 50% risk of SB-NET and penetrance is age dependent, SB-CE is an attractive modality to evaluate asymptomatic family members. SB-CE is widely available, relatively low cost and low risk and provides detailed high-resolution visualization of the small bowel. One of the limitations of SB-CE is the need to review a lengthy video recording comprised of thousands of frames in which only a single frame may contain the abnormal image. Artificial Intelligence technologies are already being implemented to support SB-CE processing. However, because of the rarity of this tumor, training current AI systems with a curated data set may improve the accuracy of SB-NET detection (see Dray 2021 , Saito 2020 , Piccirelli 2025 , Xie 2024 ). A set of SB-CE studies representing a subset of patients in our long term Familial Neuroendocrine Tumor cohort who underwent surgery and were found to have SB-NET are provided as a resource for developers of SB-CE image recognition systems. Methods Subject Inclusion and Exclusion Criteria The majority of the studies were performed from 2008 to 2015. Patient characteristics are described in a recent publication. In brief, patients were asymptomatic with a family history of \u2265 2 family members with SI-NET, mean age was 58.9 years and 42.9% were male and all white. Patients who had surgery had either a positive SB-CE or 18F-DOPA PET. Although this patient population represents a group with familial risk, the SB-NET tumors are identical to those with sporadic SB-NET tumors. Data Acquisition SB-CE was performed using the Pill Cam SB1 or SB2 capsule endoscopy system (Given Imaging, Yoqneam, Israel). Patients were on clear liquids for 24 hours then fasted overnight. Capsules were swallowed with a mixture of water and 40 mg of simethicone elixir. For those patients unable to swallow the capsule was placed endoscopically into the duodenum. The position of the capsule in the small bowel was performed and for those capsules not in the small bowel within 4 hours endoscopic placement into the duodenum was performed. The SB-CE study duration totaled 8 to 12 hours. The capsule studies were reviewed by an expert capsule reader who was blinded to the results of other imaging data. Lesions were considered positive based on established visual criteria including the presence of a smooth, protruding, or ulcerated submucosal mass with white-light reflection. Lesions were further characterized as \u201cdefinite\u201d or \u201cpossible\u201d and an estimate of the number of discrete lesions recorded. Definite and possible SB-CE studies were considered positive for surgical referral. The videos selected for this data set were reviewed again by an experienced capsule reader and both \u201cdefinite\u201d and \u201cpossible\u201d lesions selected. Data Analysis RAPID Imaging files are proprietary and both raw data from the capsule and the entire processed video in its proprietary format are not available. Thus, image preprocessing is not available. The RAPID software does allow for de-identification of selected images as .jpg files and selected sequences of images as .mpg files. Abnormal images were initially identified according to the clinical protocol implemented at the time of the study. All studies were reviewed again by an expert capsule reader and images and sequences considered positive or possibly positive were de- identified. For each patient any positive image was identified, de-identified and stored as a .jpg image and set of .mpg sequences. Usage Notes Data is organized in the following file structure. Each file represents an individual patient and contains 2 subfiles representing the .jpg images and the .mpg image. The file naming conventions is as follows: Patient abnormal image = SBNET_XX_IMG_YY Patient abnormal image sequence = SBNET_XX_CLP_YY where XX is patient number; YY is image number. Each image sequence is numbered to correlate with the corresponding abnormal image. It is recognized that some of the images may be false positive in the sense that although the patient is known to have SB-NET, there is no method to correlate the location or appearance of the image with the surgical findings.",
+  "url": "https://www.cancerimagingarchive.net/collection/capsule-endoscopy-sb-net/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "citeAs": "Wank, S., Korman, L., Tang, D., Lim, R., Forbes, J., Ellsbury, K., Auh, S., Trivedi, A., Chen, C.C., Hughes, M. (2025) Diagnostic Utility of Small Bowel Capsule Endoscopy in Small Bowel Neuroendocrine Tumors: Imaging and Correlation with Surgical Resection (Capsule-Endoscopy-SB-NET) version 1 [Dataset]. The Cancer Imaging Archive. DOI: 10.7937/3gtw-y703",
+  "keywords": [
+    "Capsule-Endoscopy-SB-NET",
+    "Collection",
+    "Other",
+    "Neuroendocrine Tumors (all sites)",
+    "Neuroendocrine Carcinoma",
+    "Small Intestine",
+    "Human"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-52333",
+      "name": "faspex",
+      "contentUrl": "https://faspex.cancerimagingarchive.net/aspera/faspex?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjEwOTYiLCJwYXNzY29kZSI6IjAyZDIwZDhlNzg1YzgxMGI3ZjlkMDJlNGY0NTdkMTM4YWE2YjVkZmQiLCJwYWNrYWdlX2lkIjoiMTA5NiIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
+      "encodingFormat": [
+        "application/octet-stream"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Capsule Endoscopy excerpts of small intestine with abnormalities",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2025-08-07",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "52333"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Capsule Endoscopy excerpts of small intestine with abnormalities"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Capsule Endoscopy"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "JPG",
+            "MPG"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "transfer package"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "275 MB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download metadata",
+          "value": "https://www.cancerimagingarchive.net/wp-content/uploads/Capsule-Endoscopy-SB-NET_acquisition_metadata.csv"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-52333",
+      "name": "Capsule Endoscopy excerpts of small intestine with abnormalities",
+      "description": "TCIA current download record 52333 for Capsule-Endoscopy-SB-NET.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-52333/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/download_metadata",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-52333/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-52333/download_id": "52333",
+          "download-52333/download_url": "https://faspex.cancerimagingarchive.net/aspera/faspex?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjEwOTYiLCJwYXNzY29kZSI6IjAyZDIwZDhlNzg1YzgxMGI3ZjlkMDJlNGY0NTdkMTM4YWE2YjVkZmQiLCJwYWNrYWdlX2lkIjoiMTA5NiIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
+          "download-52333/file_object_id": "file-52333",
+          "download-52333/download_types": [
+            "Other"
+          ],
+          "download-52333/data_types": [
+            "Capsule Endoscopy"
+          ],
+          "download-52333/file_types": [
+            "JPG",
+            "MPG"
+          ],
+          "download-52333/download_artifact_role": "transfer package",
+          "download-52333/access_mechanism": "Aspera",
+          "download-52333/downstream_access_system": "Aspera",
+          "download-52333/access_level": "open",
+          "download-52333/license_label": "CC BY 4.0",
+          "download-52333/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-52333/subjects": 20,
+          "download-52333/images": 270,
+          "download-52333/download_metadata": "https://www.cancerimagingarchive.net/wp-content/uploads/Capsule-Endoscopy-SB-NET_acquisition_metadata.csv",
+          "download-52333/download_requirements": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/capsule-endoscopy-sb-net/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/3gtw-y703"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "Capsule-Endoscopy-SB-NET"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Collection"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/3gtw-y703"
+    }
+  ],
+  "dateModified": "2025-09-12",
+  "datePublished": "2025-08-08",
+  "version": "1",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Tang, D., Lim, R., Korman, L., Forbes, J., Ellsbury, K., Auh, S., Trivedi, A., Chen, C. C., Hughes, M., & Wank, S. (2024). Performance of capsule endoscopy for the detection of small intestinal neuroendocrine tumors in familial carcinoid: a prospective single-site study . Gastrointestinal Endoscopy, 99(2), 227\u2013236. DOI: 10.1016/j.gie.2023.08.024"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "open"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Open (Creative Commons)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "20"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: Community; related_collections: 4D-LUNG; AAPM-RT-MAC; ADRENAL-ACC-KI67-SEG; AML-CYTOMORPHOLOGY_LMU; AML-CYTOMORPHOLOGY_MLL_HELMHOLTZ; ANTI-PD-1_LUNG; ANTI-PD-1_MELANOMA; B-MODE-AND-CEUS-LIVER; BONE-MARROW-CYTOMORPHOLOGY_MLL_HELMHOLTZ_FRAUNHOFER; BRAIN-TR-GAMMAKNIFE; BRAIN-TUMOR-PROGRESSION; BREAST-CANCER-SCREENING-DBT; BREAST-DIAGNOSIS; BREAST-MRI-NACT-PILOT; BURDENKO-GBM-PROGRESSION; C4KC-KITS; CBIS-DDSM; CC-RADIOMICS-PHANTOM; CC-RADIOMICS-PHANTOM-2; CC-RADIOMICS-PHANTOM-3; CC-TUMOR-HETEROGENEITY; CMMD; C-NMC-2019; COLORECTAL-LIVER-METASTASES; CRC_FFPE-CODEX_CELLNEIGHS; CT-LYMPH-NODES; CT-ORG; CT-PHANTOM4RADIOMICS; CTPRED-SUNITINIB-PANNET; CT-VS-PET-VENTILATION-IMAGING; DRO-TOOLKIT; DUKE-BREAST-CANCER-MRI; EXACT; HCC-TACE-SEG; HEAD-NECK-PET-CT; HEAD-NECK-RADIOMICS-HN1; HNSCC; HNSCC-3DCT-RT; HNSCC-MIF-MIHC-COMPARISON; IVYGAP; LCTSC; LDCT-AND-PROJECTION-DATA; LGG-1P19QDELETION; LIDC-IDRI; LUNG-FUSED-CT-PATHOLOGY; LUNG-PET-CT-DX; LUNGCT-DIAGNOSIS; MIMM_SBILAB; MOUSE-ASTROCYTOMA; MOUSE-MAMMARY; MRI-DIR; NAF-PROSTATE; NSCLC-RADIOGENOMICS; NSCLC-RADIOMICS; NSCLC-RADIOMICS-GENOMICS; NSCLC-RADIOMICS-INTEROBSERVER1; OPC-RADIOMICS; OSTEOSARCOMA-TUMOR-ASSESSMENT; PANCREAS-CT; PANCREATIC-CT-CBCT-SEG; PEDIATRIC-CT-SEG; PELVIC-REFERENCE-DATA; POST-NAT-BRCA; PROSTATE-FUSED-MRI-PATHOLOGY; PROSTATE-3T; PROSTATE-ANATOMICAL-EDGE-CASES; PROSTATE-DIAGNOSIS; PROSTATE-MRI; PROSTATE-MRI-US-BIOPSY; PROSTATEX; REMBRANDT; SLN-BREAST; SN-AM; SOFT-TISSUE-SARCOMA; SPIE-AAPM-LUNG-CT-CHALLENGE; STAGEII-COLORECTAL-CT; UCSF-PDGM; UPENN-GBM; VESTIBULAR-SCHWANNOMA-SEG; RHUH-GBM; CATCH; CDD-CESM; DLBCL-MORPHOLOGY; FDG-PET-CT-LESIONS; GAMMAKNIFE-HIPPOCAMPAL; GLIS-RT; HEALTHY-TOTAL-BODY-CTS; HER2-TUMOR-ROIS; HUNGARIAN-COLORECTAL-SCREENING; MENINGIOMA-SEG-CLASS; NADT-PROSTATE; OVARIAN-BEVACIZUMAB-RESPONSE; PCA_BX_3DPATHOLOGY; RADCURE; REMIND; VESTIBULAR-SCHWANNOMA-MC-RC; HE-VS-MPM; BREAST-LESIONS-USG; ADVANCED-MRI-BREAST-LESIONS; PRETREAT-METSTOBRAIN-MASKS; PTRC-HGSOC; CODEX-IMAGING-OF-HCC; Spine-Mets-CT-SEG; DFCI-BCH-BWH-PEDs-HGG; HNC-IMRT-70-33; MEDIASTINAL-LYMPH-NODE-SEG; HISTOLOGYHSI-GB; BRATS-AFRICA; UCSD-PTGBM; RPA-Head-and-Neck-Lymph-Nodes; BCBM-RadioGenomics; MU-Glioma-Post; Brain-Mets-Lung-MRI-Path-Segs; Yale-Brain-Mets-Longitudinal; CT4Harmonization-Multicentric; PSMA-PET-CT-Lesions; Capsule-Endoscopy-SB-NET; HistologyHSI-BC-Recurrence; AURORA-Metastatic-Breast-Multiomics; VESTIBULAR-SCHWANNOMA-MC-RC2; HANCOCK; BraTS-PEDs; TP53-Precursor-Lesions; QIBA-CT-1C; QIBA-CT-LIVER-PHANTOM; UTSW-Glioma; Spinal-Multiple-Myeloma-SEG; UCSD-VS-Longitudinal; Pedi-Cranial-CT-Healthy; UCSD-BMETS-Longitudinal; FHCC-PTRC-Melanoma; related_analysis_results: BRATS-TCGA-GBM; BRATS-TCGA-LGG; HEAD-NECK-CT-ATLAS; Oropharyngeal-Radiomics-Outcomes; MRQY-QUALITY-MEASURES; RSNA-ASNR-MICCAI-BRATS-2021; ISPY1-TUMOR-SEG-RADIOMICS; PROSTATEX-SEG-ZONES; IVYGAP-RADIOMICS; PLETHORA; PAN-CANCER-NUCLEI-SEG; TCGA-OV-PROTEOGENOMICS; RADIOMICS-TUMOR-PHENOTYPES; ISBI-MR-PROSTATE-2013; LUMINALB-BREAST-MR-ENHANCEMENT; SAROS; PROSTATEX-SEG-HIRES; DI-CUBED-REPORTS; CROWDS-CURE-2018; DICOM-SR-BREAST-CLINICAL; RIDER-LUNGCT-SEG; DICOM-LIDC-IDRI-NODULES; DICOM-GLIOMA-SEG; CROWDS-CURE-2017; TIL-WSI-TCGA; NSCLC-RADIOGENOMICS-STANFORD; LUAD-CT-SURVIVAL; TCGA-LGG-MASK; GLIOBLASTOMA-GENOMIC-MAPPING; PULMONARY-NODULES-SEGMENTATION; TCGA-GBM-QI-RADIOGENOMICS; TOMPEI-CMMD; NLST-New-lesion-LongCT; QIBA-VOLCT-1B; LIDC-annot-NLST501"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA downstream access systems",
+      "value": [
+        "Aspera"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/capsule-endoscopy-sb-net/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "Capsule-Endoscopy-SB-NET Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/capsule-endoscopy-sb-net/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/collection/capsule-endoscopy-sb-net/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/capsule-endoscopy-sb-net/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/collection/capsule-endoscopy-sb-net/"
+          }
+        ]
+      }
+    }
+  ]
+}

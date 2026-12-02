@@ -1,0 +1,680 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/ce1t-ea12",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "Multi-scale signaling and tumor evolution in high-grade gliomas",
+  "alternateName": "CPTAC-Glioblastoma-CODEX",
+  "description": "Co-detection by indexing (CODEX) based multiplexed imaging was performed on 18 samples from 12 patients, including 8 treatment-naive IDH-wt glioblastoma (GBM), 6 post-treatment recurrent IDH-wt GBM from matching patients, 2 IDH-mut grade 4 astrocytoma and 2 normal adjacent brain. Hematoxylin and Eosin staining on adjacent sections was also included for pathological annotation. Patient inclusion criteria: Only histopathologically defined adult GBMs, grade 4 IDH-mutant astrocytomas and normal adjacent brain tissue were considered. Clinical data were obtained from the tissue source sites and reviewed for correctness and completeness of data. Imaging protocol: A panel of 25 CODEX antibodies were designed for the human brain. Carrier-free antibodies were verified for their specificity by using immunofluorescence (IF) staining in multiple channels. Once verified, antibodies were conjugated using Akoya Antibody Conjugation Kit (Akoya Biosciences, SKU 7000009) with a barcode (Akoya Biosciences) assigned based on the IF staining results. Several common markers were directly purchased through Akoya Biosciences. CODEX staining and imaging were performed according to the manufacturer\u2019s instruction (CODEX User Manual - Rev C). Briefly, 5 \u03bcm FFPE sections were placed on APTES (Sigma, #440140) coated coverslips and baked at 60\u00b0C overnight before deparaffinization. The next day, tissues were incubated in xylene, rehydrated in ethanol, and washed in ddH2O before antigen retrieval with TE buffer, pH 9 (Genemed, #10-0046) in boiling water for 10 min in a pressure cooker. Sections were then blocked using the blocking buffer (CODEX staining kit, SKU 7000008) and stained with the 25-marker antibody panel to a volume of 200 \u00b5l for 3 hours at room temperature in a humidified chamber. Imaging of the CODEX multicycle experiment was performed using Keyence fluorescence microscope (model BZ-X810) equipped with a Nikon CFI Plan Apo \u03bb 20x/0.75 objective, the CODEX instrument (Akoya Biosciences, USA), and CODEX Instrument Manager (CIM) (Akoya Biosciences, USA). The raw images were then stitched and processed using the CODEX processor (Akoya Biosciences, USA). After multiplex imaging was completed, hematoxylin and eosin (H&E) staining was performed on the adjacent section from the same tissue. Imaging analysis description: Multiplex images were segmented using the Mesmer pretrained nuclei + membrane segmentation model in the Deepcell cell segmentation library. The DAPI channel was used as the nuclei segmentation image, and CD45, CD8, CD31, CD4, HLA-DR, GFAP, CD68 channels were merged and used as the membrane segmentation image. Following segmentation, cells were classified with gating strategy (Endothelial cells: CD31+, macrophages: IBA1+ and/or CD163+, malignant cells: OLIG2+ and/or GFAP+, CD4 T cell: CD4+ and IBA1-, CD8 T cell: CD8+ and IBA-, monocyte/granulocyte: CD11b+). To eliminate batch effects, marker thresholds were set manually for each image. Benefit to researchers: This dataset can serve as a resource to further understand the spatial cellular organization in IDH-mut and IDH-with high-grade gliomas, as well as primary and recurrent (post-treatment) glioblastoma.",
+  "url": "https://www.cancerimagingarchive.net/analysis-result/cptac-glioblastoma-codex/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "citeAs": "Liu, J., Cao, S., Imbach, K. J., Gritsenko, M. A., Lih, T.-S. M., Kyle, J. E., Yaron, T. M., Binder, Z. A., Li, Y., Strunilin, I., Wang, Y.-T., Tsai, C.-F., Ma, W., Chen, L., Clark, N. M., Shinkle, A., Naser Al Deen, N., Caravan, W., Houston, A., \u2026 Ding, L. (2024). Multi-scale signaling and tumor evolution in high-grade gliomas (CPTAC-Glioblastoma-CODEX) (Version 1) [Data set]. The Cancer Imaging Archive. https://doi.org/10.7937/ce1t-ea12",
+  "keywords": [
+    "CPTAC-Glioblastoma-CODEX",
+    "Analysis Result",
+    "Glioblastoma",
+    "Astrocytoma",
+    "Brain",
+    "Human"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-48969",
+      "name": "package",
+      "contentUrl": "https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjkyNyIsInBhc3Njb2RlIjoiYjg2YjIxOWNiNGI5OTY5NmQ4YTJkN2VkYzIzZjY5NGI3NDk3MmUyMCIsInBhY2thZ2VfaWQiOiI5MjciLCJlbWFpbCI6ImhlbHBAY2FuY2VyaW1hZ2luZ2FyY2hpdmUubmV0In0=",
+      "encodingFormat": [
+        "image/tiff"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Histopathology Images",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2024-07-10",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "48969"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Histopathology Images"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "CODEX images",
+            "Whole Slide Image"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "TIFF"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "transfer package"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "148 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "PathDB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://pathdb.cancerimagingarchive.net/eaglescope/dist/?configurl=/system/files/collectionmetadata/202407/CPTAC-Glioblastoma-CODEX_07-09-2024.json"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-48973",
+      "name": "CPTAC-Glioblastoma-CODEX_metadata.xlsx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/CPTAC-Glioblastoma-CODEX_metadata.xlsx",
+      "encodingFormat": [
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Clinical Data",
+      "contentSize": "14 KB",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2024-07-23",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "48973"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Clinical Data"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Pathology Detail",
+            "Follow-Up"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "XLSX"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "14 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-48969",
+      "name": "Histopathology Images",
+      "description": "TCIA current download record 48969 for CPTAC-Glioblastoma-CODEX.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-48969/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48969/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-48969/download_id": "48969",
+          "download-48969/download_url": "https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjkyNyIsInBhc3Njb2RlIjoiYjg2YjIxOWNiNGI5OTY5NmQ4YTJkN2VkYzIzZjY5NGI3NDk3MmUyMCIsInBhY2thZ2VfaWQiOiI5MjciLCJlbWFpbCI6ImhlbHBAY2FuY2VyaW1hZ2luZ2FyY2hpdmUubmV0In0=",
+          "download-48969/search_url": "https://pathdb.cancerimagingarchive.net/eaglescope/dist/?configurl=/system/files/collectionmetadata/202407/CPTAC-Glioblastoma-CODEX_07-09-2024.json",
+          "download-48969/file_object_id": "file-48969",
+          "download-48969/download_types": [],
+          "download-48969/data_types": [
+            "CODEX images",
+            "Whole Slide Image"
+          ],
+          "download-48969/file_types": [
+            "TIFF"
+          ],
+          "download-48969/download_artifact_role": "transfer package",
+          "download-48969/access_mechanism": "Aspera",
+          "download-48969/downstream_access_system": "Aspera",
+          "download-48969/search_system": "PathDB",
+          "download-48969/access_level": "open",
+          "download-48969/license_label": "CC BY 4.0",
+          "download-48969/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-48969/subjects": 12,
+          "download-48969/images": 52,
+          "download-48969/download_requirements": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/cptac-glioblastoma-codex/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-48973",
+      "name": "Clinical Data",
+      "description": "TCIA current download record 48973 for CPTAC-Glioblastoma-CODEX.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-48973/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-48973/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48973/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48973/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48973/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48973/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48973/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48973/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48973/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48973/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48973/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48973/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-48973/subjects",
+          "dataType": "sc:Integer"
+        }
+      ],
+      "data": [
+        {
+          "download-48973/download_id": "48973",
+          "download-48973/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/CPTAC-Glioblastoma-CODEX_metadata.xlsx",
+          "download-48973/file_object_id": "file-48973",
+          "download-48973/download_types": [],
+          "download-48973/data_types": [
+            "Pathology Detail",
+            "Follow-Up"
+          ],
+          "download-48973/file_types": [
+            "XLSX"
+          ],
+          "download-48973/download_artifact_role": "data file",
+          "download-48973/access_mechanism": "direct download",
+          "download-48973/access_level": "open",
+          "download-48973/license_label": "CC BY 4.0",
+          "download-48973/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-48973/subjects": 12
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/cptac-glioblastoma-codex/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/ce1t-ea12"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "CPTAC-Glioblastoma-CODEX"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Analysis Result"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/ce1t-ea12"
+    }
+  ],
+  "dateModified": "2024-07-23",
+  "datePublished": "2024-07-10",
+  "version": "1",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Liu, J., Cao, S., Imbach, K. J., Gritsenko, M. A., Lih, T.-S. M., Kyle, J. E., Yaron-Barir, T. M., Binder, Z. A., Li, Y., Strunilin, I., Wang, Y.-T., Tsai, C.-F., Ma, W., Chen, L., Clark, N. M., Shinkle, A., Naser Al Deen, N., Caravan, W., Houston, A., \u2026 Ding, L. (2024). Multi-scale signaling and tumor evolution in high-grade gliomas. In Cancer Cell (Vol. 42, Issue 7, pp. 1217-1238.e19). Elsevier BV. PMID: 38981438 DOI: https://doi.org/10.1016/j.ccell.2024.06.004 The members of the National Cancer Institute Clinical Proteomic Tumor Analysis Consortium are listed here .",
+      "identifier": "10.1016/j.ccell.2024.06.004",
+      "url": "https://doi.org/10.1016/j.ccell.2024.06.004"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, K., Vendt, B., Smith, K., Freymann, J., Kirby, J., Koppel, P., Moore, S., Phillips, S., Maffitt, D., Pringle, M., Tarbox, L., & Prior, F. (2013). The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public Information Repository . In Journal of Digital Imaging (Vol. 26, Issue 6, pp. 1045\u20131057). Springer Science and Business Media LLC. https://doi.org/10.1007/s10278-013-9622-7",
+      "identifier": "10.1007/s10278-013-9622-7",
+      "url": "https://doi.org/10.1007/s10278-013-9622-7"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "open"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Open (Creative Commons)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "12"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: CPTAC; related_collections: CPTAC-AML; CPTAC-BRCA; CPTAC-CCRCC; CPTAC-CM; CPTAC-COAD; CPTAC-GBM; CPTAC-HNSCC; CPTAC-LSCC; CPTAC-LUAD; CPTAC-OV; CPTAC-PDA; CPTAC-SAR; CPTAC-UCEC; CPTAC-STAD; related_analysis_results: CPTAC-HNSCC-TUMOR-ANNOTATIONS; CPTAC-UCEC-TUMOR-ANNOTATIONS; CPTAC-PDA-TUMOR-ANNOTATIONS; CPTAC-CCRCC-TUMOR-ANNOTATIONS; CPTAC-GLIOBLASTOMA-CODEX"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA downstream access systems",
+      "value": [
+        "Aspera"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA search systems",
+      "value": [
+        "PathDB"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA external resources",
+      "value": [
+        "Clinical",
+        "Genomics",
+        "Proteomics"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has external clinical resource",
+      "value": true
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has TCIA clinical download",
+      "value": true
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/cptac-glioblastoma-codex/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "CPTAC-Glioblastoma-CODEX Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/cptac-glioblastoma-codex/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/analysis-result/cptac-glioblastoma-codex/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/cptac-glioblastoma-codex/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/analysis-result/cptac-glioblastoma-codex/"
+          }
+        ]
+      }
+    }
+  ]
+}

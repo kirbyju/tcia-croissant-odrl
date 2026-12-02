@@ -1,0 +1,3518 @@
+[
+  {
+    "file": "collections/4d-lung/croissant.jsonld",
+    "expected_name": "Data from 4D Lung Imaging of NSCLC Patients",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Data from 4D Lung Imaging of NSCLC Patients",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/a091105/croissant.jsonld",
+    "expected_name": "Sorafenib Tosylate in Treating Patients With Desmoid Tumors or Aggressive Fibromatosis",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Sorafenib Tosylate in Treating Patients With Desmoid Tumors or Aggressive Fibromatosis",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/a091105-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for Sorafenib Tosylate in Treating Patients With Desmoid Tumors or Aggressive Fibromatosis",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for Sorafenib Tosylate in Treating Patients With Desmoid Tumors or Aggressive Fibromatosis",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/aapm-rt-mac/croissant.jsonld",
+    "expected_name": "AAPM RT-MAC Grand Challenge 2019",
+    "stock_reader": {
+      "loaded": true,
+      "name": "AAPM RT-MAC Grand Challenge 2019",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/acns0332/croissant.jsonld",
+    "expected_name": "Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed, Previously Untreated, High-Risk Medulloblastoma/PNET",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed, Previously Untreated, High-Risk Medulloblastoma/PNET",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/acns0332-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed, Previously Untreated, High-Risk Medulloblastoma/PNET",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed, Previously Untreated, High-Risk Medulloblastoma/PNET",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/acrin-6685-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for ACRIN-HNSCC-FDG-PET-CT Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for ACRIN-HNSCC-FDG-PET-CT Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/acrin-6698/croissant.jsonld",
+    "expected_name": "ACRIN 6698/I-SPY2 Breast DWI: DWI in Assessing Treatment Response in Patients With Breast Cancer Receiving Neoadjuvant Chemotherapy (ACRIN6698)",
+    "stock_reader": {
+      "loaded": true,
+      "name": "ACRIN 6698/I-SPY2 Breast DWI: DWI in Assessing Treatment Response in Patients With Breast Cancer Receiving Neoadjuvant Chemotherapy (ACRIN6698)",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/acrin-contralateral-breast-mr/croissant.jsonld",
+    "expected_name": "Magnetic Resonance Imaging in Women Recently Diagnosed With Unilateral Breast Cancer (ACRIN-6667)",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Magnetic Resonance Imaging in Women Recently Diagnosed With Unilateral Breast Cancer (ACRIN-6667)",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/acrin-dsc-mr-brain/croissant.jsonld",
+    "expected_name": "Bevacizumab and Irinotecan or Temozolomide in Treating Patients With Recurrent or Refractory Glioblastoma Multiforme or Gliosarcoma (ACRIN 6677/RTOG 0625)",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Bevacizumab and Irinotecan or Temozolomide in Treating Patients With Recurrent or Refractory Glioblastoma Multiforme or Gliosarcoma (ACRIN 6677/RTOG 0625)",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/acrin-flt-breast/croissant.jsonld",
+    "expected_name": "PHASE II STUDY OF FLUORINE-18 3'-DEOXY-3'-FLUOROTHYMIDINE (F-18-FLT) IN INVASIVE BREAST CANCER (ACRIN 6688)",
+    "stock_reader": {
+      "loaded": true,
+      "name": "PHASE II STUDY OF FLUORINE-18 3'-DEOXY-3'-FLUOROTHYMIDINE (F-18-FLT) IN INVASIVE BREAST CANCER (ACRIN 6688)",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/acrin-fmiso-brain/croissant.jsonld",
+    "expected_name": "MULTICENTER, PHASE II ASSESSMENT OF TUMOR HYPOXIA IN GLIOBLASTOMA USING 18F-FLUOROMISONIDAZOLE (FMISO) WITH PET AND MRI (ACRIN 6684)",
+    "stock_reader": {
+      "loaded": true,
+      "name": "MULTICENTER, PHASE II ASSESSMENT OF TUMOR HYPOXIA IN GLIOBLASTOMA USING 18F-FLUOROMISONIDAZOLE (FMISO) WITH PET AND MRI (ACRIN 6684)",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/acrin-hnscc-fdg-pet-ct/croissant.jsonld",
+    "expected_name": "FDG-PET/\u200bCT in Assessing the Tumor and Planning Neck Surgery in Patients With Newly Diagnosed H&N Cancer (ACRIN6685)",
+    "stock_reader": {
+      "loaded": true,
+      "name": "FDG-PET/\u200bCT in Assessing the Tumor and Planning Neck Surgery in Patients With Newly Diagnosed H&N Cancer (ACRIN6685)",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/acrin-nsclc-fdg-pet/croissant.jsonld",
+    "expected_name": "Positron Emission Tomography Pre- and Post-treatment Assessment for Locally Advanced Nonsmall Cell Lung Carcinoma (ACRIN 6668)",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Positron Emission Tomography Pre- and Post-treatment Assessment for Locally Advanced Nonsmall Cell Lung Carcinoma (ACRIN 6668)",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/adrenal-acc-ki67-seg/croissant.jsonld",
+    "expected_name": "Voxel-level segmentation of pathologically-proven Adrenocortical carcinoma with Ki-67 expression",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Voxel-level segmentation of pathologically-proven Adrenocortical carcinoma with Ki-67 expression",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/advanced-mri-breast-lesions/croissant.jsonld",
+    "expected_name": "Standard and Delayed Contrast-Enhanced MRI of Malignant and Benign Breast Lesions with Histological and Clinical Supporting Data",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Standard and Delayed Contrast-Enhanced MRI of Malignant and Benign Breast Lesions with Histological and Clinical Supporting Data",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ahep0731/croissant.jsonld",
+    "expected_name": "Risk-Based Therapy in Treating Younger Patients With Newly Diagnosed Liver Cancer",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Risk-Based Therapy in Treating Younger Patients With Newly Diagnosed Liver Cancer",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/ahep0731-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for Risk-Based Therapy in Treating Younger Patients With Newly Diagnosed Liver Cancer",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for Risk-Based Therapy in Treating Younger Patients With Newly Diagnosed Liver Cancer",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ahod0831/croissant.jsonld",
+    "expected_name": "Combination Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed Hodgkin Lymphoma",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Combination Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed Hodgkin Lymphoma",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/ahod0831-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for Combination Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed Hodgkin Lymphoma",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for Combination Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed Hodgkin Lymphoma",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/aml-cytomorphology_lmu/croissant.jsonld",
+    "expected_name": "A Single-cell Morphological Dataset of Leukocytes from AML Patients and Non-malignant Controls",
+    "stock_reader": {
+      "loaded": true,
+      "name": "A Single-cell Morphological Dataset of Leukocytes from AML Patients and Non-malignant Controls",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/aml-cytomorphology_mll_helmholtz/croissant.jsonld",
+    "expected_name": "A morphological dataset of white blood cells from patients with four different genetic AML entities and non-malignant controls",
+    "stock_reader": {
+      "loaded": true,
+      "name": "A morphological dataset of white blood cells from patients with four different genetic AML entities and non-malignant controls",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/anti-pd-1_lung/croissant.jsonld",
+    "expected_name": "Anti-PD-1 Immunotherapy Lung",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Anti-PD-1 Immunotherapy Lung",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/anti-pd-1_melanoma/croissant.jsonld",
+    "expected_name": "Anti-PD-1 Immunotherapy Melanoma",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Anti-PD-1 Immunotherapy Melanoma",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/arar0331/croissant.jsonld",
+    "expected_name": "Radiation Therapy, Amifostine, and Chemotherapy in Treating Young Patients With Newly Diagnosed Nasopharyngeal Cancer",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Radiation Therapy, Amifostine, and Chemotherapy in Treating Young Patients With Newly Diagnosed Nasopharyngeal Cancer",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/arar0331-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for Radiation Therapy, Amifostine, and Chemotherapy in Treating Young Patients With Newly Diagnosed Nasopharyngeal Cancer Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for Radiation Therapy, Amifostine, and Chemotherapy in Treating Young Patients With Newly Diagnosed Nasopharyngeal Cancer Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/aren0532/croissant.jsonld",
+    "expected_name": "Vincristine, Dactinomycin, and Doxorubicin With or Without Radiation Therapy or Observation Only in Treating Younger Patients Who Are Undergoing Surgery for Newly Diagnosed Stage I, Stage II, or Stage III Wilms' Tumor",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Vincristine, Dactinomycin, and Doxorubicin With or Without Radiation Therapy or Observation Only in Treating Younger Patients Who Are Undergoing Surgery for Newly Diagnosed Stage I, Stage II, or Stage III Wilms' Tumor",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/aren0532-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for Vincristine, Dactinomycin, and Doxorubicin With or Without Radiation Therapy or Observation Only in Treating Younger Patients Who Are Undergoing Surgery for Newly Diagnosed Stage I, II, or III Wilms' Tumor",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for Vincristine, Dactinomycin, and Doxorubicin With or Without Radiation Therapy or Observation Only in Treating Younger Patients Who Are Undergoing Surgery for Newly Diagnosed Stage I, II, or III Wilms' Tumor",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/aren0533/croissant.jsonld",
+    "expected_name": "Combination Chemotherapy With or Without Radiation Therapy in Treating Young Patients With Newly Diagnosed Stage III or Stage IV Wilms Tumor",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Combination Chemotherapy With or Without Radiation Therapy in Treating Young Patients With Newly Diagnosed Stage III or Stage IV Wilms Tumor",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/aren0533-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for Combination Chemotherapy With or Without Radiation Therapy in Treating Young Patients With Newly Diagnosed Stage III or Stage IV Wilms Tumor",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for Combination Chemotherapy With or Without Radiation Therapy in Treating Young Patients With Newly Diagnosed Stage III or Stage IV Wilms Tumor",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/aren0534/croissant.jsonld",
+    "expected_name": "Combination Chemotherapy and Surgery in Treating Young Patients With Wilms Tumor",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Combination Chemotherapy and Surgery in Treating Young Patients With Wilms Tumor",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/aren0534-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for Combination Chemotherapy and Surgery in Treating Young Patients With Wilms Tumor",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for Combination Chemotherapy and Surgery in Treating Young Patients With Wilms Tumor",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/aurora-metastatic-breast-multiomics/croissant.jsonld",
+    "expected_name": "Multiomics in primary and metastatic breast tumors from the AURORA US network finds microenvironment and epigenetic drivers of metastasis",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Multiomics in primary and metastatic breast tumors from the AURORA US network finds microenvironment and epigenetic drivers of metastasis",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/b-mode-and-ceus-liver/croissant.jsonld",
+    "expected_name": "Ultrasound data of a variety of liver masses",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Ultrasound data of a variety of liver masses",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/bcbm-radiogenomics/croissant.jsonld",
+    "expected_name": "MRI Dataset of Metastatic Breast Cancer to the Brain with Expert-reviewed Segmentations and Tumor-derived Radiomic Features",
+    "stock_reader": {
+      "loaded": true,
+      "name": "MRI Dataset of Metastatic Breast Cancer to the Brain with Expert-reviewed Segmentations and Tumor-derived Radiomic Features",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/croissant.jsonld",
+    "expected_name": "An Expert-Annotated Dataset of Bone Marrow Cytology in Hematologic Malignancies",
+    "stock_reader": {
+      "loaded": true,
+      "name": "An Expert-Annotated Dataset of Bone Marrow Cytology in Hematologic Malignancies",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/brain-mets-lung-mri-path-segs/croissant.jsonld",
+    "expected_name": "MR Imaging and Segmentations with Matched Brain Biopsy Pathology Slides from Patients with Brain Metastases from Primary Lung Cancer",
+    "stock_reader": {
+      "loaded": true,
+      "name": "MR Imaging and Segmentations with Matched Brain Biopsy Pathology Slides from Patients with Brain Metastases from Primary Lung Cancer",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/brain-tr-gammaknife/croissant.jsonld",
+    "expected_name": "Brain Tumor Recurrence Prediction after Gamma Knife Radiotherapy from MRI and Related DICOM-RT: An Open Annotated Dataset and Baseline Algorithm",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Brain Tumor Recurrence Prediction after Gamma Knife Radiotherapy from MRI and Related DICOM-RT: An Open Annotated Dataset and Baseline Algorithm",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/brain-tumor-progression/croissant.jsonld",
+    "expected_name": "Brain-Tumor-Progression",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Brain-Tumor-Progression",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/brats-africa/croissant.jsonld",
+    "expected_name": "Expanding the Brain Tumor Segmentation (BraTS) data to include African Populations",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Expanding the Brain Tumor Segmentation (BraTS) data to include African Populations",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/brats-peds/croissant.jsonld",
+    "expected_name": "The Brain Tumor Segmentation in Pediatric Magnetic Resonance Imaging",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Brain Tumor Segmentation in Pediatric Magnetic Resonance Imaging",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/brats-tcga-gbm/croissant.jsonld",
+    "expected_name": "Segmentation Labels and Radiomic Features for the Pre-operative Scans of the TCGA-GBM collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Segmentation Labels and Radiomic Features for the Pre-operative Scans of the TCGA-GBM collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/brats-tcga-lgg/croissant.jsonld",
+    "expected_name": "Segmentation Labels and Radiomic Features for the Pre-operative Scans of the TCGA-LGG collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Segmentation Labels and Radiomic Features for the Pre-operative Scans of the TCGA-LGG collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/breast-cancer-screening-dbt/croissant.jsonld",
+    "expected_name": "Breast Cancer Screening - Digital Breast Tomosynthesis",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Breast Cancer Screening - Digital Breast Tomosynthesis",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/breast-diagnosis/croissant.jsonld",
+    "expected_name": "BREAST-DIAGNOSIS",
+    "stock_reader": {
+      "loaded": true,
+      "name": "BREAST-DIAGNOSIS",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/breast-lesions-usg/croissant.jsonld",
+    "expected_name": "A Curated Benchmark Dataset for Ultrasound Based Breast Lesion Analysis",
+    "stock_reader": {
+      "loaded": true,
+      "name": "A Curated Benchmark Dataset for Ultrasound Based Breast Lesion Analysis",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/breast-mri-nact-pilot/croissant.jsonld",
+    "expected_name": "Single site breast DCE-MRI data and segmentations from patients undergoing neoadjuvant chemotherapy",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Single site breast DCE-MRI data and segmentations from patients undergoing neoadjuvant chemotherapy",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/breastdcedl_ispy2/croissant.jsonld",
+    "expected_name": "Curated, Segmented, and Deep Learning-Optimized I-SPY 2 MRI Dataset for Prediction of pCR, HR, and HER2 Status",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Curated, Segmented, and Deep Learning-Optimized I-SPY 2 MRI Dataset for Prediction of pCR, HR, and HER2 Status",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/burdenko-gbm-progression/croissant.jsonld",
+    "expected_name": "Burdenko's Glioblastoma Progression Dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Burdenko's Glioblastoma Progression Dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/c-nmc-2019/croissant.jsonld",
+    "expected_name": "C_NMC_2019 Dataset: ALL Challenge dataset of ISBI 2019",
+    "stock_reader": {
+      "loaded": true,
+      "name": "C_NMC_2019 Dataset: ALL Challenge dataset of ISBI 2019",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/c4kc-kits/croissant.jsonld",
+    "expected_name": "Data from the training set of the 2019 Kidney and Kidney Tumor Segmentation Challenge",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Data from the training set of the 2019 Kidney and Kidney Tumor Segmentation Challenge",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/calgb50303/croissant.jsonld",
+    "expected_name": "Rituximab and Combination Chemotherapy in Treating Patients With Diffuse Large B-Cell Non-Hodgkin's Lymphoma",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Rituximab and Combination Chemotherapy in Treating Patients With Diffuse Large B-Cell Non-Hodgkin's Lymphoma",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/calgb50303-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for Rituximab and Combination Chemotherapy in Treating Patients With Diffuse Large B-Cell Non-Hodgkin's Lymphoma",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for Rituximab and Combination Chemotherapy in Treating Patients With Diffuse Large B-Cell Non-Hodgkin's Lymphoma",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/capsule-endoscopy-sb-net/croissant.jsonld",
+    "expected_name": "Diagnostic Utility of Small Bowel Capsule Endoscopy in Small Bowel Neuroendocrine Tumors: Imaging and Correlation with Surgical Resection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Diagnostic Utility of Small Bowel Capsule Endoscopy in Small Bowel Neuroendocrine Tumors: Imaging and Correlation with Surgical Resection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/catch/croissant.jsonld",
+    "expected_name": "CAnine CuTaneous Cancer Histology Dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "CAnine CuTaneous Cancer Histology Dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cbis-ddsm/croissant.jsonld",
+    "expected_name": "Curated Breast Imaging Subset of Digital Database for Screening Mammography",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Curated Breast Imaging Subset of Digital Database for Screening Mammography",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cc-radiomics-phantom/croissant.jsonld",
+    "expected_name": "Credence Cartridge Radiomics Phantom CT Scans",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Credence Cartridge Radiomics Phantom CT Scans",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cc-radiomics-phantom-2/croissant.jsonld",
+    "expected_name": "Credence Cartridge Radiomics Phantom CT Scans with Controlled Scanning Approach",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Credence Cartridge Radiomics Phantom CT Scans with Controlled Scanning Approach",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cc-radiomics-phantom-3/croissant.jsonld",
+    "expected_name": "CT Phantom Scans for Head, Chest, and Controlled Protocols on 100 Scanners",
+    "stock_reader": {
+      "loaded": true,
+      "name": "CT Phantom Scans for Head, Chest, and Controlled Protocols on 100 Scanners",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cc-tumor-heterogeneity/croissant.jsonld",
+    "expected_name": "Cervical Cancer \u2013 Tumor Heterogeneity: Serial Functional and Molecular Imaging Across the Radiation Therapy Course in Advanced Cervical Cancer",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Cervical Cancer \u2013 Tumor Heterogeneity: Serial Functional and Molecular Imaging Across the Radiation Therapy Course in Advanced Cervical Cancer",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cdd-cesm/croissant.jsonld",
+    "expected_name": "Categorized Digital Database for Low energy and Subtracted Contrast Enhanced Spectral Mammography images",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Categorized Digital Database for Low energy and Subtracted Contrast Enhanced Spectral Mammography images",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cfb-gbm/croissant.jsonld",
+    "expected_name": "Pre and post treatment MRI and radiotherapy plans of patients with glioblastoma: the CFB-GBM cohort",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Pre and post treatment MRI and radiotherapy plans of patients with glioblastoma: the CFB-GBM cohort",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cmb-aml/croissant.jsonld",
+    "expected_name": "Cancer Moonshot Biobank - Acute Myeloid Leukemia Cancer Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Cancer Moonshot Biobank - Acute Myeloid Leukemia Cancer Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cmb-brca/croissant.jsonld",
+    "expected_name": "Cancer Moonshot Biobank - Invasive Breast Carcinoma Cancer Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Cancer Moonshot Biobank - Invasive Breast Carcinoma Cancer Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cmb-crc/croissant.jsonld",
+    "expected_name": "Cancer Moonshot Biobank - Colorectal Cancer Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Cancer Moonshot Biobank - Colorectal Cancer Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cmb-gec/croissant.jsonld",
+    "expected_name": "Cancer Moonshot Biobank - Gastroesophageal Cancer Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Cancer Moonshot Biobank - Gastroesophageal Cancer Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cmb-lca/croissant.jsonld",
+    "expected_name": "Cancer Moonshot Biobank - Lung Cancer Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Cancer Moonshot Biobank - Lung Cancer Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cmb-mel/croissant.jsonld",
+    "expected_name": "Cancer Moonshot Biobank - Melanoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Cancer Moonshot Biobank - Melanoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cmb-mml/croissant.jsonld",
+    "expected_name": "Cancer Moonshot Biobank - Multiple Myeloma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Cancer Moonshot Biobank - Multiple Myeloma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cmb-ov/croissant.jsonld",
+    "expected_name": "Cancer Moonshot Biobank - Ovarian Carcinoma Cancer Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Cancer Moonshot Biobank - Ovarian Carcinoma Cancer Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cmb-pca/croissant.jsonld",
+    "expected_name": "Cancer Moonshot Biobank - Prostate Cancer Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Cancer Moonshot Biobank - Prostate Cancer Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cmmd/croissant.jsonld",
+    "expected_name": "The Chinese Mammography Database",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Chinese Mammography Database",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/codex-imaging-of-hcc/croissant.jsonld",
+    "expected_name": "Highly multiplexed spatially resolved immune cell atlas of hepatocellular carcinoma",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Highly multiplexed spatially resolved immune cell atlas of hepatocellular carcinoma",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/colorectal-liver-metastases/croissant.jsonld",
+    "expected_name": "Preoperative CT and Survival Data for Patients Undergoing Resection of Colorectal Liver Metastases",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Preoperative CT and Survival Data for Patients Undergoing Resection of Colorectal Liver Metastases",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/covid-19-ar/croissant.jsonld",
+    "expected_name": "Chest Imaging with Clinical and Genomic Correlates Representing a Rural COVID-19 Positive Population",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Chest Imaging with Clinical and Genomic Correlates Representing a Rural COVID-19 Positive Population",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/covid-19-ny-sbu/croissant.jsonld",
+    "expected_name": "Stony Brook University COVID-19 Positive Cases",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Stony Brook University COVID-19 Positive Cases",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cptac-aml/croissant.jsonld",
+    "expected_name": "The Clinical Proteomic Tumor Analysis Consortium Acute Myeloid Leukemia Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Clinical Proteomic Tumor Analysis Consortium Acute Myeloid Leukemia Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cptac-brca/croissant.jsonld",
+    "expected_name": "The Clinical Proteomic Tumor Analysis Consortium Breast Invasive Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Clinical Proteomic Tumor Analysis Consortium Breast Invasive Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cptac-ccrcc/croissant.jsonld",
+    "expected_name": "The Clinical Proteomic Tumor Analysis Consortium Clear Cell Renal Cell Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Clinical Proteomic Tumor Analysis Consortium Clear Cell Renal Cell Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/cptac-ccrcc-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for The Clinical Proteomic Tumor Analysis Consortium Clear Cell Renal Cell Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for The Clinical Proteomic Tumor Analysis Consortium Clear Cell Renal Cell Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cptac-cm/croissant.jsonld",
+    "expected_name": "The Clinical Proteomic Tumor Analysis Consortium Cutaneous Melanoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Clinical Proteomic Tumor Analysis Consortium Cutaneous Melanoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cptac-coad/croissant.jsonld",
+    "expected_name": "The Clinical Proteomic Tumor Analysis Consortium Colon Adenocarcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Clinical Proteomic Tumor Analysis Consortium Colon Adenocarcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cptac-gbm/croissant.jsonld",
+    "expected_name": "The Clinical Proteomic Tumor Analysis Consortium Glioblastoma Multiforme Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Clinical Proteomic Tumor Analysis Consortium Glioblastoma Multiforme Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/cptac-glioblastoma-codex/croissant.jsonld",
+    "expected_name": "Multi-scale signaling and tumor evolution in high-grade gliomas",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Multi-scale signaling and tumor evolution in high-grade gliomas",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cptac-hnscc/croissant.jsonld",
+    "expected_name": "The Clinical Proteomic Tumor Analysis Consortium Head and Neck Squamous Cell Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Clinical Proteomic Tumor Analysis Consortium Head and Neck Squamous Cell Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/cptac-hnscc-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for The Clinical Proteomic Tumor Analysis Consortium Head and Neck Squamous Cell Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for The Clinical Proteomic Tumor Analysis Consortium Head and Neck Squamous Cell Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cptac-lscc/croissant.jsonld",
+    "expected_name": "The Clinical Proteomic Tumor Analysis Consortium Lung Squamous Cell Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Clinical Proteomic Tumor Analysis Consortium Lung Squamous Cell Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cptac-luad/croissant.jsonld",
+    "expected_name": "The Clinical Proteomic Tumor Analysis Consortium Lung Adenocarcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Clinical Proteomic Tumor Analysis Consortium Lung Adenocarcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cptac-ov/croissant.jsonld",
+    "expected_name": "The Clinical Proteomic Tumor Analysis Consortium Ovarian Serous Cystadenocarcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Clinical Proteomic Tumor Analysis Consortium Ovarian Serous Cystadenocarcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cptac-pda/croissant.jsonld",
+    "expected_name": "The Clinical Proteomic Tumor Analysis Consortium Pancreatic Ductal Adenocarcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Clinical Proteomic Tumor Analysis Consortium Pancreatic Ductal Adenocarcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/cptac-pda-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for The Clinical Proteomic Tumor Analysis Consortium Pancreatic Ductal Adenocarcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for The Clinical Proteomic Tumor Analysis Consortium Pancreatic Ductal Adenocarcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cptac-sar/croissant.jsonld",
+    "expected_name": "The Clinical Proteomic Tumor Analysis Consortium Sarcomas Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Clinical Proteomic Tumor Analysis Consortium Sarcomas Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cptac-stad/croissant.jsonld",
+    "expected_name": "The Clinical Proteomic Tumor Analysis Consortium Stomach Adenocarcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Clinical Proteomic Tumor Analysis Consortium Stomach Adenocarcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/cptac-ucec/croissant.jsonld",
+    "expected_name": "The Clinical Proteomic Tumor Analysis Consortium Uterine Corpus Endometrial Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Clinical Proteomic Tumor Analysis Consortium Uterine Corpus Endometrial Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/cptac-ucec-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for The Clinical Proteomic Tumor Analysis Consortium Uterine Corpus Endometrial Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for The Clinical Proteomic Tumor Analysis Consortium Uterine Corpus Endometrial Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/crc_ffpe-codex_cellneighs/croissant.jsonld",
+    "expected_name": "High-dimensional imaging of colorectal carcinoma and other tumors with 50+ markers",
+    "stock_reader": {
+      "loaded": true,
+      "name": "High-dimensional imaging of colorectal carcinoma and other tumors with 50+ markers",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/crowds-cure-2017/croissant.jsonld",
+    "expected_name": "Crowds Cure Cancer: Data collected at the RSNA 2017 annual meeting",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Crowds Cure Cancer: Data collected at the RSNA 2017 annual meeting",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/crowds-cure-2018/croissant.jsonld",
+    "expected_name": "Crowds Cure Cancer: Data collected at the RSNA 2018 annual meeting",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Crowds Cure Cancer: Data collected at the RSNA 2018 annual meeting",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ct-colonography/croissant.jsonld",
+    "expected_name": "The National CT Colonography Trial (ACRIN 6664)",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The National CT Colonography Trial (ACRIN 6664)",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ct-images-in-covid-19/croissant.jsonld",
+    "expected_name": "CT Images in COVID-19",
+    "stock_reader": {
+      "loaded": true,
+      "name": "CT Images in COVID-19",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ct-lymph-nodes/croissant.jsonld",
+    "expected_name": "A new 2.5 D representation for lymph node detection in CT",
+    "stock_reader": {
+      "loaded": true,
+      "name": "A new 2.5 D representation for lymph node detection in CT",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ct-org/croissant.jsonld",
+    "expected_name": "CT volumes with multiple organ segmentations",
+    "stock_reader": {
+      "loaded": true,
+      "name": "CT volumes with multiple organ segmentations",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ct-phantom4radiomics/croissant.jsonld",
+    "expected_name": "Task-Based Anthropomorphic CT Phantom for Radiomics Stability and Discriminatory Power Analyses",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Task-Based Anthropomorphic CT Phantom for Radiomics Stability and Discriminatory Power Analyses",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ct-vs-pet-ventilation-imaging/croissant.jsonld",
+    "expected_name": "CT Ventilation as a Functional Imaging Modality for Lung Cancer Radiotherapy",
+    "stock_reader": {
+      "loaded": true,
+      "name": "CT Ventilation as a Functional Imaging Modality for Lung Cancer Radiotherapy",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ct4harmonization-multicentric/croissant.jsonld",
+    "expected_name": "A Multi-Centric Anthropomorphic 3D CT Phantom-Based Benchmark Dataset for Harmonization",
+    "stock_reader": {
+      "loaded": true,
+      "name": "A Multi-Centric Anthropomorphic 3D CT Phantom-Based Benchmark Dataset for Harmonization",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ctpred-sunitinib-pannet/croissant.jsonld",
+    "expected_name": "Prediction of Sunitinib Efficacy using Computed Tomography in Patients with Pancreatic Neuroendocrine Tumors",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Prediction of Sunitinib Efficacy using Computed Tomography in Patients with Pancreatic Neuroendocrine Tumors",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/dfci-bch-bwh-peds-hgg/croissant.jsonld",
+    "expected_name": "MR imaging of pediatric subjects with high-grade gliomas",
+    "stock_reader": {
+      "loaded": true,
+      "name": "MR imaging of pediatric subjects with high-grade gliomas",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/di-cubed-reports/croissant.jsonld",
+    "expected_name": "SDTM datasets of clinical data and measurements for selected cancer collections to TCIA",
+    "stock_reader": {
+      "loaded": true,
+      "name": "SDTM datasets of clinical data and measurements for selected cancer collections to TCIA",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/dicom-glioma-seg/croissant.jsonld",
+    "expected_name": "DICOM-SEG Conversions for TCGA-LGG and TCGA-GBM Segmentation Datasets",
+    "stock_reader": {
+      "loaded": true,
+      "name": "DICOM-SEG Conversions for TCGA-LGG and TCGA-GBM Segmentation Datasets",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/dicom-lidc-idri-nodules/croissant.jsonld",
+    "expected_name": "Standardized representation of the TCIA LIDC-IDRI annotations using DICOM",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Standardized representation of the TCIA LIDC-IDRI annotations using DICOM",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/dicom-sr-breast-clinical/croissant.jsonld",
+    "expected_name": "DICOM SR of clinical data and measurement for breast cancer collections to TCIA",
+    "stock_reader": {
+      "loaded": true,
+      "name": "DICOM SR of clinical data and measurement for breast cancer collections to TCIA",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/dlbcl-morphology/croissant.jsonld",
+    "expected_name": "H&E and immunohistochemical stain images of 209 cases of diffuse large B-cell lymphoma linked with cytogenetic features and clinical outcomes",
+    "stock_reader": {
+      "loaded": true,
+      "name": "H&E and immunohistochemical stain images of 209 cases of diffuse large B-cell lymphoma linked with cytogenetic features and clinical outcomes",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/dro-toolkit/croissant.jsonld",
+    "expected_name": "Stanford DRO Toolkit: Digital Reference Objects for Standardization of Radiomic Features",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Stanford DRO Toolkit: Digital Reference Objects for Standardization of Radiomic Features",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/duke-breast-cancer-mri/croissant.jsonld",
+    "expected_name": "Dynamic contrast-enhanced magnetic resonance images of breast cancer patients with tumor locations",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Dynamic contrast-enhanced magnetic resonance images of breast cancer patients with tumor locations",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ea1141/croissant.jsonld",
+    "expected_name": "Abbreviated Breast MRI and Digital Tomosynthesis Mammography in Screening Women With Dense Breasts",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Abbreviated Breast MRI and Digital Tomosynthesis Mammography in Screening Women With Dense Breasts",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/eay131/croissant.jsonld",
+    "expected_name": "The MATCH Screening Trial: Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (EAY131)",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The MATCH Screening Trial: Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (EAY131)",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/eay131-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for The MATCH Screening Trial: Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for The MATCH Screening Trial: Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/exact/croissant.jsonld",
+    "expected_name": "Expert Anal Cancer Consensus Staging",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Expert Anal Cancer Consensus Staging",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/fdg-pet-ct-lesions/croissant.jsonld",
+    "expected_name": "A whole-body FDG-PET/CT dataset with manually annotated tumor lesions",
+    "stock_reader": {
+      "loaded": true,
+      "name": "A whole-body FDG-PET/CT dataset with manually annotated tumor lesions",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/fhcc-ptrc-melanoma/croissant.jsonld",
+    "expected_name": "Identification of Proteomic Subtypes with Differential Responses to Immune Checkpoint Inhibition in Melanoma",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Identification of Proteomic Subtypes with Differential Responses to Immune Checkpoint Inhibition in Melanoma",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/gammaknife-hippocampal/croissant.jsonld",
+    "expected_name": "Gamma Knife MR/CT/RTSTRUCT Sets With Hippocampal Contours",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Gamma Knife MR/CT/RTSTRUCT Sets With Hippocampal Contours",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/gbm-dsc-mri-dro/croissant.jsonld",
+    "expected_name": "GBM-DSC-MRI-DRO",
+    "stock_reader": {
+      "loaded": true,
+      "name": "GBM-DSC-MRI-DRO",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/gbm-mr-ner-outcomes/croissant.jsonld",
+    "expected_name": "Outcome Prediction in Patients with Glioblastoma by Using Imaging, Clinical, and Genomic Biomarkers: Focus on the Nonenhancing Component of the Tumor",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Outcome Prediction in Patients with Glioblastoma by Using Imaging, Clinical, and Genomic Biomarkers: Focus on the Nonenhancing Component of the Tumor",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/glis-rt/croissant.jsonld",
+    "expected_name": "Glioma Image Segmentation for Radiotherapy: RT targets, barriers to cancer spread, and organs at risk",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Glioma Image Segmentation for Radiotherapy: RT targets, barriers to cancer spread, and organs at risk",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/hancock/croissant.jsonld",
+    "expected_name": "Multimodal Head and Neck cancer dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Multimodal Head and Neck cancer dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/hcc-tace-seg/croissant.jsonld",
+    "expected_name": "Multimodality annotated HCC cases with and without advanced imaging segmentation",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Multimodality annotated HCC cases with and without advanced imaging segmentation",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/he-vs-mpm/croissant.jsonld",
+    "expected_name": "Multimodal imaging of ductal carcinoma in situ with microinvasion",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Multimodal imaging of ductal carcinoma in situ with microinvasion",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/head-neck-cetuximab/croissant.jsonld",
+    "expected_name": "Head-Neck Cetuximab: Radiation Therapy and Cisplatin With or Without Cetuximab in Treating Patients With Stage III or Stage IV Head and Neck Cancer",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Head-Neck Cetuximab: Radiation Therapy and Cisplatin With or Without Cetuximab in Treating Patients With Stage III or Stage IV Head and Neck Cancer",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/head-neck-pet-ct/croissant.jsonld",
+    "expected_name": "Head-Neck-PET-CT",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Head-Neck-PET-CT",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/head-neck-radiomics-hn1/croissant.jsonld",
+    "expected_name": "HEAD-NECK-RADIOMICS-HN1",
+    "stock_reader": {
+      "loaded": true,
+      "name": "HEAD-NECK-RADIOMICS-HN1",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/healthy-total-body-cts/croissant.jsonld",
+    "expected_name": "Low-Dose CT Images of Healthy Cohort",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Low-Dose CT Images of Healthy Cohort",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/her2-tumor-rois/croissant.jsonld",
+    "expected_name": "HER2 and trastuzumab treatment response H&E slides with tumor ROI annotations",
+    "stock_reader": {
+      "loaded": true,
+      "name": "HER2 and trastuzumab treatment response H&E slides with tumor ROI annotations",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/histologyhsi-bc-recurrence/croissant.jsonld",
+    "expected_name": "Recurrent Breast Cancer: Histopathological and Hyperspectral Images Database",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Recurrent Breast Cancer: Histopathological and Hyperspectral Images Database",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/histologyhsi-gb/croissant.jsonld",
+    "expected_name": "Hyperspectral Histological Images for Diagnosis of Human Glioblastoma",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Hyperspectral Histological Images for Diagnosis of Human Glioblastoma",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/hnc-imrt-70-33/croissant.jsonld",
+    "expected_name": "CT-RTSTRUCT-RTDOSE-RTPLAN Sets of Head and Neck Cancers Treated with Identical Prescriptions using IMRT: An Open Dataset for Deep Learning in Treatment Planning",
+    "stock_reader": {
+      "loaded": true,
+      "name": "CT-RTSTRUCT-RTDOSE-RTPLAN Sets of Head and Neck Cancers Treated with Identical Prescriptions using IMRT: An Open Dataset for Deep Learning in Treatment Planning",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/hnscc/croissant.jsonld",
+    "expected_name": "HNSCC",
+    "stock_reader": {
+      "loaded": true,
+      "name": "HNSCC",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/hnscc-3dct-rt/croissant.jsonld",
+    "expected_name": "Head-and-neck squamous cell carcinoma patients with CT taken during pre-treatment, mid-treatment, and post-treatment",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Head-and-neck squamous cell carcinoma patients with CT taken during pre-treatment, mid-treatment, and post-treatment",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/hnscc-mif-mihc-comparison/croissant.jsonld",
+    "expected_name": "AI-ready restained and co-registered multiplex dataset for head-and-neck carcinoma",
+    "stock_reader": {
+      "loaded": true,
+      "name": "AI-ready restained and co-registered multiplex dataset for head-and-neck carcinoma",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/hungarian-colorectal-screening/croissant.jsonld",
+    "expected_name": "Digital pathological slides from Hungarian colorectal cancer screening",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Digital pathological slides from Hungarian colorectal cancer screening",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/icdc-glioma/croissant.jsonld",
+    "expected_name": "Canine glioma characterization project for ICDC",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Canine glioma characterization project for ICDC",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/isbi-mr-prostate-2013/croissant.jsonld",
+    "expected_name": "NCI-ISBI 2013 Challenge: Automated Segmentation of Prostate Structures",
+    "stock_reader": {
+      "loaded": true,
+      "name": "NCI-ISBI 2013 Challenge: Automated Segmentation of Prostate Structures",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ispy1/croissant.jsonld",
+    "expected_name": "Multi-center breast DCE-MRI data and segmentations from patients in the I-SPY 1/ACRIN 6657 trials",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Multi-center breast DCE-MRI data and segmentations from patients in the I-SPY 1/ACRIN 6657 trials",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/ispy1-tumor-seg-radiomics/croissant.jsonld",
+    "expected_name": "Expert tumor annotations and radiomic features for the ISPY1/ACRIN 6657 trial data collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Expert tumor annotations and radiomic features for the ISPY1/ACRIN 6657 trial data collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ispy2/croissant.jsonld",
+    "expected_name": "I-SPY 2 Breast Dynamic Contrast Enhanced MRI Trial",
+    "stock_reader": {
+      "loaded": true,
+      "name": "I-SPY 2 Breast Dynamic Contrast Enhanced MRI Trial",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ivygap/croissant.jsonld",
+    "expected_name": "Ivy Glioblastoma Atlas Project",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Ivy Glioblastoma Atlas Project",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/ivygap-radiomics/croissant.jsonld",
+    "expected_name": "Multi-Institutional Paired Expert Segmentations and Radiomic Features of the Ivy GAP Dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Multi-Institutional Paired Expert Segmentations and Radiomic Features of the Ivy GAP Dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/lctsc/croissant.jsonld",
+    "expected_name": "Lung CT Segmentation Challenge 2017",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Lung CT Segmentation Challenge 2017",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ldct-and-projection-data/croissant.jsonld",
+    "expected_name": "Low Dose CT Image and Projection Data",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Low Dose CT Image and Projection Data",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/lgg-1p19qdeletion/croissant.jsonld",
+    "expected_name": "LGG-1p19qDeletion",
+    "stock_reader": {
+      "loaded": true,
+      "name": "LGG-1p19qDeletion",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/lidc-annot-nlst501/croissant.jsonld",
+    "expected_name": "LIDC-IDRI-like Multi-Reader annotations of lung nodules on NLST CT scans",
+    "stock_reader": {
+      "loaded": true,
+      "name": "LIDC-IDRI-like Multi-Reader annotations of lung nodules on NLST CT scans",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/lidc-idri/croissant.jsonld",
+    "expected_name": "Data from The Lung Image Database Consortium (LIDC) and Image Database Resource Initiative (IDRI): A completed reference database of lung nodules on CT scans",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Data from The Lung Image Database Consortium (LIDC) and Image Database Resource Initiative (IDRI): A completed reference database of lung nodules on CT scans",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/luad-ct-survival/croissant.jsonld",
+    "expected_name": "Long and Short Survival in Adenocarcinoma Lung CTs",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Long and Short Survival in Adenocarcinoma Lung CTs",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/lung-phantom/croissant.jsonld",
+    "expected_name": "Lung Phantom",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Lung Phantom",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/lung-fused-ct-pathology/croissant.jsonld",
+    "expected_name": "Fused Radiology-Pathology Lung Dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Fused Radiology-Pathology Lung Dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/lung-pet-ct-dx/croissant.jsonld",
+    "expected_name": "A Large-Scale CT and PET/CT Dataset for Lung Cancer Diagnosis",
+    "stock_reader": {
+      "loaded": true,
+      "name": "A Large-Scale CT and PET/CT Dataset for Lung Cancer Diagnosis",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/lungct-diagnosis/croissant.jsonld",
+    "expected_name": "Quantitative computed tomographic descriptors associate tumor shape complexity and intratumor heterogeneity with prognosis in lung adenocarcinoma",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Quantitative computed tomographic descriptors associate tumor shape complexity and intratumor heterogeneity with prognosis in lung adenocarcinoma",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/mediastinal-lymph-node-seg/croissant.jsonld",
+    "expected_name": "Mediastinal Lymph Node Quantification (LNQ): Segmentation of Heterogeneous CT Data",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Mediastinal Lymph Node Quantification (LNQ): Segmentation of Heterogeneous CT Data",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/meningioma-seg-class/croissant.jsonld",
+    "expected_name": "Segmentation and Classification of Grade I and II Meningiomas from Magnetic Resonance Imaging: An Open Annotated Dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Segmentation and Classification of Grade I and II Meningiomas from Magnetic Resonance Imaging: An Open Annotated Dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/midi-b-test-midi-b-validation/croissant.jsonld",
+    "expected_name": "Data in Support of the MIDI-B Challenge (MIDI-B-Synthetic-Validation, MIDI-B-Curated-Validation, MIDI-B-Synthetic-Test, MIDI-B-Curated-Test)",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Data in Support of the MIDI-B Challenge (MIDI-B-Synthetic-Validation, MIDI-B-Curated-Validation, MIDI-B-Synthetic-Test, MIDI-B-Curated-Test)",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/midrc-ricord-1a/croissant.jsonld",
+    "expected_name": "Medical Imaging Data Resource Center (MIDRC) - RSNA International COVID-19 Open Radiology Database (RICORD) Release 1a - Chest CT Covid+",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Medical Imaging Data Resource Center (MIDRC) - RSNA International COVID-19 Open Radiology Database (RICORD) Release 1a - Chest CT Covid+",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/midrc-ricord-1b/croissant.jsonld",
+    "expected_name": "Medical Imaging Data Resource Center (MIDRC) - RSNA International COVID-19 Open Radiology Database (RICORD) Release 1b - Chest CT Covid-",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Medical Imaging Data Resource Center (MIDRC) - RSNA International COVID-19 Open Radiology Database (RICORD) Release 1b - Chest CT Covid-",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/midrc-ricord-1c/croissant.jsonld",
+    "expected_name": "Medical Imaging Data Resource Center (MIDRC) - RSNA International COVID-19 Open Radiology Database (RICORD) Release 1c - Chest x-ray Covid+",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Medical Imaging Data Resource Center (MIDRC) - RSNA International COVID-19 Open Radiology Database (RICORD) Release 1c - Chest x-ray Covid+",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/mimm_sbilab/croissant.jsonld",
+    "expected_name": "MiMM_SBILab Dataset: Microscopic Images of Multiple Myeloma",
+    "stock_reader": {
+      "loaded": true,
+      "name": "MiMM_SBILab Dataset: Microscopic Images of Multiple Myeloma",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/mouse-astrocytoma/croissant.jsonld",
+    "expected_name": "Mouse-Astrocytoma",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Mouse-Astrocytoma",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/mouse-mammary/croissant.jsonld",
+    "expected_name": "Mouse-Mammary",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Mouse-Mammary",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/mri-dir/croissant.jsonld",
+    "expected_name": "Synthetic and Phantom MR Images for Determining Deformable Image Registration Accuracy",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Synthetic and Phantom MR Images for Determining Deformable Image Registration Accuracy",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/mrqy-quality-measures/croissant.jsonld",
+    "expected_name": "MRQy quality measures for TCIA MRI datasets",
+    "stock_reader": {
+      "loaded": true,
+      "name": "MRQy quality measures for TCIA MRI datasets",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/mu-glioma-post/croissant.jsonld",
+    "expected_name": "University of Missouri Post-operative Glioma Dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "University of Missouri Post-operative Glioma Dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/nadt-prostate/croissant.jsonld",
+    "expected_name": "Nascent prostate cancer heterogeneity drives evolution and resistance to intense hormonal therapy",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Nascent prostate cancer heterogeneity drives evolution and resistance to intense hormonal therapy",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/naf-prostate/croissant.jsonld",
+    "expected_name": "NaF PROSTATE",
+    "stock_reader": {
+      "loaded": true,
+      "name": "NaF PROSTATE",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/nlst/croissant.jsonld",
+    "expected_name": "National Lung Screening Trial",
+    "stock_reader": {
+      "loaded": true,
+      "name": "National Lung Screening Trial",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/nlst-new-lesion-longct/croissant.jsonld",
+    "expected_name": "New Lung Lesions in Low-dose CT: a newly annotated longitudinal dataset derived from the National Lung Screening Trial",
+    "stock_reader": {
+      "loaded": true,
+      "name": "New Lung Lesions in Low-dose CT: a newly annotated longitudinal dataset derived from the National Lung Screening Trial",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/nrg-1308/croissant.jsonld",
+    "expected_name": "Comparing Photon Therapy to Proton Therapy to Treat Patients with Lung Cancer (NRG-1308)",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Comparing Photon Therapy to Proton Therapy to Treat Patients with Lung Cancer (NRG-1308)",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/nsclc-radiogenomics/croissant.jsonld",
+    "expected_name": "NSCLC Radiogenomics",
+    "stock_reader": {
+      "loaded": true,
+      "name": "NSCLC Radiogenomics",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/nsclc-cetuximab/croissant.jsonld",
+    "expected_name": "High-Dose or Standard-Dose Radiation Therapy and Chemotherapy With or Without Cetuximab in Treating Patients With Newly Diagnosed Stage III Non-Small Cell Lung Cancer That Cannot Be Removed by Surgery (RTOG-0617)",
+    "stock_reader": {
+      "loaded": true,
+      "name": "High-Dose or Standard-Dose Radiation Therapy and Chemotherapy With or Without Cetuximab in Treating Patients With Newly Diagnosed Stage III Non-Small Cell Lung Cancer That Cannot Be Removed by Surgery (RTOG-0617)",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/nsclc-radiomics/croissant.jsonld",
+    "expected_name": "NSCLC-Radiomics",
+    "stock_reader": {
+      "loaded": true,
+      "name": "NSCLC-Radiomics",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/nsclc-radiomics-genomics/croissant.jsonld",
+    "expected_name": "NSCLC-Radiomics-Genomics",
+    "stock_reader": {
+      "loaded": true,
+      "name": "NSCLC-Radiomics-Genomics",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/nsclc-radiomics-interobserver1/croissant.jsonld",
+    "expected_name": "NSCLC-Radiomics-Interobserver1",
+    "stock_reader": {
+      "loaded": true,
+      "name": "NSCLC-Radiomics-Interobserver1",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/oropharyngeal-radiomics-outcomes/croissant.jsonld",
+    "expected_name": "Radiomics outcome prediction in Oropharyngeal cancer",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Radiomics outcome prediction in Oropharyngeal cancer",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/osteosarcoma-tumor-assessment/croissant.jsonld",
+    "expected_name": "Osteosarcoma data from UT Southwestern/UT Dallas for Viable and Necrotic Tumor Assessment",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Osteosarcoma data from UT Southwestern/UT Dallas for Viable and Necrotic Tumor Assessment",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ovarian-bevacizumab-response/croissant.jsonld",
+    "expected_name": "A dataset of histopathological whole slide images for classification of Treatment effectiveness to ovarian cancer",
+    "stock_reader": {
+      "loaded": true,
+      "name": "A dataset of histopathological whole slide images for classification of Treatment effectiveness to ovarian cancer",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/pan-cancer-nuclei-seg/croissant.jsonld",
+    "expected_name": "Dataset of Segmented Nuclei in Hematoxylin and Eosin Stained Histopathology Images",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Dataset of Segmented Nuclei in Hematoxylin and Eosin Stained Histopathology Images",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pancreas-ct/croissant.jsonld",
+    "expected_name": "Pancreas-CT",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Pancreas-CT",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pancreatic-ct-cbct-seg/croissant.jsonld",
+    "expected_name": "Breath-hold CT and cone-beam CT images with expert manual organ-at-risk segmentations from radiation treatments of locally advanced pancreatic cancer",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Breath-hold CT and cone-beam CT images with expert manual organ-at-risk segmentations from radiation treatments of locally advanced pancreatic cancer",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pca_bx_3dpathology/croissant.jsonld",
+    "expected_name": "3D pathology of prostate biopsies with biochemical recurrence outcomes: raw H&E-analog datasets and image translation-assisted segmentation in 3D (ITAS3D) datasets",
+    "stock_reader": {
+      "loaded": true,
+      "name": "3D pathology of prostate biopsies with biochemical recurrence outcomes: raw H&E-analog datasets and image translation-assisted segmentation in 3D (ITAS3D) datasets",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pdmr-292921-168-r/croissant.jsonld",
+    "expected_name": "Imaging characterization of a metastatic patient derived model of adenocarcinoma pancreas:",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Imaging characterization of a metastatic patient derived model of adenocarcinoma pancreas:",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pdmr-425362-245-t/croissant.jsonld",
+    "expected_name": "Imaging characterization of a metastatic patient derived model of melanoma:",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Imaging characterization of a metastatic patient derived model of melanoma:",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pdmr-521955-158-r4/croissant.jsonld",
+    "expected_name": "Imaging characterization of a metastatic patient derived model of adenocarcinoma pancreas:",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Imaging characterization of a metastatic patient derived model of adenocarcinoma pancreas:",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pdmr-833975-119-r/croissant.jsonld",
+    "expected_name": "Imaging tissue characterization of a patient derived xenograft model of adenocarcinoma pancreas:",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Imaging tissue characterization of a patient derived xenograft model of adenocarcinoma pancreas:",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pdmr-997537-175-t/croissant.jsonld",
+    "expected_name": "Imaging characterization of a metastatic patient derived model of adenocarcinoma colon:",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Imaging characterization of a metastatic patient derived model of adenocarcinoma colon:",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pdmr-bl0293-f563/croissant.jsonld",
+    "expected_name": "Imaging characterization of a metastatic patient derived model of bladder cancer: BL0293F",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Imaging characterization of a metastatic patient derived model of bladder cancer: BL0293F",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pdmr-texture-analysis/croissant.jsonld",
+    "expected_name": "Serial Non-contrast Non-gated T2w MRI Datasets of Patient-derived Xenograft Cancer Models for Development of Tissue Characterization Algorithms",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Serial Non-contrast Non-gated T2w MRI Datasets of Patient-derived Xenograft Cancer Models for Development of Tissue Characterization Algorithms",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pedi-cranial-ct-healthy/croissant.jsonld",
+    "expected_name": "A Normative Dataset of Healthy Pediatric Cranial Computed Tomography (CT) Images",
+    "stock_reader": {
+      "loaded": true,
+      "name": "A Normative Dataset of Healthy Pediatric Cranial Computed Tomography (CT) Images",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pediatric-ct-seg/croissant.jsonld",
+    "expected_name": "Pediatric Chest/Abdomen/Pelvic CT Exams with Expert Organ Contours",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Pediatric Chest/Abdomen/Pelvic CT Exams with Expert Organ Contours",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pelvic-reference-data/croissant.jsonld",
+    "expected_name": "Pelvic-Reference-Data",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Pelvic-Reference-Data",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/phantom-fda/croissant.jsonld",
+    "expected_name": "Phantom FDA",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Phantom FDA",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/plethora/croissant.jsonld",
+    "expected_name": "Thoracic Volume and Pleural Effusion Segmentations in Diseased Lungs for Benchmarking Chest CT Processing Pipelines",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Thoracic Volume and Pleural Effusion Segmentations in Diseased Lungs for Benchmarking Chest CT Processing Pipelines",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/post-nat-brca/croissant.jsonld",
+    "expected_name": "Assessment of Residual Breast Cancer Cellularity after Neoadjuvant Chemotherapy using Digital Pathology",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Assessment of Residual Breast Cancer Cellularity after Neoadjuvant Chemotherapy using Digital Pathology",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pretreat-metstobrain-masks/croissant.jsonld",
+    "expected_name": "A Large Open Access Dataset of Brain Metastasis 3D Segmentations on MRI with Clinical and Imaging Feature Information",
+    "stock_reader": {
+      "loaded": true,
+      "name": "A Large Open Access Dataset of Brain Metastasis 3D Segmentations on MRI with Clinical and Imaging Feature Information",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/prostate-fused-mri-pathology/croissant.jsonld",
+    "expected_name": "Fused Radiology-Pathology Prostate Dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Fused Radiology-Pathology Prostate Dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/prostate-3t/croissant.jsonld",
+    "expected_name": "Prostate-3T",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Prostate-3T",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/prostate-anatomical-edge-cases/croissant.jsonld",
+    "expected_name": "Stress-Testing Pelvic Autosegmentation Algorithms Using Anatomical Edge Cases",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Stress-Testing Pelvic Autosegmentation Algorithms Using Anatomical Edge Cases",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/prostate-diagnosis/croissant.jsonld",
+    "expected_name": "PROSTATE-DIAGNOSIS",
+    "stock_reader": {
+      "loaded": true,
+      "name": "PROSTATE-DIAGNOSIS",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/prostate-mri/croissant.jsonld",
+    "expected_name": "PROSTATE-MRI",
+    "stock_reader": {
+      "loaded": true,
+      "name": "PROSTATE-MRI",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/prostate-mri-us-biopsy/croissant.jsonld",
+    "expected_name": "Prostate MRI and Ultrasound With Pathology and Coordinates of Tracked Biopsy",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Prostate MRI and Ultrasound With Pathology and Coordinates of Tracked Biopsy",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/prostatex/croissant.jsonld",
+    "expected_name": "SPIE-AAPM-NCI PROSTATEx Challenges",
+    "stock_reader": {
+      "loaded": true,
+      "name": "SPIE-AAPM-NCI PROSTATEx Challenges",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/prostatex-seg-hires/croissant.jsonld",
+    "expected_name": "High Resolution Prostate Segmentations for the ProstateX-Challenge",
+    "stock_reader": {
+      "loaded": true,
+      "name": "High Resolution Prostate Segmentations for the ProstateX-Challenge",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/prostatex-seg-zones/croissant.jsonld",
+    "expected_name": "PROSTATEx Zone Segmentations",
+    "stock_reader": {
+      "loaded": true,
+      "name": "PROSTATEx Zone Segmentations",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/pseudo-phi-dicom-data/croissant.jsonld",
+    "expected_name": "A DICOM dataset for evaluation of medical image de-identification",
+    "stock_reader": {
+      "loaded": true,
+      "name": "A DICOM dataset for evaluation of medical image de-identification",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/psma-pet-ct-lesions/croissant.jsonld",
+    "expected_name": "A whole-body PSMA-PET/CT dataset with manually annotated tumor lesions",
+    "stock_reader": {
+      "loaded": true,
+      "name": "A whole-body PSMA-PET/CT dataset with manually annotated tumor lesions",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ptrc-hgsoc/croissant.jsonld",
+    "expected_name": "Proteogenomic analysis of chemo-refractory high grade serous ovarian cancer",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Proteogenomic analysis of chemo-refractory high grade serous ovarian cancer",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/qiba-ct-1c/croissant.jsonld",
+    "expected_name": "QIBA CT-1C",
+    "stock_reader": {
+      "loaded": true,
+      "name": "QIBA CT-1C",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/qiba-ct-liver-phantom/croissant.jsonld",
+    "expected_name": "QIBA Anthropomorphic Abdominal Phantom CT Scans",
+    "stock_reader": {
+      "loaded": true,
+      "name": "QIBA Anthropomorphic Abdominal Phantom CT Scans",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/qiba-volct-1b/croissant.jsonld",
+    "expected_name": "QIBA VolCT Group 1B Round 2 No Change Size Measurements",
+    "stock_reader": {
+      "loaded": true,
+      "name": "QIBA VolCT Group 1B Round 2 No Change Size Measurements",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/qin-breast-dce-mri/croissant.jsonld",
+    "expected_name": "Variations of dynamic contrast-enhanced magnetic resonance imaging in evaluation of breast cancer therapy response: a multicenter data analysis challenge",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Variations of dynamic contrast-enhanced magnetic resonance imaging in evaluation of breast cancer therapy response: a multicenter data analysis challenge",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/qin-gbm-treatment-response/croissant.jsonld",
+    "expected_name": "QIN GBM Treatment Response",
+    "stock_reader": {
+      "loaded": true,
+      "name": "QIN GBM Treatment Response",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/qin-lung-ct/croissant.jsonld",
+    "expected_name": "QIN LUNG CT",
+    "stock_reader": {
+      "loaded": true,
+      "name": "QIN LUNG CT",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/qin-pet-phantom/croissant.jsonld",
+    "expected_name": "QIN PET Phantom",
+    "stock_reader": {
+      "loaded": true,
+      "name": "QIN PET Phantom",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/qin-brain-dsc-mri/croissant.jsonld",
+    "expected_name": "Glioma DSC-MRI Perfusion Data with Standard Imaging and ROIs",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Glioma DSC-MRI Perfusion Data with Standard Imaging and ROIs",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/qin-breast/croissant.jsonld",
+    "expected_name": "QIN-BREAST",
+    "stock_reader": {
+      "loaded": true,
+      "name": "QIN-BREAST",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/qin-breast-02/croissant.jsonld",
+    "expected_name": "QIN-BREAST-02",
+    "stock_reader": {
+      "loaded": true,
+      "name": "QIN-BREAST-02",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/qin-headneck/croissant.jsonld",
+    "expected_name": "QIN-HEADNECK",
+    "stock_reader": {
+      "loaded": true,
+      "name": "QIN-HEADNECK",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/qin-lungct-seg/croissant.jsonld",
+    "expected_name": "QIN multi-site collection of Lung CT data with Nodule Segmentations",
+    "stock_reader": {
+      "loaded": true,
+      "name": "QIN multi-site collection of Lung CT data with Nodule Segmentations",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/qin-prostate-repeatability/croissant.jsonld",
+    "expected_name": "QIN-PROSTATE-Repeatability",
+    "stock_reader": {
+      "loaded": true,
+      "name": "QIN-PROSTATE-Repeatability",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/qin-sarcoma/croissant.jsonld",
+    "expected_name": "QIN-SARCOMA",
+    "stock_reader": {
+      "loaded": true,
+      "name": "QIN-SARCOMA",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/radcure/croissant.jsonld",
+    "expected_name": "Computed Tomography Images from Large Head and Neck Cohort",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Computed Tomography Images from Large Head and Neck Cohort",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/radiomic-feature-standards/croissant.jsonld",
+    "expected_name": "Standardization in Quantitative Imaging: A Multi-center Comparison of Radiomic Feature Values",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Standardization in Quantitative Imaging: A Multi-center Comparison of Radiomic Feature Values",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/rembrandt/croissant.jsonld",
+    "expected_name": "REMBRANDT",
+    "stock_reader": {
+      "loaded": true,
+      "name": "REMBRANDT",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/remind/croissant.jsonld",
+    "expected_name": "The Brain Resection Multimodal Imaging Database",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Brain Resection Multimodal Imaging Database",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/rhuh-gbm/croissant.jsonld",
+    "expected_name": "The R\u00edo Hortega University Hospital Glioblastoma dataset: a comprehensive collection of preoperative, early postoperative and recurrence MRI scans",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The R\u00edo Hortega University Hospital Glioblastoma dataset: a comprehensive collection of preoperative, early postoperative and recurrence MRI scans",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/rider-breast-mri/croissant.jsonld",
+    "expected_name": "RIDER Breast MRI",
+    "stock_reader": {
+      "loaded": true,
+      "name": "RIDER Breast MRI",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/rider-lung-ct/croissant.jsonld",
+    "expected_name": "Coffee-break lung CT collection with scan images reconstructed at multiple imaging parameters",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Coffee-break lung CT collection with scan images reconstructed at multiple imaging parameters",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/rider-lung-pet-ct/croissant.jsonld",
+    "expected_name": "RIDER Lung PET-CT",
+    "stock_reader": {
+      "loaded": true,
+      "name": "RIDER Lung PET-CT",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/rider-neuro-mri/croissant.jsonld",
+    "expected_name": "RIDER NEURO MRI",
+    "stock_reader": {
+      "loaded": true,
+      "name": "RIDER NEURO MRI",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/rider-phantom-mri/croissant.jsonld",
+    "expected_name": "RIDER PHANTOM MRI",
+    "stock_reader": {
+      "loaded": true,
+      "name": "RIDER PHANTOM MRI",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/rider-phantom-pet-ct/croissant.jsonld",
+    "expected_name": "RIDER PHANTOM PET-CT",
+    "stock_reader": {
+      "loaded": true,
+      "name": "RIDER PHANTOM PET-CT",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/rider-pilot/croissant.jsonld",
+    "expected_name": "RIDER Pilot",
+    "stock_reader": {
+      "loaded": true,
+      "name": "RIDER Pilot",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/rider-lungct-seg/croissant.jsonld",
+    "expected_name": "RIDER Lung CT Segmentation Labels from: Decoding tumour phenotype by noninvasive imaging using a quantitative radiomics approach",
+    "stock_reader": {
+      "loaded": true,
+      "name": "RIDER Lung CT Segmentation Labels from: Decoding tumour phenotype by noninvasive imaging using a quantitative radiomics approach",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/rpa-head-and-neck-lymph-nodes/croissant.jsonld",
+    "expected_name": "The Head and Neck Lymph Nodes Dataset, Definitive, Non-contrast",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Head and Neck Lymph Nodes Dataset, Definitive, Non-contrast",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/rsna-asnr-miccai-brats-2021/croissant.jsonld",
+    "expected_name": "RSNA-ASNR-MICCAI-BraTS-2021",
+    "stock_reader": {
+      "loaded": true,
+      "name": "RSNA-ASNR-MICCAI-BraTS-2021",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/s0819/croissant.jsonld",
+    "expected_name": "A Randomized Phase III Study Comparing Carboplatin/Paclitaxel or Carboplatin/Paclitaxel/Bevacizumab With or Without Concurrent Cetuximab in Patients With Advanced Non-small Cell Lung Cancer",
+    "stock_reader": {
+      "loaded": true,
+      "name": "A Randomized Phase III Study Comparing Carboplatin/Paclitaxel or Carboplatin/Paclitaxel/Bevacizumab With or Without Concurrent Cetuximab in Patients With Advanced Non-small Cell Lung Cancer",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/s0819-tumor-annotations/croissant.jsonld",
+    "expected_name": "Annotations for A Randomized Phase III Study Comparing Carboplatin/Paclitaxel or Carboplatin/Paclitaxel/Bevacizumab With or Without Concurrent Cetuximab in Patients With Advanced Non-small Cell Lung Cancer",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Annotations for A Randomized Phase III Study Comparing Carboplatin/Paclitaxel or Carboplatin/Paclitaxel/Bevacizumab With or Without Concurrent Cetuximab in Patients With Advanced Non-small Cell Lung Cancer",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/saros/croissant.jsonld",
+    "expected_name": "SAROS - A large, heterogeneous, and sparsely annotated segmentation dataset on CT imaging data",
+    "stock_reader": {
+      "loaded": true,
+      "name": "TCGA-LIHC",
+      "root_correct": false,
+      "recordset_count_correct": false
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/sln-breast/croissant.jsonld",
+    "expected_name": "Breast Metastases to Axillary Lymph Nodes",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Breast Metastases to Axillary Lymph Nodes",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/sn-am/croissant.jsonld",
+    "expected_name": "SN-AM Dataset: White Blood cancer dataset of B-ALL and MM for stain normalization",
+    "stock_reader": {
+      "loaded": true,
+      "name": "SN-AM Dataset: White Blood cancer dataset of B-ALL and MM for stain normalization",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/soft-tissue-sarcoma/croissant.jsonld",
+    "expected_name": "A radiomics model from joint FDG-PET and MRI texture features for the prediction of lung metastases in soft-tissue sarcomas of the extremities",
+    "stock_reader": {
+      "loaded": true,
+      "name": "A radiomics model from joint FDG-PET and MRI texture features for the prediction of lung metastases in soft-tissue sarcomas of the extremities",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/spie-aapm-lung-ct-challenge/croissant.jsonld",
+    "expected_name": "SPIE-AAPM-NCI Lung Nodule Classification Challenge Dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "SPIE-AAPM-NCI Lung Nodule Classification Challenge Dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/spinal-multiple-myeloma-seg/croissant.jsonld",
+    "expected_name": "Segmentation of spinal multiple myeloma lesions in dual-energy CT",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Segmentation of spinal multiple myeloma lesions in dual-energy CT",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/spine-mets-ct-seg/croissant.jsonld",
+    "expected_name": "Spine metastatic bone cancer: pre and post radiotherapy CT",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Spine metastatic bone cancer: pre and post radiotherapy CT",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/stageii-colorectal-ct/croissant.jsonld",
+    "expected_name": "Abdominal or pelvic enhanced CT images within 10 days before surgery of 230 patients with stage II colorectal cancer",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Abdominal or pelvic enhanced CT images within 10 days before surgery of 230 patients with stage II colorectal cancer",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-blca/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Urothelial Bladder Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Urothelial Bladder Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-brca/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Breast Invasive Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Breast Invasive Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/tcga-breast-radiogenomics/croissant.jsonld",
+    "expected_name": "TCGA Breast Phenotype Research Group Data sets",
+    "stock_reader": {
+      "loaded": true,
+      "name": "TCGA Breast Phenotype Research Group Data sets",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-cesc/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Cervical Squamous Cell Carcinoma and Endocervical Adenocarcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Cervical Squamous Cell Carcinoma and Endocervical Adenocarcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-coad/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Colon Adenocarcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Colon Adenocarcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-esca/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Esophageal Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Esophageal Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-gbm/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Glioblastoma Multiforme Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Glioblastoma Multiforme Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/tcga-gbm-qi-radiogenomics/croissant.jsonld",
+    "expected_name": "Glioblastoma multiforme: exploratory radiogenomic analysis by using quantitative image features",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Glioblastoma multiforme: exploratory radiogenomic analysis by using quantitative image features",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/tcga-gbm-radiogenomics/croissant.jsonld",
+    "expected_name": "MR Imaging Predictors of Molecular Profile and Survival: Multi-institutional Study of the TCGA Glioblastoma Data Set",
+    "stock_reader": {
+      "loaded": true,
+      "name": "MR Imaging Predictors of Molecular Profile and Survival: Multi-institutional Study of the TCGA Glioblastoma Data Set",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-hnsc/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Head-Neck Squamous Cell Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Head-Neck Squamous Cell Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-kich/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Kidney Chromophobe Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Kidney Chromophobe Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-kirc/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Kidney Renal Clear Cell Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Kidney Renal Clear Cell Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/tcga-kirc-radiogenomics/croissant.jsonld",
+    "expected_name": "Radiogenomics of Clear Cell Renal Cell Carcinoma: Preliminary Findings of The Cancer Genome Atlas-Renal Cell Carcinoma (TCGA-RCC) Research Group",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Radiogenomics of Clear Cell Renal Cell Carcinoma: Preliminary Findings of The Cancer Genome Atlas-Renal Cell Carcinoma (TCGA-RCC) Research Group",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-kirp/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Cervical Kidney Renal Papillary Cell Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Cervical Kidney Renal Papillary Cell Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-lgg/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Low Grade Glioma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Low Grade Glioma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/tcga-lgg-mask/croissant.jsonld",
+    "expected_name": "ROI Masks Defining Low-Grade Glioma Tumor Regions In the TCGA-LGG Image Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "ROI Masks Defining Low-Grade Glioma Tumor Regions In the TCGA-LGG Image Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-lihc/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Liver Hepatocellular Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Liver Hepatocellular Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-luad/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Lung Adenocarcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Lung Adenocarcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-lusc/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Lung Squamous Cell Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Lung Squamous Cell Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-ov/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Ovarian Cancer Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Ovarian Cancer Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/tcga-ov-proteogenomics/croissant.jsonld",
+    "expected_name": "Integration of CT-based Qualitative and Radiomic Features with Proteomic Variables in Patients with High-Grade Serous Ovarian Cancer: An Exploratory Analysis",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Integration of CT-based Qualitative and Radiomic Features with Proteomic Variables in Patients with High-Grade Serous Ovarian Cancer: An Exploratory Analysis",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/tcga-ov-radiogenomics/croissant.jsonld",
+    "expected_name": "Imaging Features, and Correlations with Genomic and Clinical Data from the TCGA Ovarian Radiology Research Group",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Imaging Features, and Correlations with Genomic and Clinical Data from the TCGA Ovarian Radiology Research Group",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-prad/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Prostate Adenocarcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Prostate Adenocarcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-read/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Rectum Adenocarcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Rectum Adenocarcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-sarc/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Sarcoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Sarcoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-stad/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Stomach Adenocarcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Stomach Adenocarcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-thca/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Thyroid Cancer Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Thyroid Cancer Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tcga-ucec/croissant.jsonld",
+    "expected_name": "The Cancer Genome Atlas Uterine Corpus Endometrial Carcinoma Collection",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The Cancer Genome Atlas Uterine Corpus Endometrial Carcinoma Collection",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/til-wsi-tcga/croissant.jsonld",
+    "expected_name": "Tumor-Infiltrating Lymphocytes Maps from TCGA H&E Whole Slide Pathology Images",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Tumor-Infiltrating Lymphocytes Maps from TCGA H&E Whole Slide Pathology Images",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "analysis-results/tompei-cmmd/croissant.jsonld",
+    "expected_name": "TOMPEI-CMMD Dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "TOMPEI-CMMD Dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/tp53-precursor-lesions/croissant.jsonld",
+    "expected_name": "High Grade Serous Carcinoma precursor lesion digital slide images",
+    "stock_reader": {
+      "loaded": true,
+      "name": "High Grade Serous Carcinoma precursor lesion digital slide images",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ucsd-bmets-longitudinal/croissant.jsonld",
+    "expected_name": "The University of California San Diego Longitudinal Brain Metastases Annotated Multimodal MRI Dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The University of California San Diego Longitudinal Brain Metastases Annotated Multimodal MRI Dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ucsd-ptgbm/croissant.jsonld",
+    "expected_name": "The University of California San Diego annotated post-treatment high-grade glioma multimodal MRI dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The University of California San Diego annotated post-treatment high-grade glioma multimodal MRI dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ucsd-vs-longitudinal/croissant.jsonld",
+    "expected_name": "The University of California San Diego Longitudinal Vestibular Schwannoma Dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The University of California San Diego Longitudinal Vestibular Schwannoma Dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/ucsf-pdgm/croissant.jsonld",
+    "expected_name": "The University of California San Francisco Preoperative Diffuse Glioma MRI",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The University of California San Francisco Preoperative Diffuse Glioma MRI",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/upenn-gbm/croissant.jsonld",
+    "expected_name": "Multi-parametric magnetic resonance imaging (mpMRI) scans for de novo Glioblastoma (GBM) patients from the University of Pennsylvania Health System",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Multi-parametric magnetic resonance imaging (mpMRI) scans for de novo Glioblastoma (GBM) patients from the University of Pennsylvania Health System",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/utsw-glioma/croissant.jsonld",
+    "expected_name": "The University of Texas Southwestern Glioma MRI dataset with molecular marker characterization and segmentations",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The University of Texas Southwestern Glioma MRI dataset with molecular marker characterization and segmentations",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/varepop-apollo/croissant.jsonld",
+    "expected_name": "VA Research Precision Oncology Program - APOLLO",
+    "stock_reader": {
+      "loaded": true,
+      "name": "VA Research Precision Oncology Program - APOLLO",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/vestibular-schwannoma-mc-rc/croissant.jsonld",
+    "expected_name": "Segmentation of Vestibular Schwannoma from Magnetic Resonance Imaging: An Annotated Multi-Center Routine Clinical Dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Segmentation of Vestibular Schwannoma from Magnetic Resonance Imaging: An Annotated Multi-Center Routine Clinical Dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/vestibular-schwannoma-mc-rc2/croissant.jsonld",
+    "expected_name": "Deep Learning Consensus-based Annotation of Vestibular Schwannoma from Magnetic Resonance Imaging: An Annotated Multi-Center Routine Clinical Dataset",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Deep Learning Consensus-based Annotation of Vestibular Schwannoma from Magnetic Resonance Imaging: An Annotated Multi-Center Routine Clinical Dataset",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/vestibular-schwannoma-seg/croissant.jsonld",
+    "expected_name": "Segmentation of Vestibular Schwannoma from Magnetic Resonance Imaging: An Open Annotated Dataset and Baseline Algorithm",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Segmentation of Vestibular Schwannoma from Magnetic Resonance Imaging: An Open Annotated Dataset and Baseline Algorithm",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/victre/croissant.jsonld",
+    "expected_name": "The VICTRE Trial: Open-Source, In-Silico Clinical Trial For Evaluating Digital Breast Tomosynthesis",
+    "stock_reader": {
+      "loaded": true,
+      "name": "The VICTRE Trial: Open-Source, In-Silico Clinical Trial For Evaluating Digital Breast Tomosynthesis",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  },
+  {
+    "file": "collections/yale-brain-mets-longitudinal/croissant.jsonld",
+    "expected_name": "Yale longitudinal dataset of brain metastases on MRI with associated clinical data",
+    "stock_reader": {
+      "loaded": true,
+      "name": "Yale longitudinal dataset of brain metastases on MRI with associated clinical data",
+      "root_correct": true,
+      "recordset_count_correct": true
+    },
+    "full_jsonld_graph": "passed",
+    "root_projection": "passed"
+  }
+]

@@ -1,0 +1,573 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "sdVersion": "cr:sdVersion",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://doi.org/10.7937/TCIA.5M9S-6Y97",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "Combination Chemotherapy and Surgery in Treating Young Patients With Wilms Tumor",
+  "alternateName": "AREN0534",
+  "description": "Demographic Summary of Available Imaging Characteristic Value (N = 239) Age at diagnosis (years) Mean \u00b1 SD: 2.6 \u00b1 2 Median (IQR): 2.3 (1.0-3.5) Range: 0.02-9.5 Sex Male: 98 (41%) Female: 141 (59%) Race White: 173(72.4%) Black: 33 (13.8%) Asian: 4 (1.7%) American Indian/ Alaska Native: 1 (0.4%) Other/Unknown: 28 (11.7%) Ethnicity Hispanic: 30 (13%) Non-Hispanic: 201 (84%) Unknown: 8 (3%) This collection contains data from the Children\u2019s Oncology Group (COG) Clinical Trial NCT00945009 , \u201cCombination Chemotherapy and Surgery in Treating Young Patients With Wilms Tumor, \" Study Chair: Peter F. Ehrlich, M.D. M.S.C. It was sponsored by NCI and performed by the Children's Oncology Group under study number AREN0534. This phase III trial studies how well combination chemotherapy and surgery work in treating young patients with Wilms tumor. Select patient-level clinical data from this trial is available via the following link: https://nctn-data-archive.nci.nih.gov/node/728 . Trial Description Children with bilateral Wilms tumor account for 5-7% of all patients with Wilms tumor. Certain patients, with syndromes associated with Wilms tumor development, have been identified to be at increased risk for bilateral tumors. Due to an increased risk for renal failure, patients with bilateral disease at presentation are treated with preoperative chemotherapy in order to preserve renal parenchyma. Although this recommendation was made nearly 30 years ago, patients with bilateral tumors have not been formally studied in prior cooperative trials. Recent evidence suggests that survival of these patients is inferior to similar patients with unilateral tumor. This study is designed to improve the survival of these children, while continuing the emphasis on preserving renal function. Patients were enrolled and imaging studies were centrally reviewed to assess for bilateral renal lesions. They were treated with 3-drug induction chemotherapy (vincristine, dactinomycin, and doxorubicin) for 6 or 12 weeks based on radiographic response followed by surgery and further chemotherapy determined by histology. Radiation therapy was provided for postchemotherapy stage III and IV disease. One hundred eighty-nine of 208 patients were evaluable. Four-year EFS and OS were 82.1% (95% CI: 73.5%\u201390.8%) and 94.9% (95% CI: 90.1%\u201399.7%. Twenty-three patients relapsed and 7 had disease progression. After induction chemotherapy 163 of 189 (84.0%) underwent definitive surgical treatment in at least 1 kidney by 12 weeks and 39% retained parts of both kidneys. Surgical approaches included: unilateral total nephrectomy with contralateral partial nephrectomy (48%), bilateral partial nephrectomy (35%), unilateral total nephrectomy (10.5%), unilateral partial nephrectomy (4%), and bilateral total nephrectomies (2.5%). This treatment approach including standardized 3-drug preoperative chemotherapy, surgical resection within 12 weeks of diagnosis and response and histology-based postoperative therapy improved EFS and OS and preservation of renal parenchyma compared with historical outcomes for children with bilateral Wilms tumor. Before enrollment, real-time central review of diagnostic imaging, pathology (if obtained), and operative notes confirmed the status of BWT. After 6 weeks, cross-sectional imaging was performed and a tumor response was assigned for each kidney. After 4 chemotherapy cycles (12 weeks), repeat cross sectional imaging was performed and definitive surgery was required. Response was based on the Response Evaluation Criteria in Solid Tumor (RECIST 1.1) modified to include 3 lesions per kidney. Trial Outcomes Results of the trial have been reported in the following publication: Ehrlich P, Chi YY, Chintagumpala MM, Hoffer FA, Perlman EJ, Kalapurakal JA, Warwick A, Shamberger RC, Khanna G, Hamilton TE, Gow KW, Paulino AC, Gratias EJ, Mullen EA, Geller JI, Grundy PE, Fernandez CV, Ritchey ML, Dome JS. Results of the First Prospective Multi-institutional Treatment Study in Children With Bilateral Wilms Tumor (AREN0534): A Report From the Children's Oncology Group. Ann Surg. 2017 Sep;266(3):470-478. doi: 10.1097/SLA.0000000000002356 . Erratum in: Ann Surg. 2018 Mar;267(3):e64. PMID: 28795993; PMCID: PMC5629006 . Ehrlich PF, Chi YY, Chintagumpala MM, Hoffer FA, Perlman EJ, Kalapurakal JA, Tornwall B, Warwick A, Shamberger RC, Khanna G, Hamilton TE, Gow KW, Paulino AC, Gratias EJ, Mullen EA, Geller JI, Grundy PE, Fernandez CV, Dome JS. Results of Treatment for Patients With Multicentric or Bilaterally Predisposed Unilateral Wilms Tumor (AREN0534): A report from the Children's Oncology Group. Cancer. 2020 Aug 1;126(15):3516-3525. doi: 10.1002/cncr.32958 . Epub 2020 May 27. PMID: 32459384; PMCID: PMC7769115 .",
+  "url": "https://www.cancerimagingarchive.net/collection/aren0534/",
+  "creator": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://www.cancerimagingarchive.net/#catalog",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Cancer Imaging Archive",
+      "url": "https://www.cancerimagingarchive.net/"
+    }
+  },
+  "license": [
+    "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+  ],
+  "citeAs": "Ehrlich, P., Chi, Y. Y., Chintagumpala, M. M., Hoffer, F. A., Perlman, E. J., Kalapurakal, J. A., Warwick, A., Shamberger, R. C., Khanna, G., Hamilton, T. E., Gow, K. W., Paulino, A. C., Gratias, E. J., Mullen, E. A., Geller, J. I., Grundy, P. E., Fernandez, C. V., Ritchey, M. L., & Dome, J. S. (2021). Combination Chemotherapy and Surgery in Treating Young Patients With Wilms Tumor (AREN0534) [Data set]. The Cancer Imaging Archive. https://doi.org/10.7937/TCIA.5M9S-6Y97",
+  "keywords": [
+    "AREN0534",
+    "Collection",
+    "CT",
+    "MR",
+    "PT",
+    "US",
+    "Wilms Tumor",
+    "Kidney",
+    "Human"
+  ],
+  "sdPublisher": {
+    "@type": "Organization",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/"
+  },
+  "sdVersion": "0.1.0",
+  "isLiveDataset": true,
+  "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+  "usageInfo": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+      "name": "TCIA Data Usage Policies and Restrictions",
+      "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "odrl:Offer"
+      ],
+      "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "name": "TCIA NIH Controlled Data Access Policy",
+      "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+      "odrl:permission": {
+        "@type": "odrl:Permission",
+        "odrl:action": {
+          "@id": "odrl:use",
+          "name": "Use"
+        },
+        "odrl:duty": {
+          "@type": "odrl:Duty",
+          "odrl:action": {
+            "@id": "odrl:obtainConsent",
+            "name": "Obtain required access approval"
+          }
+        }
+      }
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-41859",
+      "name": "AREN0534-Oct-26-2021-manifest.tcia",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/AREN0534-Oct-26-2021-manifest.tcia",
+      "encodingFormat": [
+        "text/plain"
+      ],
+      "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "TCIA NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:duty": {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:obtainConsent",
+                "name": "Obtain required access approval"
+              }
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+        }
+      ],
+      "description": "Images",
+      "license": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+      "dateModified": "2023-11-20",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "41859"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Images"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "controlled"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Radiology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "CT",
+            "MR",
+            "US",
+            "OT",
+            "PT"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "DICOM"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "manifest"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "360.97 GB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "TCIA Data Retriever"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search system",
+          "value": "NBIA Search"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA search/access URL",
+          "value": "https://nbia.cancerimagingarchive.net/nbia-search/?MinNumberOfStudiesCriteria=1&CollectionCriteria=AREN0534"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the TCIA Data Retriever"
+        }
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-41859",
+      "name": "Images",
+      "description": "TCIA current download record 41859 for AREN0534.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-41859/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/search_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/search_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/studies",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/series",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-41859/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-41859/download_id": "41859",
+          "download-41859/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/AREN0534-Oct-26-2021-manifest.tcia",
+          "download-41859/search_url": "https://nbia.cancerimagingarchive.net/nbia-search/?MinNumberOfStudiesCriteria=1&CollectionCriteria=AREN0534",
+          "download-41859/file_object_id": "file-41859",
+          "download-41859/download_types": [
+            "Radiology Images"
+          ],
+          "download-41859/data_types": [
+            "CT",
+            "MR",
+            "US",
+            "OT",
+            "PT"
+          ],
+          "download-41859/file_types": [
+            "DICOM"
+          ],
+          "download-41859/download_artifact_role": "manifest",
+          "download-41859/access_mechanism": "TCIA Data Retriever",
+          "download-41859/search_system": "NBIA Search",
+          "download-41859/access_level": "controlled",
+          "download-41859/license_label": "NIH Controlled Data Access Policy",
+          "download-41859/license_url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "download-41859/subjects": 239,
+          "download-41859/studies": 1176,
+          "download-41859/series": 12093,
+          "download-41859/images": 804789,
+          "download-41859/download_requirements": "Download requires the TCIA Data Retriever"
+        }
+      ],
+      "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": [
+            "CreativeWork",
+            "odrl:Offer"
+          ],
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "TCIA NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
+          "odrl:permission": {
+            "@type": "odrl:Permission",
+            "odrl:action": {
+              "@id": "odrl:use",
+              "name": "Use"
+            },
+            "odrl:duty": {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:obtainConsent",
+                "name": "Obtain required access approval"
+              }
+            }
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
+          "name": "NIH Controlled Data Access Policy",
+          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/aren0534/croissant.jsonld#metadata-generation"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://doi.org/10.7937/TCIA.5M9S-6Y97"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA short title",
+      "value": "AREN0534"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA dataset type",
+      "value": "Collection"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "value": "10.7937/TCIA.5M9S-6Y97"
+    }
+  ],
+  "dateModified": "2021-11-09",
+  "datePublished": "2021-10-26",
+  "version": "1",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Ehrlich, P., Chi, Y. Y., Chintagumpala, M. M., Hoffer, F. A., Perlman, E. J., Kalapurakal, J. A., Warwick, A., Shamberger, R. C., Khanna, G., Hamilton, T. E., Gow, K. W., Paulino, A. C., Gratias, E. J., Mullen, E. A., Geller, J. I., Grundy, P. E., Fernandez, C. V., Ritchey, M. L., & Dome, J. S. (2017). Results of the First Prospective Multi-institutional Treatment Study in Children With Bilateral Wilms Tumor (AREN0534) . In Annals of Surgery (Vol. 266, Issue 3, pp. 470\u2013478). Ovid Technologies (Wolters Kluwer Health). https://doi.org/10.1097/sla.0000000000002356",
+      "identifier": "10.1097/sla.0000000000002356",
+      "url": "https://doi.org/10.1097/sla.0000000000002356"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Clark, K., Vendt, B., Smith, K., Freymann, J., Kirby, J., Koppel, P., Moore, S., Phillips, S., Maffitt, D., Pringle, M., Tarbox, L., & Prior, F. (2013). The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public Information Repository . In Journal of Digital Imaging (Vol. 26, Issue 6, pp. 1045\u20131057). Springer Science and Business Media LLC. https://doi.org/10.1007/s10278-013-9622-7",
+      "identifier": "10.1007/s10278-013-9622-7",
+      "url": "https://doi.org/10.1007/s10278-013-9622-7"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA access level",
+      "value": "controlled"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA license status",
+      "value": "Controlled"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA subjects",
+      "value": "239"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA program",
+      "value": "program_name: NCTN; related_collections: A091105; ACNS0332; AHEP0731; AHOD0831; ARAR0331; AREN0532; AREN0533; AREN0534; CALGB50303; EA1141; S0819; ACRIN 6698; ACRIN-CONTRALATERAL-BREAST-MR; ACRIN-DSC-MR-BRAIN; ACRIN-FLT-BREAST; ACRIN-FMISO-BRAIN; ACRIN-HNSCC-FDG-PET-CT; ACRIN-NSCLC-FDG-PET; CT COLONOGRAPHY; HEAD-NECK-CETUXIMAB; ISPY1; ISPY2; NRG-1308; NSCLC-CETUXIMAB; EAY131; related_analysis_results: CALGB50303-TUMOR-ANNOTATIONS; AHOD0831-TUMOR-ANNOTATIONS; AREN0532-TUMOR-ANNOTATIONS; AREN0534-TUMOR-ANNOTATIONS; AREN0533-TUMOR-ANNOTATIONS; ACNS0332-TUMOR-ANNOTATIONS"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA search systems",
+      "value": [
+        "NBIA Search"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Croissant generator",
+      "value": "tcia-croissant-prototype/0.1.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA snapshot schema version",
+      "value": "9"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA external resources",
+      "value": [
+        "Clinical"
+      ]
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has external clinical resource",
+      "value": true
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "TCIA has TCIA clinical download",
+      "value": false
+    }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/aren0534/croissant.jsonld",
+      "@type": [
+        "sc:CreativeWork",
+        "prov:Entity"
+      ],
+      "name": "AREN0534 Croissant metadata",
+      "url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/aren0534/croissant.jsonld",
+      "encodingFormat": "application/ld+json",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://www.cancerimagingarchive.net/collection/aren0534/",
+          "@type": "prov:Entity",
+          "description": "TCIA WordPress metadata record represented in the supplied source snapshot; not a fresh page retrieval."
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/aren0534/croissant.jsonld#metadata-generation",
+        "@type": "prov:Activity",
+        "name": "TCIA Croissant metadata generation",
+        "description": "Projection of supplied TCIA metadata and inventory sources into Croissant. This activity does not describe acquisition or annotation of the original research data.",
+        "prov:used": [
+          {
+            "@id": "https://www.cancerimagingarchive.net/collection/aren0534/"
+          }
+        ]
+      }
+    }
+  ]
+}

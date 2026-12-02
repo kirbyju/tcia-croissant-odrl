@@ -128,12 +128,12 @@
     "note": "Metadata-only FAIR review revision; original source snapshot, generation time, inventory CSVs and their hashes unchanged. No full inventory regeneration or live source refresh."
   },
   "source_reference_refresh": {
-    "generated_at_utc": "2026-12-02T15:00:06.380370+00:00",
-    "generator_commit": "1ee6a8a22ee6f0f465e9719f3558c4f537c95ac1",
+    "generated_at_utc": "2026-12-02T15:56:36.692474+00:00",
+    "generator_commit": "7c77b6dce4f5e82fa52749b751f9d153e9e69ff8",
     "generator_sources": {
-      "generate_tcia_croissant.py": "36c6b2e5c4f6d5b677f262beeac8b5b7d0aac33eaaf04dbb313de13974c1332f",
+      "generate_tcia_croissant.py": "965079e478b9ecc30b9781527c2e6fe3ce08293ac3dd7f13b30707cbe604e02b",
       "source_collections.py": "a53d2198396b66c344bec69492a890614432f554616d150c80df3388f2bc71c0",
-      "fair_metadata.py": "b565430de3858fd634b299875ab6bfdecfecd51ea1a6dd014d210aed22cc9a3c",
+      "fair_metadata.py": "ae315ee78239f1a1e775ba14a7921155deac14bea8ad871ff22ba9fa0a0f1991",
       "refresh_examples.py": "2585db6367e32cb09b9f7bc1528956d1271e7f30f1e8453a4af9730568c64db6"
     },
     "source_bundle_release_fingerprint": "ed076126214e007ade3135878b7f31eb81eadcc55ca1b3477b78345efbe7b88d",

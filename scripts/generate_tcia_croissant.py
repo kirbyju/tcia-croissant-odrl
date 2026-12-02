@@ -231,6 +231,21 @@ def load_meta(conn: sqlite3.Connection) -> dict[str, Any]:
     return meta
 
 
+def load_download_titles(conn: sqlite3.Connection) -> dict[tuple[str, str, str], str]:
+    """The structured download table retains labels omitted by embedded rows."""
+    try:
+        rows = conn.execute("SELECT parent_source,parent_id,download_id,download_title FROM agent_current_downloads WHERE hidden=0")
+    except sqlite3.OperationalError:
+        return {}  # Older prototype fixtures can still supply embedded labels.
+    candidates: dict[tuple[str, str, str], set[str]] = {}
+    for row in rows:
+        key = (row["parent_source"], str(row["parent_id"]), str(row["download_id"]))
+        title = clean_text(row["download_title"])
+        if title:
+            candidates.setdefault(key, set()).add(title)
+    return {key: next(iter(values)) for key, values in candidates.items() if len(values) == 1}
+
+
 def load_datacite(conn: sqlite3.Connection) -> dict[str, dict[str, Any]]:
     datacite: dict[str, dict[str, Any]] = {}
     try:
@@ -453,8 +468,11 @@ def file_name_from_url(url: str, fallback: str) -> str:
     if not url:
         return fallback
     parsed = urllib.parse.urlparse(url)
-    name = urllib.parse.unquote(Path(parsed.path).name)
-    return name or fallback
+    # Decode the URL basename, never a query string or a path supplied through
+    # percent-encoded separators. Keep the original extension for desktop use.
+    name = urllib.parse.unquote(parsed.path.rsplit("/", 1)[-1]).replace("\\", "/").rsplit("/", 1)[-1]
+    name = re.sub(r"[\x00-\x1f]", "_", name)
+    return name if name and name not in {".", ".."} else fallback
 
 
 def encoding_formats(url: str, file_types: list[str]) -> list[str]:
@@ -593,7 +611,7 @@ def add_if_present(target: dict[str, Any], key: str, value: Any) -> None:
 
 def file_object(download: dict[str, Any], file_id: str, fallback_name: str) -> dict[str, Any]:
     license_value = download["license_url"] or download["license_label"]
-    name = download["title"] or file_name_from_url(download["url"], fallback_name)
+    name = file_name_from_url(download["url"], fallback_name)
     item: dict[str, Any] = {
         "@type": "cr:FileObject",
         "@id": file_id,
@@ -603,13 +621,14 @@ def file_object(download: dict[str, Any], file_id: str, fallback_name: str) -> d
         "conditionsOfAccess": conditions_of_access(download["access_level"]),
         "usageInfo": policy_usage_info(download["access_level"], download["license_label"], download["license_url"]),
     }
-    add_if_present(item, "description", download["description"])
+    add_if_present(item, "description", download["description"] or download["title"])
     if download_artifact_role(download) == "data file":
         add_if_present(item, "contentSize", content_size(download))
     add_if_present(item, "license", license_value)
     add_if_present(item, "dateModified", download["date_updated"])
     additional = [
         property_value("TCIA download id", download["id"]),
+        property_value("TCIA download title", download["title"]),
         property_value("TCIA access level", download["access_level"]),
         property_value("TCIA download types", download["download_types"]),
         property_value("TCIA data types", download["data_types"]),
@@ -904,7 +923,7 @@ def source_image_access_object(download: dict[str, Any], access_id: str, fallbac
     return item
 
 
-def build_document(row: sqlite3.Row, datacite_by_short_title: dict[str, dict[str, Any]], source_resolver: CollectionResolver | None = None) -> tuple[dict[str, Any], dict[str, Any]]:
+def build_document(row: sqlite3.Row, datacite_by_short_title: dict[str, dict[str, Any]], source_resolver: CollectionResolver | None = None, metadata_url: str | None = None, download_titles: dict[tuple[str, str, str], str] | None = None) -> tuple[dict[str, Any], dict[str, Any]]:
     source = row["source"]
     raw = parse_json(row["raw_json"], {})
     normalized = parse_json(row["normalized_json"], {})
@@ -917,6 +936,10 @@ def build_document(row: sqlite3.Row, datacite_by_short_title: dict[str, dict[str
         normalize_download(download, index)
         for index, download in enumerate(raw.get(download_key_for_source(source)) or normalized.get("current_downloads") or [])
     ]
+    for download in downloads:
+        download_title = (download_titles or {}).get((source, str(row["id"]), download["id"]))
+        if download_title:
+            download["title"] = download_title
     access_level = dataset_access_level(normalized, downloads)
     licenses = dataset_licenses(normalized, downloads)
     external_resources = dataset_external_resources(normalized, raw)
@@ -924,6 +947,10 @@ def build_document(row: sqlite3.Row, datacite_by_short_title: dict[str, dict[str
     search_systems = dataset_search_systems(downloads)
     source_collections = dataset_source_collections(normalized, raw, source_resolver) if source == "analysis-results" else []
     source_downloads = source_image_downloads(raw, source)
+    for download in source_downloads:
+        download_title = (download_titles or {}).get((source, str(row["id"]), download["id"]))
+        if download_title:
+            download["title"] = download_title
     source_downstream_systems = dataset_downstream_access_systems(source_downloads)
     source_access_levels = dedupe([download["access_level"] for download in source_downloads])
     source_licenses = dataset_licenses({}, source_downloads)
@@ -1022,7 +1049,7 @@ def build_document(row: sqlite3.Row, datacite_by_short_title: dict[str, dict[str
         "source_collections": len(source_collections),
         "source_image_access_rows": len(source_downloads),
     }
-    add_metadata_provenance(doc)
+    add_metadata_provenance(doc, metadata_url=metadata_url)
     return doc, index_entry
 
 
@@ -1044,12 +1071,13 @@ def create_zip(output_dir: Path, zip_path: Path) -> None:
             archive.write(path, path.relative_to(output_dir).as_posix())
 
 
-def generate(db_path: Path, output_dir: Path, include_hidden: bool = False, limit: int | None = None) -> dict[str, Any]:
+def generate(db_path: Path, output_dir: Path, include_hidden: bool = False, limit: int | None = None, *, metadata_base_url: str | None = None, package_archive: bool = True) -> dict[str, Any]:
     conn = sqlite3.connect(db_path)
     conn.row_factory = sqlite3.Row
     try:
         meta = load_meta(conn)
         datacite_by_short_title = load_datacite(conn)
+        download_titles = load_download_titles(conn)
         rows = list(
             conn.execute(
                 """
@@ -1070,15 +1098,23 @@ def generate(db_path: Path, output_dir: Path, include_hidden: bool = False, limi
     index_entries: list[dict[str, Any]] = []
     file_entries: list[dict[str, Any]] = []
     written = 0
+    seen_paths: set[str] = set()
     for row in rows:
         if row["hidden"] and not include_hidden:
             continue
-        doc, index_entry = build_document(row, datacite_by_short_title, source_resolver)
         source_dir = "collections" if row["source"] == "collections" else "analysis-results"
-        slug = slugify(row["slug"] or index_entry["short_title"])
+        slug = slugify(row["slug"] or clean_text(row["short_title"]))
         relative = Path(source_dir) / slug / "croissant.jsonld"
+        if relative.as_posix() in seen_paths:
+            raise ValueError(f"Duplicate dataset publication path: {relative}")
+        seen_paths.add(relative.as_posix())
+        metadata_url = metadata_base_url.rstrip("/") + "/" + relative.as_posix() if metadata_base_url else None
+        doc, index_entry = build_document(row, datacite_by_short_title, source_resolver, metadata_url=metadata_url, download_titles=download_titles)
         sha256 = write_json(output_dir / relative, doc)
+        index_entry.update(source=row["source"], wordpress_id=row["id"])
         index_entry["path"] = relative.as_posix()
+        if metadata_url:
+            index_entry["metadata_url"] = metadata_url
         index_entry["sha256"] = sha256
         index_entries.append(index_entry)
         file_entries.append({"path": relative.as_posix(), "sha256": sha256})
@@ -1129,10 +1165,11 @@ def generate(db_path: Path, output_dir: Path, include_hidden: bool = False, limi
         ),
         encoding="utf-8",
     )
-    create_zip(output_dir, output_dir / "tcia_croissant_jsonld.zip")
-    manifest["zip_path"] = "tcia_croissant_jsonld.zip"
-    manifest["zip_sha256"] = hashlib.sha256((output_dir / "tcia_croissant_jsonld.zip").read_bytes()).hexdigest()
-    write_json(output_dir / "tcia_croissant_manifest.json", manifest)
+    if package_archive:
+        create_zip(output_dir, output_dir / "tcia_croissant_jsonld.zip")
+        manifest["zip_path"] = "tcia_croissant_jsonld.zip"
+        manifest["zip_sha256"] = hashlib.sha256((output_dir / "tcia_croissant_jsonld.zip").read_bytes()).hexdigest()
+        write_json(output_dir / "tcia_croissant_manifest.json", manifest)
     return manifest
 
 

@@ -171,6 +171,7 @@
           "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
         }
       ],
+      "description": "Images and Radiation Therapy Structures",
       "license": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
       "dateModified": "2023-11-20",
       "additionalProperty": [
@@ -178,6 +179,11 @@
           "@type": "PropertyValue",
           "name": "TCIA download id",
           "value": "42477"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Images and Radiation Therapy Structures"
         },
         {
           "@type": "PropertyValue",
@@ -299,6 +305,7 @@
           "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
         }
       ],
+      "description": "Head-Neck-CT-Atlas Images and Radiation Therapy Structures",
       "license": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
       "dateModified": "2023-11-20",
       "additionalProperty": [
@@ -306,6 +313,11 @@
           "@type": "PropertyValue",
           "name": "TCIA download id",
           "value": "45821"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Head-Neck-CT-Atlas Images and Radiation Therapy Structures"
         },
         {
           "@type": "PropertyValue",
@@ -393,6 +405,7 @@
           "url": "https://creativecommons.org/licenses/by/3.0/"
         }
       ],
+      "description": "Head-Neck-CT-Atlas Clinical Data",
       "contentSize": "135 KB",
       "license": "https://creativecommons.org/licenses/by/3.0/",
       "dateModified": "2024-05-14",
@@ -401,6 +414,11 @@
           "@type": "PropertyValue",
           "name": "TCIA download id",
           "value": "45823"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Head-Neck-CT-Atlas Clinical Data"
         },
         {
           "@type": "PropertyValue",
@@ -470,6 +488,7 @@
           "url": "https://creativecommons.org/licenses/by/3.0/"
         }
       ],
+      "description": "Head-Neck-CT-Atlas Data Dictionary",
       "contentSize": "98.65 KB",
       "license": "https://creativecommons.org/licenses/by/3.0/",
       "dateModified": "2023-11-20",
@@ -478,6 +497,11 @@
           "@type": "PropertyValue",
           "name": "TCIA download id",
           "value": "45825"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Head-Neck-CT-Atlas Data Dictionary"
         },
         {
           "@type": "PropertyValue",
@@ -569,6 +593,7 @@
           "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
         }
       ],
+      "description": "Oropharyngeal-Radiomics-Outcomes Images",
       "license": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
       "dateModified": "2023-11-20",
       "additionalProperty": [
@@ -576,6 +601,11 @@
           "@type": "PropertyValue",
           "name": "TCIA download id",
           "value": "45785"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Oropharyngeal-Radiomics-Outcomes Images"
         },
         {
           "@type": "PropertyValue",
@@ -659,6 +689,7 @@
           "url": "https://creativecommons.org/licenses/by/4.0/"
         }
       ],
+      "description": "Oropharyngeal-Radiomics-Outcomes Clinical Data",
       "contentSize": "85.94 KB",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "dateModified": "2023-11-20",
@@ -667,6 +698,11 @@
           "@type": "PropertyValue",
           "name": "TCIA download id",
           "value": "45787"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Oropharyngeal-Radiomics-Outcomes Clinical Data"
         },
         {
           "@type": "PropertyValue",
@@ -720,7 +756,7 @@
     {
       "@type": "cr:RecordSet",
       "@id": "download-42477",
-      "name": "Radiology Images",
+      "name": "Images and Radiation Therapy Structures",
       "description": "TCIA current download record 42477 for HNSCC.",
       "dataType": "sc:DataDownload",
       "key": {
@@ -912,7 +948,7 @@
     {
       "@type": "cr:RecordSet",
       "@id": "download-45821",
-      "name": "Radiology Images",
+      "name": "Head-Neck-CT-Atlas Images and Radiation Therapy Structures",
       "description": "TCIA current download record 45821 for HNSCC.",
       "dataType": "sc:DataDownload",
       "key": {
@@ -1092,7 +1128,7 @@
     {
       "@type": "cr:RecordSet",
       "@id": "download-45823",
-      "name": "Clinical Data",
+      "name": "Head-Neck-CT-Atlas Clinical Data",
       "description": "TCIA current download record 45823 for HNSCC.",
       "dataType": "sc:DataDownload",
       "key": {
@@ -1209,7 +1245,7 @@
     {
       "@type": "cr:RecordSet",
       "@id": "download-45825",
-      "name": "Other",
+      "name": "Head-Neck-CT-Atlas Data Dictionary",
       "description": "TCIA current download record 45825 for HNSCC.",
       "dataType": "sc:DataDownload",
       "key": {
@@ -1318,7 +1354,7 @@
     {
       "@type": "cr:RecordSet",
       "@id": "download-45785",
-      "name": "Radiology Images",
+      "name": "Oropharyngeal-Radiomics-Outcomes Images",
       "description": "TCIA current download record 45785 for HNSCC.",
       "dataType": "sc:DataDownload",
       "key": {
@@ -1494,7 +1530,7 @@
     {
       "@type": "cr:RecordSet",
       "@id": "download-45787",
-      "name": "Clinical Data",
+      "name": "Oropharyngeal-Radiomics-Outcomes Clinical Data",
       "description": "TCIA current download record 45787 for HNSCC.",
       "dataType": "sc:DataDownload",
       "key": {
