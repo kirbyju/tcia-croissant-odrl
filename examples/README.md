@@ -1,8 +1,12 @@
 # Example Croissant Files
 
-These examples are representative samples generated from a TCIA metadata
-snapshot. They are included to show the metadata shape and access-row modeling,
-not to provide a complete TCIA Croissant corpus.
+Use the [generated TCIA catalog](../catalog/README.md) for current Croissant
+access summaries. For the access-summary model used by the WordPress pilot,
+see the [4D-Lung catalog JSON-LD](../catalog/collections/4d-lung/croissant.jsonld),
+which describes the download and points to its `.tcia` manifest.
+
+The top-level files below are snapshots of the access-summary model for local
+validation.
 
 | File | Demonstrates |
 | --- | --- |
@@ -29,11 +33,6 @@ images as SAROS result payloads.
 
 This is a selected sample set; absence here does not establish whether another
 TCIA dataset is available.
-
-The external-CSV recordset pilot is separate from these access-summary files.
-See [`recordset-manifests/`](recordset-manifests/) for four dataset Croissant
-documents, seven recordset CSV files, generation evidence, and review notes.
-
 
 ## December 2, 2026 refresh
 
@@ -84,3 +83,12 @@ The catalog-publication update also preserves the URL filename and extension in
 and `TCIA download title`. For instance, a `Patient Mapping` access row can save
 as `Pseudo-PHI-DICOM-Dataset-patid_crosswalk-1-1-1.csv` without changing the
 WordPress title. These refreshed examples use the same mapping as the catalog.
+
+## Future direction
+
+The [CSV-backed 4D-Lung prototype](recordset-manifests/collections/4d-lung/croissant.jsonld)
+shows how Croissant fields can map to CSV columns for individual DICOM series.
+We plan to revisit this design once richer manifests have replaced the legacy
+`.tcia` files and are deployed consistently across all TCIA data types. The
+[`recordset-manifests/` directory](recordset-manifests/) contains the prototypes,
+their CSV files, and validation notes.
