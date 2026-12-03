@@ -1,10 +1,10 @@
 {
   "artifact": "tcia_croissant_access_catalog",
   "schema_version": 1,
-  "generated_at_utc": "2026-12-02T15:59:11.407939+00:00",
-  "source_bundle_release_fingerprint": "ed076126214e007ade3135878b7f31eb81eadcc55ca1b3477b78345efbe7b88d",
-  "source_bundle_generated_at_utc": "2026-12-02T05:31:22.433217+00:00",
-  "source_snapshot_sqlite_sha256": "f3efe2dd0b2c69f129a2c5a04e710036907c2afab3fd5e35525ff4311c5f4f5e",
+  "generated_at_utc": "2026-12-03T18:15:41.955861+00:00",
+  "source_bundle_release_fingerprint": "927a86d80b399ffdac5a659dd14d0741f50aa31d5bf978f14d3b551ad43990b4",
+  "source_bundle_generated_at_utc": "2026-12-03T10:23:20.080646+00:00",
+  "source_snapshot_sqlite_sha256": "43cff1f79c318cf2a34c69b1a06811973dc66e5d8d82ac47d9a939a831777a29",
   "generator_sources": {
     "scripts/generate_tcia_croissant.py": "965079e478b9ecc30b9781527c2e6fe3ce08293ac3dd7f13b30707cbe604e02b",
     "scripts/source_collections.py": "a53d2198396b66c344bec69492a890614432f554616d150c80df3388f2bc71c0",
@@ -27,7 +27,7 @@
     "stock_reader_compatibility_problems": 1
   },
   "files": {
-    "README.md": "baa4bca5f2cf6595a2ecf14651711bc86059704abe54e21cb1cc265c321a0e44",
+    "README.md": "d1cfb170671adb06c4ef4653de0c5f82d8f1a168221f0b10988452ddd20db332",
     "analysis-results/a091105-tumor-annotations/croissant.jsonld": "3903975c2d3c6325f1c4294f2111327354e421f2542e15979d155b5cb5e58558",
     "analysis-results/acns0332-tumor-annotations/croissant.jsonld": "a8385a6e5d7c184385d93b22babebdfdc7e83cbc7780a0d55fde47eb7f4c6acd",
     "analysis-results/acrin-6685-tumor-annotations/croissant.jsonld": "43bdd145d40e9bc2a63f3833524d2a0c682d6b16b633772bc0a58520e716c953",
@@ -322,7 +322,7 @@
     "collections/vestibular-schwannoma-seg/croissant.jsonld": "0c1c9e93b4c68145c97976841989319c60289cbea08693a8d2dd12f1a4cd6d0c",
     "collections/victre/croissant.jsonld": "54b355dd72818e34fcd70a653029163fd6ca8cfb5e8b7d5f90fecaf9502c0926",
     "collections/yale-brain-mets-longitudinal/croissant.jsonld": "45b861523eb682f8eee02e25e4ee4178af44be0903afd557d91c7c077199a38c",
-    "tcia_croissant_index.json": "b0257362e2fa8e26b2736a41befcc13b1a033678286f2c88eaa5e12b162e58cd",
-    "validation.json": "ce5af05c9085ddf0ad29c3c4f0c6f168bc666d09f89af89dc15909673f9b1f59"
+    "tcia_croissant_index.json": "86848f2aa4f743ef11ac2bb95648ae2e45807683e258adb204c34849bb1fe874",
+    "validation.json": "c33dc22c532709531d424aa6563847bf1edb223d55c6c82e2c16d92a3ca0f87c"
   }
 }
