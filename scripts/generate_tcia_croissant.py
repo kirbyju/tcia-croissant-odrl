@@ -246,11 +246,23 @@ def load_download_titles(conn: sqlite3.Connection) -> dict[tuple[str, str, str],
     return {key: next(iter(values)) for key, values in candidates.items() if len(values) == 1}
 
 
+def load_first_release_dates(conn: sqlite3.Connection) -> dict[tuple[str, str], str]:
+    """Read TCIA's version-1 dates, including the snapshot's still-v1 fallback."""
+    if not conn.execute("SELECT 1 FROM sqlite_schema WHERE name = 'agent_dataset_v1_releases'").fetchone():
+        return {}  # Older snapshots may lack version history.
+    dates = {}
+    for row in conn.execute("SELECT source, id, v1_release_date FROM agent_dataset_v1_releases"):
+        date = clean_text(row["v1_release_date"])
+        if date:
+            dates[(row["source"], str(row["id"]))] = date
+    return dates
+
+
 def load_datacite(conn: sqlite3.Connection) -> dict[str, dict[str, Any]]:
     datacite: dict[str, dict[str, Any]] = {}
     try:
         rows = conn.execute(
-            "SELECT doi, tcia_short_name, title, publisher, publication_year, version, created, url, normalized_json "
+            "SELECT doi, tcia_short_name, title, publisher, publication_year, version, url, normalized_json "
             "FROM datacite_dois"
         )
     except sqlite3.OperationalError:
@@ -264,7 +276,6 @@ def load_datacite(conn: sqlite3.Connection) -> dict[str, dict[str, Any]]:
             "publisher": row["publisher"] or normalized.get("publisher", ""),
             "publication_year": row["publication_year"] or normalized.get("publication_year", ""),
             "version": row["version"] or normalized.get("version", ""),
-            "created": row["created"] or normalized.get("created", ""),
             "url": row["url"] or normalized.get("url", ""),
             "normalized": normalized,
         }
@@ -923,7 +934,7 @@ def source_image_access_object(download: dict[str, Any], access_id: str, fallbac
     return item
 
 
-def build_document(row: sqlite3.Row, datacite_by_short_title: dict[str, dict[str, Any]], source_resolver: CollectionResolver | None = None, metadata_url: str | None = None, download_titles: dict[tuple[str, str, str], str] | None = None) -> tuple[dict[str, Any], dict[str, Any]]:
+def build_document(row: sqlite3.Row, datacite_by_short_title: dict[str, dict[str, Any]], source_resolver: CollectionResolver | None = None, metadata_url: str | None = None, download_titles: dict[tuple[str, str, str], str] | None = None, *, first_release_date: str = "") -> tuple[dict[str, Any], dict[str, Any]]:
     source = row["source"]
     raw = parse_json(row["raw_json"], {})
     normalized = parse_json(row["normalized_json"], {})
@@ -1008,11 +1019,7 @@ def build_document(row: sqlite3.Row, datacite_by_short_title: dict[str, dict[str
         doc["sameAs"] = [doi_url(doi)]
     doc["identifier"] = [entry for entry in identifiers if entry]
     add_if_present(doc, "dateModified", clean_text(row["date_updated"] or normalized.get("date_updated")))
-    created = clean_text(datacite.get("created"))
-    if created:
-        add_if_present(doc, "datePublished", created[:10])
-    else:
-        add_if_present(doc, "datePublished", clean_text(datacite.get("publication_year")))
+    add_if_present(doc, "datePublished", first_release_date)
     add_if_present(doc, "version", clean_text(datacite.get("version")))
     add_if_present(doc, "citation", publication_citations(raw))
     additional = [
@@ -1078,6 +1085,7 @@ def generate(db_path: Path, output_dir: Path, include_hidden: bool = False, limi
         meta = load_meta(conn)
         datacite_by_short_title = load_datacite(conn)
         download_titles = load_download_titles(conn)
+        first_release_dates = load_first_release_dates(conn)
         rows = list(
             conn.execute(
                 """
@@ -1109,7 +1117,10 @@ def generate(db_path: Path, output_dir: Path, include_hidden: bool = False, limi
             raise ValueError(f"Duplicate dataset publication path: {relative}")
         seen_paths.add(relative.as_posix())
         metadata_url = metadata_base_url.rstrip("/") + "/" + relative.as_posix() if metadata_base_url else None
-        doc, index_entry = build_document(row, datacite_by_short_title, source_resolver, metadata_url=metadata_url, download_titles=download_titles)
+        doc, index_entry = build_document(
+            row, datacite_by_short_title, source_resolver, metadata_url=metadata_url,
+            download_titles=download_titles, first_release_date=first_release_dates.get((row["source"], str(row["id"])), ""),
+        )
         sha256 = write_json(output_dir / relative, doc)
         index_entry.update(source=row["source"], wordpress_id=row["id"])
         index_entry["path"] = relative.as_posix()

@@ -58,7 +58,30 @@ class CatalogPublicationTest(unittest.TestCase):
         metadata = document["subjectOf"][-1]
         self.assertEqual(metadata["url"], "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/first/croissant.jsonld")
         self.assertEqual(document["url"], "https://www.cancerimagingarchive.net/collection/first/")
+        self.assertNotIn("datePublished", document)
         self.assertNotIn(str(self.root), (self.output / "tcia_croissant_manifest.json").read_text())
+
+    def test_publication_date_comes_from_tcia_version_history(self):
+        self.add_dataset(3, "MissingVersionDate")
+        with sqlite3.connect(self.db) as conn:
+            conn.executescript("""
+                CREATE TABLE agent_dataset_v1_releases (source TEXT, id INTEGER, v1_release_date TEXT);
+                INSERT INTO agent_dataset_v1_releases VALUES
+                    ('collections', 1, '2015-09-14'), ('analysis-results', 1, '2020-06-01'),
+                    ('collections', 3, '');
+                CREATE TABLE datacite_dois (doi TEXT, tcia_short_name TEXT, title TEXT, publisher TEXT,
+                    publication_year TEXT, version TEXT, created TEXT, url TEXT, normalized_json TEXT);
+                INSERT INTO datacite_dois VALUES
+                    ('10.1234/1', 'First', 'First', 'TCIA', '2016', '2', '2016-01-24T00:00:00Z', '', '{}'),
+                    ('10.1234/3', 'MissingVersionDate', 'MissingVersionDate', 'TCIA', '2016', '2', '2016-01-24T00:00:00Z', '', '{}');
+            """)
+        self.publish()
+        first = json.loads((self.output / "collections/first/croissant.jsonld").read_text())
+        missing = json.loads((self.output / "collections/missingversiondate/croissant.jsonld").read_text())
+        self.assertEqual(first["datePublished"], "2015-09-14")
+        self.assertEqual(first["dateModified"], "2026-12-02")
+        self.assertIn("2016", first["citeAs"])
+        self.assertNotIn("datePublished", missing)
 
     def test_unchanged_source_and_hashes_are_a_no_op_but_damage_is_detected(self):
         self.publish()
