@@ -2907,10 +2907,9 @@
     "file": "analysis-results/saros/croissant.jsonld",
     "expected_name": "SAROS - A large, heterogeneous, and sparsely annotated segmentation dataset on CT imaging data",
     "stock_reader": {
-      "loaded": true,
-      "name": "ACRIN-NSCLC-FDG-PET",
+      "loaded": false,
       "root_correct": false,
-      "recordset_count_correct": false
+      "error": "Found the following 1 error(s) during the validation:\n  -  [Metadata(NSCLC Radiogenomics)] The name \"NSCLC Radiogenomics\" contains forbidden characters.\nFound the following 4 warning(s) during the validation:\n  -  [Metadata(NSCLC Radiogenomics)] Property \"https://schema.org/citation\" is recommended, but does not exist.\n  -  [Metadata(NSCLC Radiogenomics)] Property \"https://schema.org/datePublished\" is recommended, but does not exist.\n  -  [Metadata(NSCLC Radiogenomics)] Property \"https://schema.org/license\" is recommended, but does not exist.\n  -  [Metadata(NSCLC Radiogenomics)] Property \"https://schema.org/version\" is recommended, but does not exist."
     },
     "full_jsonld_graph": "passed",
     "root_projection": "passed"

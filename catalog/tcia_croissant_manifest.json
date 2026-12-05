@@ -1,10 +1,10 @@
 {
   "artifact": "tcia_croissant_access_catalog",
   "schema_version": 1,
-  "generated_at_utc": "2026-12-05T02:20:15.912709+00:00",
-  "source_bundle_release_fingerprint": "927a86d80b399ffdac5a659dd14d0741f50aa31d5bf978f14d3b551ad43990b4",
-  "source_bundle_generated_at_utc": "2026-12-03T10:23:20.080646+00:00",
-  "source_snapshot_sqlite_sha256": "43cff1f79c318cf2a34c69b1a06811973dc66e5d8d82ac47d9a939a831777a29",
+  "generated_at_utc": "2026-12-05T19:19:42.401323+00:00",
+  "source_bundle_release_fingerprint": "5d9e719eb63d8ae7701118997d47a893fbab9f623b1ab8067c0fcddcf06d7c51",
+  "source_bundle_generated_at_utc": "2026-12-05T17:22:14.967222+00:00",
+  "source_snapshot_sqlite_sha256": "f219789049208de93313e88b55440ce8fe51df8e42b888e19ed5ebbda2f96a4a",
   "generator_sources": {
     "scripts/generate_tcia_croissant.py": "7673ab4db067d2134472610e61b78b6bbfdeb2843d8b9102a8a585c416dc4255",
     "scripts/source_collections.py": "a53d2198396b66c344bec69492a890614432f554616d150c80df3388f2bc71c0",
@@ -19,7 +19,7 @@
   "changes": {
     "added": 0,
     "withdrawn": 0,
-    "updated": 277
+    "updated": 0
   },
   "validation": {
     "jsonld_graphs_passed": 293,
@@ -27,7 +27,7 @@
     "stock_reader_compatibility_problems": 1
   },
   "files": {
-    "README.md": "d1cfb170671adb06c4ef4653de0c5f82d8f1a168221f0b10988452ddd20db332",
+    "README.md": "79f88ef45f32e8d4c0b1d227d56c8cac004606c42faeb4819930d97d9da187d9",
     "analysis-results/a091105-tumor-annotations/croissant.jsonld": "d169e42307b3620cf3cc4121c8adb38174209bf817673201cfd848a92a77e296",
     "analysis-results/acns0332-tumor-annotations/croissant.jsonld": "9634ba0680b6fba6ea4156a791741f8d29f77be11aa974514ffa3d6a3535dcf4",
     "analysis-results/acrin-6685-tumor-annotations/croissant.jsonld": "85d3491b56a7cd0ac2ed9a3711e60cf2feb732412030edc55d95b856506198e8",
@@ -82,7 +82,7 @@
     "analysis-results/tcga-ov-radiogenomics/croissant.jsonld": "531cdd4e57d2a5205ab3d218977fb11a3754dd8c243114f4e8a465830640a882",
     "analysis-results/til-wsi-tcga/croissant.jsonld": "7d5ab829d4d71f16038396abed1147fab1f046314d6a5ec89fc566b702d22af2",
     "analysis-results/tompei-cmmd/croissant.jsonld": "93be9788b56c74c7ff7cf54e53005abf8d8f969033dea4caf539cb420ae73dcc",
-    "changes.json": "75c34d21e384592dc64a9be91133cfc46596de2d1f762e227bbee8fda6634633",
+    "changes.json": "eea0af9c64749e2e2ad0396d3342d01d037e08c3c2fcc8ece85c7b69bf64b5fe",
     "collections/4d-lung/croissant.jsonld": "424bb9c244954ec0c7a95caaee9d6d43bc613079a0518c57acb701d0d3478c89",
     "collections/a091105/croissant.jsonld": "acd41496dbd2353b5073df2af78646b125b58391999a29ebcc04331d29aa0080",
     "collections/aapm-rt-mac/croissant.jsonld": "419ef57f6110059bc8584e616aa4b577e5cee9e011ebdfbdb747e7328d093170",
@@ -322,7 +322,7 @@
     "collections/vestibular-schwannoma-seg/croissant.jsonld": "09271ad690be20a715986de64341a4edcf799fd0d30a046d0ef57424d89c2e27",
     "collections/victre/croissant.jsonld": "54b355dd72818e34fcd70a653029163fd6ca8cfb5e8b7d5f90fecaf9502c0926",
     "collections/yale-brain-mets-longitudinal/croissant.jsonld": "23b4cbc1180f54ff0ecea2bc57a2ac58d45eed62d704f2f6ed002bf3903dc1ec",
-    "tcia_croissant_index.json": "81708924c72446beb7a48eb91ae9f0b96cd0037b8286c14d240734da913450c7",
-    "validation.json": "790f1082dfeb0e09c06fe8c7425108e185811670911497f0f1c188b39b5ceed9"
+    "tcia_croissant_index.json": "4fa1f5997f62ca7c5ec24e97186ecd5dfc6100e5227393582ef32949844ac1c0",
+    "validation.json": "89cddefc0e31852d43cd9284bc19cbbe32d8f095a1835d474e259ec85ad119ed"
   }
 }
