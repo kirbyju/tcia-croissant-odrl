@@ -2908,7 +2908,7 @@
     "expected_name": "SAROS - A large, heterogeneous, and sparsely annotated segmentation dataset on CT imaging data",
     "stock_reader": {
       "loaded": true,
-      "name": "TCGA-LUAD",
+      "name": "ACRIN-NSCLC-FDG-PET",
       "root_correct": false,
       "recordset_count_correct": false
     },
