@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T02:08:32.027369+00:00",
+  "generated_at_utc": "2026-12-09T00:47:40.507903+00:00",
   "generator": "tcia-croissant-prototype/0.1.0",
   "dataset_count": 293,
   "download_recordset_count": 721,
@@ -537,7 +537,7 @@
       "wordpress_id": "46261",
       "path": "analysis-results/aren0532-tumor-annotations/croissant.jsonld",
       "metadata_url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/analysis-results/aren0532-tumor-annotations/croissant.jsonld",
-      "sha256": "cddfac32d4cd5337780b0215a4016efda77f8d37faa8e10ee2c2f25ead693e61"
+      "sha256": "48ed6b98e6004295c57c9e9aadf95e82c3a27624da37bee97fe1da748092502d"
     },
     {
       "short_title": "AREN0533",

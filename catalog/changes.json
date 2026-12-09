@@ -1,5 +1,12 @@
 {
   "added": [],
   "withdrawn": [],
-  "updated": []
+  "updated": [
+    {
+      "source": "analysis-results",
+      "wordpress_id": "46261",
+      "short_title": "AREN0532-Tumor-Annotations",
+      "path": "analysis-results/aren0532-tumor-annotations/croissant.jsonld"
+    }
+  ]
 }
