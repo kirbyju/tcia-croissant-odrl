@@ -1,10 +1,10 @@
 {
   "artifact": "tcia_croissant_access_catalog",
   "schema_version": 1,
-  "generated_at_utc": "2026-12-09T00:47:40.507903+00:00",
-  "source_bundle_release_fingerprint": "63368465fd717162454f4b24340f40f5ca1b23763918bdbb48955c773834ecc8",
-  "source_bundle_generated_at_utc": "2026-12-08T20:36:43.002143+00:00",
-  "source_snapshot_sqlite_sha256": "06bc36af76061ec79c96ba98a6cb03d624e969cad40334cd6d09a3729473813e",
+  "generated_at_utc": "2026-12-16T06:36:49.427624+00:00",
+  "source_bundle_release_fingerprint": "dc78af2d1ab3676620babba8c3b37bc10dc848482eab56ecb0b6804f552969c0",
+  "source_bundle_generated_at_utc": "2026-12-15T22:02:19.531759+00:00",
+  "source_snapshot_sqlite_sha256": "760185a5a7c029f57bcc9a39da205921f21731679a5750b339c339493df5c021",
   "generator_sources": {
     "scripts/generate_tcia_croissant.py": "7673ab4db067d2134472610e61b78b6bbfdeb2843d8b9102a8a585c416dc4255",
     "scripts/source_collections.py": "a53d2198396b66c344bec69492a890614432f554616d150c80df3388f2bc71c0",
@@ -19,15 +19,15 @@
   "changes": {
     "added": 0,
     "withdrawn": 0,
-    "updated": 1
+    "updated": 8
   },
   "validation": {
     "jsonld_graphs_passed": 293,
     "root_projections_passed": 293,
-    "stock_reader_compatibility_problems": 0
+    "stock_reader_compatibility_problems": 1
   },
   "files": {
-    "README.md": "7a37d14afefdd1361af34b51eef971e803fb87854b68c548183d1a256e71288b",
+    "README.md": "15ce38e5221efd74fda2927b90d66321d46a2b94fdc468a5906ee40693f84d31",
     "analysis-results/a091105-tumor-annotations/croissant.jsonld": "d169e42307b3620cf3cc4121c8adb38174209bf817673201cfd848a92a77e296",
     "analysis-results/acns0332-tumor-annotations/croissant.jsonld": "9634ba0680b6fba6ea4156a791741f8d29f77be11aa974514ffa3d6a3535dcf4",
     "analysis-results/acrin-6685-tumor-annotations/croissant.jsonld": "85d3491b56a7cd0ac2ed9a3711e60cf2feb732412030edc55d95b856506198e8",
@@ -82,7 +82,7 @@
     "analysis-results/tcga-ov-radiogenomics/croissant.jsonld": "531cdd4e57d2a5205ab3d218977fb11a3754dd8c243114f4e8a465830640a882",
     "analysis-results/til-wsi-tcga/croissant.jsonld": "7d5ab829d4d71f16038396abed1147fab1f046314d6a5ec89fc566b702d22af2",
     "analysis-results/tompei-cmmd/croissant.jsonld": "93be9788b56c74c7ff7cf54e53005abf8d8f969033dea4caf539cb420ae73dcc",
-    "changes.json": "fdec6157c7c77835054097ac90193d3d17b91a6d3f500354fead70161d9f8d84",
+    "changes.json": "b6c1297a41b4a23136a3f40ec318ae2ff5c8d9b2b9d9f0504669653489b4d68e",
     "collections/4d-lung/croissant.jsonld": "424bb9c244954ec0c7a95caaee9d6d43bc613079a0518c57acb701d0d3478c89",
     "collections/a091105/croissant.jsonld": "acd41496dbd2353b5073df2af78646b125b58391999a29ebcc04331d29aa0080",
     "collections/aapm-rt-mac/croissant.jsonld": "419ef57f6110059bc8584e616aa4b577e5cee9e011ebdfbdb747e7328d093170",
@@ -96,14 +96,14 @@
     "collections/acrin-nsclc-fdg-pet/croissant.jsonld": "eefddb187aa45fc94af08b7e64dd4d7d250fab101e67795ababa8728a802cdd5",
     "collections/adrenal-acc-ki67-seg/croissant.jsonld": "68fcc616e7acd0c36afda95a6b246550a2eb5eb9c2183184dbfe4a5c96907921",
     "collections/advanced-mri-breast-lesions/croissant.jsonld": "4e06e1956a5b1961fe9dbb5e8a1b125ad7fb3083a32f74435ed9125e449a73c1",
-    "collections/ahep0731/croissant.jsonld": "a6eba48f4f36d7b56af42338e05d5b5d7b8961bd575f69e23653c64d2a3b382f",
-    "collections/ahod0831/croissant.jsonld": "f8980a34498b7d8b6cac1b290e9c85ef617af28a01c70a7f7cdb88b066181edd",
+    "collections/ahep0731/croissant.jsonld": "dd3fad557723bf8941df579e8d36dcdd446a22dc93a4196078cb926bf101667b",
+    "collections/ahod0831/croissant.jsonld": "b859ad3096f5682c921e728b361df996460188b79c58fd6201637ef79e329d57",
     "collections/aml-cytomorphology_lmu/croissant.jsonld": "a5838737cf8403594a6ceac724f5e333e39cc932998fadd792ddcf3b84930612",
     "collections/aml-cytomorphology_mll_helmholtz/croissant.jsonld": "c25f781d0170078a0a1eb1d9183b87a52c7a783b5f82fd774ebb7cd4245e2a46",
     "collections/anti-pd-1_lung/croissant.jsonld": "cd64ff8aaf46b94d7d2035288babc14af8ecc7de669104873dc5ca63db2d5893",
     "collections/anti-pd-1_melanoma/croissant.jsonld": "ac514c562e9b54162108badacb48a2952bdb3be3cf3246d724a755978dcb001e",
     "collections/arar0331/croissant.jsonld": "e34162166fa2f72f3ba43dd08bb6501f9dd7bbd1ba093bc90fe55c4cbb84b76e",
-    "collections/aren0532/croissant.jsonld": "99bc6563cab203ac327ebf2624d7c7d37091b19fc48855abc9d89b7274938066",
+    "collections/aren0532/croissant.jsonld": "20a84d94e46e1fb70905eba5f56983cd636988612a72116abe2034d385c37411",
     "collections/aren0533/croissant.jsonld": "1c32c2968fbbc54255f39f70437441018e4c7be33181171e4185c22f5aaa07d5",
     "collections/aren0534/croissant.jsonld": "ca7c0bd85e9b4e1d8d26458823dbe44fabfb452d81e4ad4fd5aa2c2819550384",
     "collections/aurora-metastatic-breast-multiomics/croissant.jsonld": "7976546fcbd0b1e6f27fff09ba999e3b4ebf8f0b3b7f23c451c8efd5c53363b8",
@@ -157,7 +157,7 @@
     "collections/cptac-luad/croissant.jsonld": "3ab34d96f05a48610bf4d2d9901f626da4f4f60675d4266c043adebd11712b27",
     "collections/cptac-ov/croissant.jsonld": "1b0d7a89044fe08ee15440585fc0f551f2373384f9b1c518a6c8e1fc88af7545",
     "collections/cptac-pda/croissant.jsonld": "fbab39140b4fa3e6b3cc442a37af3c89c6c8241b0bc0bfc138b6d8ef3b43098e",
-    "collections/cptac-sar/croissant.jsonld": "96db0174b7c216b45d9dcf72548fb5a5db7e7e7600258f48209a4b39d520ccd1",
+    "collections/cptac-sar/croissant.jsonld": "a57317492cb55b4f9a701b535b5b326519ff1c1a4dc98a3c4e574dcdcae7ea9b",
     "collections/cptac-stad/croissant.jsonld": "339c70b7895e1f133d501b69155b909cf68700827cb51a32365e2e1236eb00b2",
     "collections/cptac-ucec/croissant.jsonld": "d6b8cf09e7056ffbeba6c341ca1b8828deb5b296e85c2ed8daed302ab3651b1f",
     "collections/crc_ffpe-codex_cellneighs/croissant.jsonld": "c48ad0c11e3cf328e762dccb8efc271c2f0415a90023ed7d1b83ce77f3365671",
@@ -188,7 +188,7 @@
     "collections/head-neck-pet-ct/croissant.jsonld": "4ea2448f961b3903cc068d5f8c3670f07ecc23563c26cde09fd77c4d997ffbc0",
     "collections/head-neck-radiomics-hn1/croissant.jsonld": "9fb4f00f3755106a4ca67aa1b40ce5603b1e46a917819a52b30e3d4b4c064322",
     "collections/healthy-total-body-cts/croissant.jsonld": "54163c692ba9f1653fe89e05ba6405c9529de833cedc7f8102a8966da6ae4e49",
-    "collections/her2-tumor-rois/croissant.jsonld": "c3a923ca87a9a0191c96e84ed65a0918d51ff2de4479e47b7a6130bc4d571294",
+    "collections/her2-tumor-rois/croissant.jsonld": "ecaf5bca50a2f0f7ea74dd63af48c9a4917ac62299537fdeaf8f1add6202d8fe",
     "collections/histologyhsi-bc-recurrence/croissant.jsonld": "f814da2ee5f19d12b0bef02805a4e0ae0594e40ae47ed6bc2c484b55fc507a05",
     "collections/histologyhsi-gb/croissant.jsonld": "1befa5961530aefcc8568f2d13ff2d6d9010b4d2b4464c58bdef062b86fdd1d5",
     "collections/hnc-imrt-70-33/croissant.jsonld": "c56848e857c13f1494c75ab6bf4ca933caecf42a4eaccb3672cbaa5e0c84c19c",
@@ -223,7 +223,7 @@
     "collections/naf-prostate/croissant.jsonld": "4edf1c0dc9398b5c4c6245666d433f751d0c6d71dc83dc07f0f82ebab3445546",
     "collections/nlst/croissant.jsonld": "6630c4bab8f81ef4abd2c989ee3897ca79d0c6876fc5eed3084cdab2a5d10a46",
     "collections/nrg-1308/croissant.jsonld": "20c5e7c7ce0103714334db94cfea3efb4e5e6d616a0a4d2d7627269ec0876db8",
-    "collections/nsclc-cetuximab/croissant.jsonld": "15d2b77c3d16c77a3af746cc69110a3b79da867da1be6f22062bad619ba91bf1",
+    "collections/nsclc-cetuximab/croissant.jsonld": "1957d76cfd3b6cbcde77e1e8627d0db6fae4fb4753e438b955effda5693f9c58",
     "collections/nsclc-radiogenomics/croissant.jsonld": "40fecefb5f9cab012dffbb19e9f5e1d34e38ca583968031b1091e7b047e8ba0c",
     "collections/nsclc-radiomics/croissant.jsonld": "139d8bb63416ebdb6c97dc1de9a35a8001f98b65276fa6c617d13578928a3a77",
     "collections/nsclc-radiomics-genomics/croissant.jsonld": "4e425a0438a923482a5a0afd2d85843a59d1539a00df450c5202e26b9f831304",
@@ -280,7 +280,7 @@
     "collections/rider-phantom-pet-ct/croissant.jsonld": "a0b3f5ff0898057f70de1c0d52cf6714abfd6801f8862d7b6b3925edd0d0996e",
     "collections/rider-pilot/croissant.jsonld": "b11d210870b64212494eb92f8cb1a8f2eaf3f372f2151b9d8ffa956f7a95ca9a",
     "collections/rpa-head-and-neck-lymph-nodes/croissant.jsonld": "dfd4cd5d3671872e9d5cf20c775fe8e0ffe325b6f47fadc9434a51d9443e8056",
-    "collections/s0819/croissant.jsonld": "610f4598b08bd1ba6e18b930f43d72a368cfb8c9abc032fe542ee53abaa97c95",
+    "collections/s0819/croissant.jsonld": "59bc7c3066499814412cfa467d22a2025ee91b2aa6602b93af32ddcaab8c9ecb",
     "collections/sln-breast/croissant.jsonld": "bb944a5fdd0a84cfb3c8dad82f115923c1a3cf76694fccd00d35b9047b8f5c19",
     "collections/sn-am/croissant.jsonld": "f85323042a79b2820c70251921dd0bb5d41e2f3e17078f88a81b72898aba11bc",
     "collections/soft-tissue-sarcoma/croissant.jsonld": "fd42854530ab0cc9aeda2b2eb5a572e281579c15c3494c7af491cca0851af94f",
@@ -316,13 +316,13 @@
     "collections/ucsf-pdgm/croissant.jsonld": "c1199732300e5fb16601a1e6bac2dcbdbf115aa448104da7fbf9b9414121b444",
     "collections/upenn-gbm/croissant.jsonld": "0c2273d9c01c5848ab58545344eae6102db3e14fca9128a2afe55dcc683cddc2",
     "collections/utsw-glioma/croissant.jsonld": "6e6bc692379d64257d8b34ab6b98868a9ca9190fb3a443694217d304da48d6e4",
-    "collections/varepop-apollo/croissant.jsonld": "95efe1bbc76e062678fe45e7de7667616ac840b6ba3d523af786bd66d4bd40e5",
+    "collections/varepop-apollo/croissant.jsonld": "3fc2dac73c44780defb05c0f3df3ba16f5ebbbcab00995ee4f8ca94ce220a439",
     "collections/vestibular-schwannoma-mc-rc/croissant.jsonld": "73701c68e3d38db55f8d13b2d70f1d5ed31b7d83435b7d2a980838da6fc0dd44",
     "collections/vestibular-schwannoma-mc-rc2/croissant.jsonld": "ef6eaa27d828d91af196805d1e7cf4939b026036994045b6e380f83fb0897f74",
     "collections/vestibular-schwannoma-seg/croissant.jsonld": "09271ad690be20a715986de64341a4edcf799fd0d30a046d0ef57424d89c2e27",
     "collections/victre/croissant.jsonld": "54b355dd72818e34fcd70a653029163fd6ca8cfb5e8b7d5f90fecaf9502c0926",
     "collections/yale-brain-mets-longitudinal/croissant.jsonld": "23b4cbc1180f54ff0ecea2bc57a2ac58d45eed62d704f2f6ed002bf3903dc1ec",
-    "tcia_croissant_index.json": "9817fba03bb9eee3e83580be51b9eb31112788d51bf30200999a72c359a06aa1",
-    "validation.json": "6f4e9cc2a591248e4a1c0f57b04bf4059acbdfe65446cd85ee118d1c36933eb7"
+    "tcia_croissant_index.json": "52034ec8e2d43d19196aa411cd6acbb6b7c0a136b72987f2a9e9db01516fc496",
+    "validation.json": "a181dcd4a19bf61e4542a3410527f5435c3f918fc2c29354afaa6615ecbe9a00"
   }
 }

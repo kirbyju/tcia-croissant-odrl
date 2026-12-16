@@ -63,7 +63,7 @@
   "conformsTo": "http://mlcommons.org/croissant/1.1",
   "name": "Combination Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed Hodgkin Lymphoma",
   "alternateName": "AHOD0831",
-  "description": "Demographic Summary of Available Imaging Characteristic Value (N = 165) Age (years) Mean \u00b1 SD: 14.9 \u00b1 3 Median (IQR): 15.8 (13.2-17.0) Range: 5.2-21.4 Sex Male: 101 (61%) Female: 64 (39%) Race White: 111 (67%) Black: 26 (16%) Asian: 7 (4%) American Indian/Alaska Native: 2 (1%) Unknown: 19 (12%) Ethnicity Hispanic: 33 (20%) Non-Hispanic: 128 (78%) Unknown: 4 (2%) This collection contains data from the Children\u2019s Oncology Group (COG) Clinical Trial NCT01026220 , \u201cCombination Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed Hodgkin Lymphoma\". Principal Investigator: Kara Kelly, MD (pediatric oncologist and the Chair of Roswell Park Oishei Children\u2019s Cancer and Blood Disorders Program, Buffalo, NY). It was sponsored by NCI and performed by the Children's Oncology Group under study number AHOD0831. This phase III trial is studying how well giving combination chemotherapy together with radiation therapy works in treating young patients with newly diagnosed Hodgkin lymphoma. Therapeutic agents used on trial include 1 or more of the following: Biological: bleomycin sulfate; Drug: doxorubicin hydrochloride; Drug: liposomal vincristine sulfate; Drug: vinorelbine tartrate; Drug: cyclophosphamide; Drug: etoposide phosphate; Drug: prednisone; Biological: filgrastimDrug: ifosfamide. Select patient-level clinical data from this trial is available via the following link: https://nctn-data-archive.nci.nih.gov/node/1137 . Trial Primary Objective : I. To maintain the overall survival (as defined by 4-year \"second-event\" free survival) for subjects with high risk Hodgkin lymphoma at or above 95%. Trial Secondary Objectives : I. To maintain 3-year event-free survival for subjects with high risk Hodgkin lymphoma at or above 93%. II. To maintain comparable overall survival (as defined by 4-year \"second-event\" free survival) between subjects with high risk Hodgkin lymphoma who have a rapid or slow response to the initial 2 cycles of ABVE-PC* by intensifying therapy through the addition of 2 cycles of ifosfamide/vinorelbine in those with a slow early response. III. To investigate whether very early response assessment measured by FDG-PET after 1 cycle of chemotherapy identifies a subject cohort that can be studied in future trials and that is distinguishable from currently defined RER after 2 cycles. IV. To describe the patterns of relapse after ABVE-PC* and risk-adapted radiotherapy. Trial Description and Outcomes The AHOD0831 study for pediatric patients with high risk Hodgkin lymphoma tested a response-based approach designed to limit cumulative alkylator exposure and reduce radiation volumes. 166 patients were enrolled in this study from December 2009 to January 2012, of whom 165 were eligible and 141 completed the trial. This dataset contains the images from the 165 eligible patients. Study dates were approximately 2009-2017. Patients (Stage IIIB/IVB) received two cycles of ABVE-PC (doxorubicin, bleomycin, vincristine, etoposide, prednisone, cyclophosphamide). Rapid early responders [RER, no positron emission tomography (PET) activity above mediastinal blood pool] were consolidated with 2 cycles of ABVE-PC. Slow early responders(SER) received 2 cycles of ifosfamide/vinorelbine and 2 cycles of ABVE-PC. Radiotherapy was administered to sites of initial bulk and/or SER. By intent-to-treat analysis, 4-year second event-free survival (EFS; freedom from second relapse or malignancy) was 91.9% [95% con\ufb01dence interval(CI): 86.1 \u2013 95.3%], below the projected baseline of 95% (P = 0.038). Five-year \ufb01rst EFS and overall survival (OS) rates are 79.1% (95% CI: 71.5 \u201384.8%) and 95% (95% CI: 88.8 \u2013 97.8%). Eight of 11 SER patients with persistent PET positive lesions at the end of chemotherapy had clinical evidence of active disease (3 biopsy-proven, 5 with progressive disease or later relapses). Although this response-directed approach did not reach the ambitiously high pre-speci\ufb01ed target for second EFS, EFS and OS rates are comparable with results of recent trials despite the reduction in radiotherapy volumes from historical involved \ufb01elds. Persistent PET at end of chemotherapy identi\ufb01es a cohort at an especially high risk for relapse/early progression. Trial Publication Results of the trial have been reported in the following publication: Kelly KM, Cole PD, Pei Q, Bush R, Roberts KB, Hodgson DC, McCarten KM, Cho SY, Schwartz C. Response-adapted therapy for the treatment of children with newly diagnosed high risk Hodgkin lymphoma (AHOD0831): a report from the Children's Oncology Group. Br J Haematol. 2019 Oct;187(1):39-48. doi: 10.1111/bjh.16014 . Epub 2019 Jun 10. PMID: 31180135 ; PMCID: PMC6857800.",
+  "description": "Demographic Summary of Available Imaging Characteristic Value (N = 165) Age (years) Mean \u00b1 SD: 14.9 \u00b1 3 Median (IQR): 15.8 (13.2-17.0) Range: 5.2-21.4 Sex Male: 101 (61%) Female: 64 (39%) Race White: 111 (67%) Black: 26 (16%) Asian: 7 (4%) American Indian/Alaska Native: 2 (1%) Unknown: 19 (12%) Ethnicity Hispanic: 33 (20%) Non-Hispanic: 128 (78%) Unknown: 4 (2%) This collection contains data from the Children\u2019s Oncology Group (COG) Clinical Trial NCT01026220 , \u201cCombination Chemotherapy and Radiation Therapy in Treating Young Patients With Newly Diagnosed Hodgkin Lymphoma\". Principal Investigator: Kara Kelly, MD (pediatric oncologist and the Chair of Roswell Park Oishei Children\u2019s Cancer and Blood Disorders Program, Buffalo, NY). It was sponsored by NCI and performed by the Children's Oncology Group under study number AHOD0831. This phase III trial is studying how well giving combination chemotherapy together with radiation therapy works in treating young patients with newly diagnosed Hodgkin lymphoma. Therapeutic agents used on trial include 1 or more of the following: Biological: bleomycin sulfate; Drug: doxorubicin hydrochloride; Drug: liposomal vincristine sulfate; Drug: vinorelbine tartrate; Drug: cyclophosphamide; Drug: etoposide phosphate; Drug: prednisone; Biological: filgrastimDrug: ifosfamide. Select patient-level clinical data from this trial are available via dbGaP at the following link : phs004161 . Trial Primary Objective : I. To maintain the overall survival (as defined by 4-year \"second-event\" free survival) for subjects with high risk Hodgkin lymphoma at or above 95%. Trial Secondary Objectives : I. To maintain 3-year event-free survival for subjects with high risk Hodgkin lymphoma at or above 93%. II. To maintain comparable overall survival (as defined by 4-year \"second-event\" free survival) between subjects with high risk Hodgkin lymphoma who have a rapid or slow response to the initial 2 cycles of ABVE-PC* by intensifying therapy through the addition of 2 cycles of ifosfamide/vinorelbine in those with a slow early response. III. To investigate whether very early response assessment measured by FDG-PET after 1 cycle of chemotherapy identifies a subject cohort that can be studied in future trials and that is distinguishable from currently defined RER after 2 cycles. IV. To describe the patterns of relapse after ABVE-PC* and risk-adapted radiotherapy. Trial Description and Outcomes The AHOD0831 study for pediatric patients with high risk Hodgkin lymphoma tested a response-based approach designed to limit cumulative alkylator exposure and reduce radiation volumes. 166 patients were enrolled in this study from December 2009 to January 2012, of whom 165 were eligible and 141 completed the trial. This dataset contains the images from the 165 eligible patients. Study dates were approximately 2009-2017. Patients (Stage IIIB/IVB) received two cycles of ABVE-PC (doxorubicin, bleomycin, vincristine, etoposide, prednisone, cyclophosphamide). Rapid early responders [RER, no positron emission tomography (PET) activity above mediastinal blood pool] were consolidated with 2 cycles of ABVE-PC. Slow early responders(SER) received 2 cycles of ifosfamide/vinorelbine and 2 cycles of ABVE-PC. Radiotherapy was administered to sites of initial bulk and/or SER. By intent-to-treat analysis, 4-year second event-free survival (EFS; freedom from second relapse or malignancy) was 91.9% [95% con\ufb01dence interval(CI): 86.1 \u2013 95.3%], below the projected baseline of 95% (P = 0.038). Five-year \ufb01rst EFS and overall survival (OS) rates are 79.1% (95% CI: 71.5 \u201384.8%) and 95% (95% CI: 88.8 \u2013 97.8%). Eight of 11 SER patients with persistent PET positive lesions at the end of chemotherapy had clinical evidence of active disease (3 biopsy-proven, 5 with progressive disease or later relapses). Although this response-directed approach did not reach the ambitiously high pre-speci\ufb01ed target for second EFS, EFS and OS rates are comparable with results of recent trials despite the reduction in radiotherapy volumes from historical involved \ufb01elds. Persistent PET at end of chemotherapy identi\ufb01es a cohort at an especially high risk for relapse/early progression. Trial Publication Results of the trial have been reported in the following publication: Kelly KM, Cole PD, Pei Q, Bush R, Roberts KB, Hodgson DC, McCarten KM, Cho SY, Schwartz C. Response-adapted therapy for the treatment of children with newly diagnosed high risk Hodgkin lymphoma (AHOD0831): a report from the Children's Oncology Group. Br J Haematol. 2019 Oct;187(1):39-48. doi: 10.1111/bjh.16014 . Epub 2019 Jun 10. PMID: 31180135 ; PMCID: PMC6857800.",
   "url": "https://www.cancerimagingarchive.net/collection/ahod0831/",
   "creator": {
     "@type": "Organization",
@@ -150,10 +150,10 @@
     {
       "@type": "cr:FileObject",
       "@id": "file-41851",
-      "name": "AHOD0831-manifest-June-2022.tcia",
-      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/AHOD0831-manifest-June-2022.tcia",
+      "name": "AHOD0831_CTDC_manifest_v01_20220608.csv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/AHOD0831_CTDC_manifest_v01_20220608.csv",
       "encodingFormat": [
-        "text/plain"
+        "text/csv"
       ],
       "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
       "usageInfo": [
@@ -230,7 +230,6 @@
             "NM",
             "CR",
             "DX",
-            "SC",
             "XA",
             "OT"
           ]
@@ -259,13 +258,8 @@
         },
         {
           "@type": "PropertyValue",
-          "name": "TCIA search system",
-          "value": "NBIA Search"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "TCIA search/access URL",
-          "value": "https://nbia.cancerimagingarchive.net/nbia-search/?MinNumberOfStudiesCriteria=1&CollectionCriteria=AHOD0831"
+          "name": "TCIA downstream access system",
+          "value": "Clinical Translational Data Commons (CTDC)"
         },
         {
           "@type": "PropertyValue",
@@ -294,11 +288,6 @@
         {
           "@type": "cr:Field",
           "@id": "download-41851/download_url",
-          "dataType": "sc:URL"
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "download-41851/search_url",
           "dataType": "sc:URL"
         },
         {
@@ -336,7 +325,7 @@
         },
         {
           "@type": "cr:Field",
-          "@id": "download-41851/search_system",
+          "@id": "download-41851/downstream_access_system",
           "dataType": "sc:Text"
         },
         {
@@ -383,8 +372,7 @@
       "data": [
         {
           "download-41851/download_id": "41851",
-          "download-41851/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/AHOD0831-manifest-June-2022.tcia",
-          "download-41851/search_url": "https://nbia.cancerimagingarchive.net/nbia-search/?MinNumberOfStudiesCriteria=1&CollectionCriteria=AHOD0831",
+          "download-41851/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/AHOD0831_CTDC_manifest_v01_20220608.csv",
           "download-41851/file_object_id": "file-41851",
           "download-41851/download_types": [
             "Radiology Images"
@@ -396,7 +384,6 @@
             "NM",
             "CR",
             "DX",
-            "SC",
             "XA",
             "OT"
           ],
@@ -405,7 +392,7 @@
           ],
           "download-41851/download_artifact_role": "manifest",
           "download-41851/access_mechanism": "TCIA Data Retriever",
-          "download-41851/search_system": "NBIA Search",
+          "download-41851/downstream_access_system": "Clinical Translational Data Commons (CTDC)",
           "download-41851/access_level": "controlled",
           "download-41851/license_label": "NIH Controlled Data Access Policy",
           "download-41851/license_url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
@@ -520,9 +507,9 @@
     },
     {
       "@type": "PropertyValue",
-      "name": "TCIA search systems",
+      "name": "TCIA downstream access systems",
       "value": [
-        "NBIA Search"
+        "Clinical Translational Data Commons (CTDC)"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T00:47:40.507903+00:00",
+  "generated_at_utc": "2026-12-16T06:36:49.427624+00:00",
   "generator": "tcia-croissant-prototype/0.1.0",
   "dataset_count": 293,
   "download_recordset_count": 721,
@@ -328,7 +328,7 @@
       "wordpress_id": "43509",
       "path": "collections/ahep0731/croissant.jsonld",
       "metadata_url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ahep0731/croissant.jsonld",
-      "sha256": "a6eba48f4f36d7b56af42338e05d5b5d7b8961bd575f69e23653c64d2a3b382f"
+      "sha256": "dd3fad557723bf8941df579e8d36dcdd446a22dc93a4196078cb926bf101667b"
     },
     {
       "short_title": "AHEP0731-Tumor-Annotations",
@@ -366,7 +366,7 @@
       "wordpress_id": "41853",
       "path": "collections/ahod0831/croissant.jsonld",
       "metadata_url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ahod0831/croissant.jsonld",
-      "sha256": "f8980a34498b7d8b6cac1b290e9c85ef617af28a01c70a7f7cdb88b066181edd"
+      "sha256": "b859ad3096f5682c921e728b361df996460188b79c58fd6201637ef79e329d57"
     },
     {
       "short_title": "AHOD0831-Tumor-Annotations",
@@ -518,7 +518,7 @@
       "wordpress_id": "45441",
       "path": "collections/aren0532/croissant.jsonld",
       "metadata_url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/aren0532/croissant.jsonld",
-      "sha256": "99bc6563cab203ac327ebf2624d7c7d37091b19fc48855abc9d89b7274938066"
+      "sha256": "20a84d94e46e1fb70905eba5f56983cd636988612a72116abe2034d385c37411"
     },
     {
       "short_title": "AREN0532-Tumor-Annotations",
@@ -1767,7 +1767,7 @@
       "wordpress_id": "45249",
       "path": "collections/cptac-sar/croissant.jsonld",
       "metadata_url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/cptac-sar/croissant.jsonld",
-      "sha256": "96db0174b7c216b45d9dcf72548fb5a5db7e7e7600258f48209a4b39d520ccd1"
+      "sha256": "a57317492cb55b4f9a701b535b5b326519ff1c1a4dc98a3c4e574dcdcae7ea9b"
     },
     {
       "short_title": "CPTAC-STAD",
@@ -2535,7 +2535,7 @@
       "wordpress_id": "42449",
       "path": "collections/her2-tumor-rois/croissant.jsonld",
       "metadata_url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/her2-tumor-rois/croissant.jsonld",
-      "sha256": "c3a923ca87a9a0191c96e84ed65a0918d51ff2de4479e47b7a6130bc4d571294"
+      "sha256": "ecaf5bca50a2f0f7ea74dd63af48c9a4917ac62299537fdeaf8f1add6202d8fe"
     },
     {
       "short_title": "HistologyHSI-BC-Recurrence",
@@ -3361,7 +3361,7 @@
       "wordpress_id": "43523",
       "path": "collections/nsclc-cetuximab/croissant.jsonld",
       "metadata_url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/nsclc-cetuximab/croissant.jsonld",
-      "sha256": "15d2b77c3d16c77a3af746cc69110a3b79da867da1be6f22062bad619ba91bf1"
+      "sha256": "1957d76cfd3b6cbcde77e1e8627d0db6fae4fb4753e438b955effda5693f9c58"
     },
     {
       "short_title": "NSCLC-Radiomics",
@@ -4623,7 +4623,7 @@
       "wordpress_id": "41481",
       "path": "collections/s0819/croissant.jsonld",
       "metadata_url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/s0819/croissant.jsonld",
-      "sha256": "610f4598b08bd1ba6e18b930f43d72a368cfb8c9abc032fe542ee53abaa97c95"
+      "sha256": "59bc7c3066499814412cfa467d22a2025ee91b2aa6602b93af32ddcaab8c9ecb"
     },
     {
       "short_title": "S0819-Tumor-Annotations",
@@ -5516,7 +5516,7 @@
       "wordpress_id": "50047",
       "path": "collections/varepop-apollo/croissant.jsonld",
       "metadata_url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/varepop-apollo/croissant.jsonld",
-      "sha256": "95efe1bbc76e062678fe45e7de7667616ac840b6ba3d523af786bd66d4bd40e5"
+      "sha256": "3fc2dac73c44780defb05c0f3df3ba16f5ebbbcab00995ee4f8ca94ce220a439"
     },
     {
       "short_title": "Vestibular-Schwannoma-MC-RC",

@@ -63,7 +63,7 @@
   "conformsTo": "http://mlcommons.org/croissant/1.1",
   "name": "A Randomized Phase III Study Comparing Carboplatin/Paclitaxel or Carboplatin/Paclitaxel/Bevacizumab With or Without Concurrent Cetuximab in Patients With Advanced Non-small Cell Lung Cancer",
   "alternateName": "S0819",
-  "description": "Demographic Summary of Available Imaging Characteristic Value (N = 1299) Age at Diagnosis (years) Mean \u00b1 SD: 62.3 \u00b1 10 Median (IQR): 63.1 (55.8-69) Range: 19.8-86 Sex Male: 729 (56%) Female: 570 (44%) Race White: 1120 (86.2%) Black: 118 (9.1%) Asian: 27 (2.1%) Native Hawaiian/Other Pacific Islander: 9 (0.7%) American Indian or Alaska Native: 3 (0.2%) Unknown: 22 (1.7%) Ethnicity Hispanic: 42 (3.2%) Non-Hispanic: 1213 (93.4%) Unknown: 44 (3.4%) This collection contains data from the Southwest Oncology Group (SWOG) Clinical Trial NCT00946712 , \u201cCarboplatin and Paclitaxel With or Without Bevacizumab and/or Cetuximab in Treating Patients With Stage IV or Recurrent Non-Small Cell Lung Cancer\". Principal Investigator: Roy Herbst. It was sponsored by NCI and performed by the Southwest Oncology Group under study number S0819. This randomized phase III trial studies carboplatin and paclitaxel to compare how well they work with or without bevacizumab and/or cetuximab in treating patients with stage IV or non-small cell lung cancer that has returned after a period of improvement (recurrent). Drugs used in chemotherapy, such as carboplatin and paclitaxel, work in different ways to stop the growth of tumor cells, either by killing the cells, by stopping them from dividing, or by stopping them from spreading. Bevacizumab may prevent the growth of new blood vessels that tumor needs to grow. Cetuximab may also stop cancer cells from growing by binding and interfering with a protein on the surface of the tumor cell that is needed for tumor growth. It is not yet known whether giving carboplatin and paclitaxel are more effective with or without bevacizumab and/or cetuximab in treating patients with non-small cell lung cancer. Select patient-level data from this trial is available via the following link: https://nctn-data-archive.nci.nih.gov/node/850 . Trial Outcomes Results of the trial have been reported in the following publications: Hirsch FR, Redman MW, Moon J, Agustoni F, Herbst RS, Semrad TJ, Varella-Garcia M, Rivard CJ, Kelly K, Gandara DR, Mack PC. EGFR High Copy Number Together With High EGFR Protein Expression Predicts Improved Outcome for Cetuximab-based Therapy in Squamous Cell Lung Cancer: Analysis From SWOG S0819, a Phase III Trial of Chemotherapy With or Without Cetuximab in Advanced NSCLC. Clin Lung Cancer. 2022 Jan;23(1):60-71. doi: 10.1016/j.cllc.2021.10.002. Epub 2021 Oct 10. Herbst RS, Redman MW, Kim ES, Semrad TJ, Bazhenova L, Masters G, Oettel K, Guaglianone P, Reynolds C, Karnad A, Arnold SM, Varella-Garcia M, Moon J, Mack PC, Blanke CD, Hirsch FR, Kelly K, Gandara DR. Cetuximab plus carboplatin and paclitaxel with or without bevacizumab versus carboplatin and paclitaxel with or without bevacizumab in advanced NSCLC (SWOG S0819): a randomised, phase 3 study. Lancet Oncol. 2018 Jan;19(1):101-114. doi: 10.1016/S1470-2045(17)30694-0. Epub 2017 Nov 20.",
+  "description": "Demographic Summary of Available Imaging Characteristic Value (N = 1299) Age at Diagnosis (years) Mean \u00b1 SD: 62.3 \u00b1 10 Median (IQR): 63.1 (55.8-69) Range: 19.8-86 Sex Male: 729 (56%) Female: 570 (44%) Race White: 1120 (86.2%) Black: 118 (9.1%) Asian: 27 (2.1%) Native Hawaiian/Other Pacific Islander: 9 (0.7%) American Indian or Alaska Native: 3 (0.2%) Unknown: 22 (1.7%) Ethnicity Hispanic: 42 (3.2%) Non-Hispanic: 1213 (93.4%) Unknown: 44 (3.4%) This collection contains data from the Southwest Oncology Group (SWOG) Clinical Trial NCT00946712 , \u201cCarboplatin and Paclitaxel With or Without Bevacizumab and/or Cetuximab in Treating Patients With Stage IV or Recurrent Non-Small Cell Lung Cancer\". Principal Investigator: Roy Herbst. It was sponsored by NCI and performed by the Southwest Oncology Group under study number S0819. This randomized phase III trial studies carboplatin and paclitaxel to compare how well they work with or without bevacizumab and/or cetuximab in treating patients with stage IV or non-small cell lung cancer that has returned after a period of improvement (recurrent). Drugs used in chemotherapy, such as carboplatin and paclitaxel, work in different ways to stop the growth of tumor cells, either by killing the cells, by stopping them from dividing, or by stopping them from spreading. Bevacizumab may prevent the growth of new blood vessels that tumor needs to grow. Cetuximab may also stop cancer cells from growing by binding and interfering with a protein on the surface of the tumor cell that is needed for tumor growth. It is not yet known whether giving carboplatin and paclitaxel are more effective with or without bevacizumab and/or cetuximab in treating patients with non-small cell lung cancer. Select patient-level clinical data from this trial are available via dbGaP at the following link : phs004231 . Trial Outcomes Results of the trial have been reported in the following publications: Hirsch FR, Redman MW, Moon J, Agustoni F, Herbst RS, Semrad TJ, Varella-Garcia M, Rivard CJ, Kelly K, Gandara DR, Mack PC. EGFR High Copy Number Together With High EGFR Protein Expression Predicts Improved Outcome for Cetuximab-based Therapy in Squamous Cell Lung Cancer: Analysis From SWOG S0819, a Phase III Trial of Chemotherapy With or Without Cetuximab in Advanced NSCLC. Clin Lung Cancer. 2022 Jan;23(1):60-71. doi: 10.1016/j.cllc.2021.10.002. Epub 2021 Oct 10. Herbst RS, Redman MW, Kim ES, Semrad TJ, Bazhenova L, Masters G, Oettel K, Guaglianone P, Reynolds C, Karnad A, Arnold SM, Varella-Garcia M, Moon J, Mack PC, Blanke CD, Hirsch FR, Kelly K, Gandara DR. Cetuximab plus carboplatin and paclitaxel with or without bevacizumab versus carboplatin and paclitaxel with or without bevacizumab in advanced NSCLC (SWOG S0819): a randomised, phase 3 study. Lancet Oncol. 2018 Jan;19(1):101-114. doi: 10.1016/S1470-2045(17)30694-0. Epub 2017 Nov 20.",
   "url": "https://www.cancerimagingarchive.net/collection/s0819/",
   "creator": {
     "@type": "Organization",
@@ -146,10 +146,10 @@
     {
       "@type": "cr:FileObject",
       "@id": "file-41475",
-      "name": "S0819-manifest-March-30-2023.tcia",
-      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/S0819-manifest-March-30-2023.tcia",
+      "name": "S0819_CTDC_manifest_v02_20230524.csv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/S0819_CTDC_manifest_v02_20230524.csv",
       "encodingFormat": [
-        "text/plain"
+        "text/csv"
       ],
       "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
       "usageInfo": [
@@ -223,8 +223,8 @@
             "CT",
             "PT",
             "MR",
-            "SC",
-            "NM"
+            "NM",
+            "OT"
           ]
         },
         {
@@ -251,13 +251,8 @@
         },
         {
           "@type": "PropertyValue",
-          "name": "TCIA search system",
-          "value": "NBIA Search"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "TCIA search/access URL",
-          "value": "https://nbia.cancerimagingarchive.net/nbia-search/?MinNumberOfStudiesCriteria=1&CollectionCriteria=S0819"
+          "name": "TCIA downstream access system",
+          "value": "Clinical Translational Data Commons (CTDC)"
         },
         {
           "@type": "PropertyValue",
@@ -286,11 +281,6 @@
         {
           "@type": "cr:Field",
           "@id": "download-41475/download_url",
-          "dataType": "sc:URL"
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "download-41475/search_url",
           "dataType": "sc:URL"
         },
         {
@@ -328,7 +318,7 @@
         },
         {
           "@type": "cr:Field",
-          "@id": "download-41475/search_system",
+          "@id": "download-41475/downstream_access_system",
           "dataType": "sc:Text"
         },
         {
@@ -375,8 +365,7 @@
       "data": [
         {
           "download-41475/download_id": "41475",
-          "download-41475/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/S0819-manifest-March-30-2023.tcia",
-          "download-41475/search_url": "https://nbia.cancerimagingarchive.net/nbia-search/?MinNumberOfStudiesCriteria=1&CollectionCriteria=S0819",
+          "download-41475/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/S0819_CTDC_manifest_v02_20230524.csv",
           "download-41475/file_object_id": "file-41475",
           "download-41475/download_types": [
             "Radiology Images"
@@ -385,15 +374,15 @@
             "CT",
             "PT",
             "MR",
-            "SC",
-            "NM"
+            "NM",
+            "OT"
           ],
           "download-41475/file_types": [
             "DICOM"
           ],
           "download-41475/download_artifact_role": "manifest",
           "download-41475/access_mechanism": "TCIA Data Retriever",
-          "download-41475/search_system": "NBIA Search",
+          "download-41475/downstream_access_system": "Clinical Translational Data Commons (CTDC)",
           "download-41475/access_level": "controlled",
           "download-41475/license_label": "NIH Controlled Data Access Policy",
           "download-41475/license_url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
@@ -508,9 +497,9 @@
     },
     {
       "@type": "PropertyValue",
-      "name": "TCIA search systems",
+      "name": "TCIA downstream access systems",
       "value": [
-        "NBIA Search"
+        "Clinical Translational Data Commons (CTDC)"
       ]
     },
     {

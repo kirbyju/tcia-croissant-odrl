@@ -63,7 +63,7 @@
   "conformsTo": "http://mlcommons.org/croissant/1.1",
   "name": "High-Dose or Standard-Dose Radiation Therapy and Chemotherapy With or Without Cetuximab in Treating Patients With Newly Diagnosed Stage III Non-Small Cell Lung Cancer That Cannot Be Removed by Surgery (RTOG-0617)",
   "alternateName": "NSCLC-Cetuximab",
-  "description": "Demographic Summary of Available Imaging Characteristic Value (N = 490) Age (years) Mean \u00b1 SD: 63.4 \u00b1 9 Median (IQR): 64 (57-70) Range: 37-83 Sex Male: 271 (55%) Female: 189 (39%) Unknown: 30 (6%) Race White: 400 (81.6%) Black: 43 (8.8%) Asian: 10 (2.0%) American Indian/Alaska Native: 2 (0.4%) Native Hawaiian/Other Pacific Islander: 1 (0.2%) Unknown: 34 (6.9%) Ethnicity Hispanic: 14 (3%) Non-Hispanic: 431 (88%) Unknown: 45 (9%) This collection contains data from the National Cancer Insitute Clinical Trial NCT00533949 , \"High-Dose or Standard-Dose Radiation Therapy and Chemotherapy With or Without Cetuximab in Treating Patients With Newly Diagnosed Stage III Non-Small Cell Lung Cancer That Cannot Be Removed by Surgery.\" It was sponsored by NCI's Radiation Therapy Oncology Group (RTOG) under study number RTOG-0617 . Clinical data which will allow users to compare the adverse events and treatments between arms in trial are located on the NCTN/NCORP Data Archive . Each patient's CT of the chest (including the adrenals) was obtained within 6 weeks of registration. Trial Description Radiation therapy uses high-energy x-rays to kill tumor cells. Drugs used in chemotherapy, such as paclitaxel, carboplatin work in different ways to stop the growth of tumor cells, either by killing the cells or by stopping them from dividing. Monoclonal antibodies, such as cetuximab can block tumor growth in different ways. Some block the ability of tumor cells to grow and spread. Others find tumor cells and help kill them or carry tumor-killing substances to them. It is not yet known whether high-dose radiation therapy is more effective than standard-dose radiation therapy when given together with combination chemotherapy with or without cetuximab in treating patients with non-small cell lung cancer. This randomized phase III trial is studying high-dose or standard-dose radiation therapy given together with chemotherapy with or without cetuximab to see how well they work in treating patients with newly diagnosed stage III non-small cell lung cancer that cannot be removed by surgery. Trial Outcomes Results of the trial have been reported in the following publications: Movsas B, Hu C, Sloan J, Bradley J, Komaki R, Masters G, Kavadi V, Narayan S, Michalski J, Johnson DW, Koprowski C, Curran WJ Jr, Garces YI, Gaur R, Wynn RB, Schallenkamp J, Gelblum DY, MacRae RM, Paulus R, Choy H. Quality of Life Analysis of a Radiation Dose-Escalation Study of Patients With Non-Small-Cell Lung Cancer: A Secondary Analysis of the Radiation Therapy Oncology Group 0617 Randomized Clinical Trial . JAMA Oncol. 2016 Mar;2(3):359-67. doi: 10.1001/jamaoncol.2015.3969. ( PMC4786463 ) Bradley JD, Paulus R, Komaki R, Masters G, Blumenschein G, Schild S, Bogart J, Hu C, Forster K, Magliocco A, Kavadi V, Garces YI, Narayan S, Iyengar P, Robinson C, Wynn RB, Koprowski C, Meng J, Beitler J, Gaur R, Curran W Jr, Choy H. Standard-dose versus high-dose conformal radiotherapy with concurrent and consolidation carboplatin plus paclitaxel with or without cetuximab for patients with stage IIIA or IIIB non-small-cell lung cancer (RTOG 0617): a randomised, two-by-two factorial phase 3 study . Lancet Oncol. 2015 Feb;16(2):187-99. doi: 10.1016/S1470-2045(14)71207-0. Epub 2015 Jan 16. ( PMC4419359 )",
+  "description": "Demographic Summary of Available Imaging Characteristic Value (N = 490) Age (years) Mean \u00b1 SD: 63.4 \u00b1 9 Median (IQR): 64 (57-70) Range: 37-83 Sex Male: 271 (55%) Female: 189 (39%) Unknown: 30 (6%) Race White: 400 (81.6%) Black: 43 (8.8%) Asian: 10 (2.0%) American Indian/Alaska Native: 2 (0.4%) Native Hawaiian/Other Pacific Islander: 1 (0.2%) Unknown: 34 (6.9%) Ethnicity Hispanic: 14 (3%) Non-Hispanic: 431 (88%) Unknown: 45 (9%) This collection contains data from the National Cancer Institute Clinical Trial NCT00533949 , \"High-Dose or Standard-Dose Radiation Therapy and Chemotherapy With or Without Cetuximab in Treating Patients With Newly Diagnosed Stage III Non-Small Cell Lung Cancer That Cannot Be Removed by Surgery.\" It was sponsored by NCI's Radiation Therapy Oncology Group (RTOG) under study number RTOG-0617 . Clinical data which will allow users to compare the adverse events and treatments between arms in trial are available via dbGaP at the following link phs004191 . Each patient's CT of the chest (including the adrenals) was obtained within 6 weeks of registration. Trial Description Radiation therapy uses high-energy x-rays to kill tumor cells. Drugs used in chemotherapy, such as paclitaxel, carboplatin work in different ways to stop the growth of tumor cells, either by killing the cells or by stopping them from dividing. Monoclonal antibodies, such as cetuximab can block tumor growth in different ways. Some block the ability of tumor cells to grow and spread. Others find tumor cells and help kill them or carry tumor-killing substances to them. It is not yet known whether high-dose radiation therapy is more effective than standard-dose radiation therapy when given together with combination chemotherapy with or without cetuximab in treating patients with non-small cell lung cancer. This randomized phase III trial is studying high-dose or standard-dose radiation therapy given together with chemotherapy with or without cetuximab to see how well they work in treating patients with newly diagnosed stage III non-small cell lung cancer that cannot be removed by surgery. Trial Outcomes Results of the trial have been reported in the following publications: Movsas B, Hu C, Sloan J, Bradley J, Komaki R, Masters G, Kavadi V, Narayan S, Michalski J, Johnson DW, Koprowski C, Curran WJ Jr, Garces YI, Gaur R, Wynn RB, Schallenkamp J, Gelblum DY, MacRae RM, Paulus R, Choy H. Quality of Life Analysis of a Radiation Dose-Escalation Study of Patients With Non-Small-Cell Lung Cancer: A Secondary Analysis of the Radiation Therapy Oncology Group 0617 Randomized Clinical Trial . JAMA Oncol. 2016 Mar;2(3):359-67. doi: 10.1001/jamaoncol.2015.3969. ( PMC4786463 ) Bradley JD, Paulus R, Komaki R, Masters G, Blumenschein G, Schild S, Bogart J, Hu C, Forster K, Magliocco A, Kavadi V, Garces YI, Narayan S, Iyengar P, Robinson C, Wynn RB, Koprowski C, Meng J, Beitler J, Gaur R, Curran W Jr, Choy H. Standard-dose versus high-dose conformal radiotherapy with concurrent and consolidation carboplatin plus paclitaxel with or without cetuximab for patients with stage IIIA or IIIB non-small-cell lung cancer (RTOG 0617): a randomised, two-by-two factorial phase 3 study . Lancet Oncol. 2015 Feb;16(2):187-99. doi: 10.1016/S1470-2045(14)71207-0. Epub 2015 Jan 16. ( PMC4419359 )",
   "url": "https://www.cancerimagingarchive.net/collection/nsclc-cetuximab/",
   "creator": {
     "@type": "Organization",
@@ -145,10 +145,10 @@
     {
       "@type": "cr:FileObject",
       "@id": "file-43521",
-      "name": "NSCLC-Cetuximab-NBIA-manifest-1542748233353.tcia",
-      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/NSCLC-Cetuximab-NBIA-manifest-1542748233353.tcia",
+      "name": "NSCLC-Cetuximab_CTDC_manifest_v01_20190415.csv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/NSCLC-Cetuximab_CTDC_manifest_v01_20190415.csv",
       "encodingFormat": [
-        "text/plain"
+        "text/csv"
       ],
       "conditionsOfAccess": "Controlled-access TCIA data. Users must obtain authorization and follow the TCIA NIH Controlled Data Access Policy before accessing this row.",
       "usageInfo": [
@@ -249,13 +249,8 @@
         },
         {
           "@type": "PropertyValue",
-          "name": "TCIA search system",
-          "value": "NBIA Search"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "TCIA search/access URL",
-          "value": "https://nbia.cancerimagingarchive.net/nbia-search/?MinNumberOfStudiesCriteria=1&CollectionCriteria=NSCLC-Cetuximab"
+          "name": "TCIA downstream access system",
+          "value": "Clinical Translational Data Commons (CTDC)"
         },
         {
           "@type": "PropertyValue",
@@ -284,11 +279,6 @@
         {
           "@type": "cr:Field",
           "@id": "download-43521/download_url",
-          "dataType": "sc:URL"
-        },
-        {
-          "@type": "cr:Field",
-          "@id": "download-43521/search_url",
           "dataType": "sc:URL"
         },
         {
@@ -326,7 +316,7 @@
         },
         {
           "@type": "cr:Field",
-          "@id": "download-43521/search_system",
+          "@id": "download-43521/downstream_access_system",
           "dataType": "sc:Text"
         },
         {
@@ -373,8 +363,7 @@
       "data": [
         {
           "download-43521/download_id": "43521",
-          "download-43521/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/NSCLC-Cetuximab-NBIA-manifest-1542748233353.tcia",
-          "download-43521/search_url": "https://nbia.cancerimagingarchive.net/nbia-search/?MinNumberOfStudiesCriteria=1&CollectionCriteria=NSCLC-Cetuximab",
+          "download-43521/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/NSCLC-Cetuximab_CTDC_manifest_v01_20190415.csv",
           "download-43521/file_object_id": "file-43521",
           "download-43521/download_types": [
             "Radiology Images"
@@ -390,7 +379,7 @@
           ],
           "download-43521/download_artifact_role": "manifest",
           "download-43521/access_mechanism": "TCIA Data Retriever",
-          "download-43521/search_system": "NBIA Search",
+          "download-43521/downstream_access_system": "Clinical Translational Data Commons (CTDC)",
           "download-43521/access_level": "controlled",
           "download-43521/license_label": "NIH Controlled Data Access Policy",
           "download-43521/license_url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
@@ -499,9 +488,9 @@
     },
     {
       "@type": "PropertyValue",
-      "name": "TCIA search systems",
+      "name": "TCIA downstream access systems",
       "value": [
-        "NBIA Search"
+        "Clinical Translational Data Commons (CTDC)"
       ]
     },
     {

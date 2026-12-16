@@ -219,8 +219,8 @@
     {
       "@type": "cr:FileObject",
       "@id": "file-42435",
-      "name": "HER2-Tumor-ROIs_-Yale_trastuzumab_response_cohort_metadata_clean_November2025.xlsx",
-      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/HER2-Tumor-ROIs_-Yale_trastuzumab_response_cohort_metadata_clean_November2025.xlsx",
+      "name": "HER2-Tumor-ROIs_Yale_trastuzumab_response_cohort_2026-12-09.xlsx",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/HER2-Tumor-ROIs_Yale_trastuzumab_response_cohort_2026-12-09.xlsx",
       "encodingFormat": [
         "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
       ],
@@ -524,7 +524,7 @@
       "data": [
         {
           "download-42435/download_id": "42435",
-          "download-42435/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/HER2-Tumor-ROIs_-Yale_trastuzumab_response_cohort_metadata_clean_November2025.xlsx",
+          "download-42435/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/HER2-Tumor-ROIs_Yale_trastuzumab_response_cohort_2026-12-09.xlsx",
           "download-42435/file_object_id": "file-42435",
           "download-42435/download_types": [
             "Clinical Data"

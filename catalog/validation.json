@@ -2908,9 +2908,9 @@
     "expected_name": "SAROS - A large, heterogeneous, and sparsely annotated segmentation dataset on CT imaging data",
     "stock_reader": {
       "loaded": true,
-      "name": "SAROS - A large, heterogeneous, and sparsely annotated segmentation dataset on CT imaging data",
-      "root_correct": true,
-      "recordset_count_correct": true
+      "name": "TCGA-HNSC",
+      "root_correct": false,
+      "recordset_count_correct": false
     },
     "full_jsonld_graph": "passed",
     "root_projection": "passed"
