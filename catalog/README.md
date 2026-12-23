@@ -2,7 +2,7 @@
 
 293 visible datasets from the published stable TCIA metadata snapshot.
 
-Source release: `dc78af2d1ab3676620babba8c3b37bc10dc848482eab56ecb0b6804f552969c0` (2026-12-15T22:02:19.531759+00:00).
+Source release: `f19314ef0f0e68d75dd442812c9744c9ebc3f3c7cf4044720c616cc9ace836d7` (2026-12-23T17:04:18.616741+00:00).
 
 [Machine-readable index](tcia_croissant_index.json) · [Manifest/checksums](tcia_croissant_manifest.json) · [Changes](changes.json) · [Validation](validation.json)
 

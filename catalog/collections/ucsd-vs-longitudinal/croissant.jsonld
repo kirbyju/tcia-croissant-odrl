@@ -89,7 +89,7 @@
   "license": [
     "https://creativecommons.org/licenses/by/4.0/"
   ],
-  "citeAs": "Nguyen, U., Correia de Verdier, M., Saluja, R., Schulte, J., Brandel, M., Suresh, K., Farid, N., & Rudie, J. (2026). The University of California San Diego Longitudinal Vestibular Schwannoma Dataset (UCSD-VS-Longitudinal) (Version 1) [Data set]. The Cancer Imaging Archive. https://doi.org/10.7937/WEFA-CP23",
+  "citeAs": "Nguyen, U., Correia de Verdier, M., Saluja, R., Schulte, J., Brandel, M., Suresh, K., Farid, N., Rudie, J. (2026). The University of California San Diego Longitudinal Vestibular Schwannoma Dataset (UCSD-VS-Longitudinal) (Version 2) [dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/wefa-cp23",
   "keywords": [
     "UCSD-VS-Longitudinal",
     "Collection",
@@ -209,9 +209,99 @@
     },
     {
       "@type": "cr:FileObject",
+      "@id": "file-56794",
+      "name": "UCSD-VS-Longitudinal-download-2",
+      "contentUrl": "https://faspex.cancerimagingarchive.net/?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjE0NDciLCJwYXNzY29kZSI6Ijg1ZDBmZjM2NjUwZDQzYjdlZWVmODgyZThhZGM0ZjQ5YmNjNDA5ZGUiLCJwYWNrYWdlX2lkIjoiMTQ0NyIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
+      "encodingFormat": [
+        "application/octet-stream"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Second Expert Annotations",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-12-16",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "56794"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Second Expert Annotations"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Radiology Images"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Segmentation"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "NIfTI"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "transfer package"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "4.76 MB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA downstream access system",
+          "value": "Aspera"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download requirements",
+          "value": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
       "@id": "file-54678",
-      "name": "UCSD-VS-Longitudinal_clinical_information-2.tsv",
-      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/UCSD-VS-Longitudinal_clinical_information-2.tsv",
+      "name": "UCSD_VS_Longitudinal_clinical_information_v2_20261216.tsv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/UCSD_VS_Longitudinal_clinical_information_v2_20261216.tsv",
       "encodingFormat": [
         "text/tab-separated-values"
       ],
@@ -231,9 +321,9 @@
         }
       ],
       "description": "Clinical Data",
-      "contentSize": "96.2 KB",
+      "contentSize": "162 KB",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "dateModified": "2026-04-21",
+      "dateModified": "2026-12-16",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -263,7 +353,8 @@
           "value": [
             "Demographic",
             "Treatment",
-            "Follow-Up"
+            "Follow-Up",
+            "Diagnosis"
           ]
         },
         {
@@ -288,7 +379,89 @@
         {
           "@type": "PropertyValue",
           "name": "TCIA represented payload size",
-          "value": "96.2 KB"
+          "value": "162 KB"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access mechanism",
+          "value": "direct download"
+        }
+      ]
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file-56790",
+      "name": "UCSD-VS-Longitudinal_imaging_acq.tsv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/UCSD-VS-Longitudinal_imaging_acq.tsv",
+      "encodingFormat": [
+        "text/tab-separated-values"
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "description": "Imaging Acquisition Data",
+      "contentSize": "764 KB",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "dateModified": "2026-12-16",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download id",
+          "value": "56790"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download title",
+          "value": "Imaging Acquisition Data"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA access level",
+          "value": "open"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download types",
+          "value": [
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA data types",
+          "value": [
+            "Acquisition Metadata",
+            "Other"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA file types",
+          "value": [
+            "TSV"
+          ]
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA download artifact role",
+          "value": "data file"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "TCIA represented payload size",
+          "value": "764 KB"
         },
         {
           "@type": "PropertyValue",
@@ -300,8 +473,8 @@
     {
       "@type": "cr:FileObject",
       "@id": "file-54672",
-      "name": "UCSD-VS-Longitudinal_clinical_information-DataDictionary.tsv",
-      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/UCSD-VS-Longitudinal_clinical_information-DataDictionary.tsv",
+      "name": "UCSD-VS-Longitudinal_clinical_information_DataDictionaary_v2_20261216.tsv",
+      "contentUrl": "https://www.cancerimagingarchive.net/wp-content/uploads/UCSD-VS-Longitudinal_clinical_information_DataDictionaary_v2_20261216.tsv",
       "encodingFormat": [
         "text/tab-separated-values"
       ],
@@ -321,9 +494,9 @@
         }
       ],
       "description": "Data Dictionary",
-      "contentSize": "2.2 KB",
+      "contentSize": "8.07 KB",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "dateModified": "2026-04-21",
+      "dateModified": "2026-12-16",
       "additionalProperty": [
         {
           "@type": "PropertyValue",
@@ -376,7 +549,7 @@
         {
           "@type": "PropertyValue",
           "name": "TCIA represented payload size",
-          "value": "2.2 KB"
+          "value": "8.07 KB"
         },
         {
           "@type": "PropertyValue",
@@ -536,6 +709,139 @@
     },
     {
       "@type": "cr:RecordSet",
+      "@id": "download-56794",
+      "name": "Second Expert Annotations",
+      "description": "TCIA current download record 56794 for UCSD-VS-Longitudinal.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-56794/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/downstream_access_system",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/subjects",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/images",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56794/download_requirements",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "download-56794/download_id": "56794",
+          "download-56794/download_url": "https://faspex.cancerimagingarchive.net/?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6IjE0NDciLCJwYXNzY29kZSI6Ijg1ZDBmZjM2NjUwZDQzYjdlZWVmODgyZThhZGM0ZjQ5YmNjNDA5ZGUiLCJwYWNrYWdlX2lkIjoiMTQ0NyIsImVtYWlsIjoiaGVscEBjYW5jZXJpbWFnaW5nYXJjaGl2ZS5uZXQifQ==",
+          "download-56794/file_object_id": "file-56794",
+          "download-56794/download_types": [
+            "Radiology Images"
+          ],
+          "download-56794/data_types": [
+            "Segmentation"
+          ],
+          "download-56794/file_types": [
+            "NIfTI"
+          ],
+          "download-56794/download_artifact_role": "transfer package",
+          "download-56794/access_mechanism": "Aspera",
+          "download-56794/downstream_access_system": "Aspera",
+          "download-56794/access_level": "open",
+          "download-56794/license_label": "CC BY 4.0",
+          "download-56794/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-56794/subjects": 38,
+          "download-56794/images": 118,
+          "download-56794/download_requirements": "Download requires the IBM-Aspera-Connect plugin"
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ucsd-vs-longitudinal/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
       "@id": "download-54678",
       "name": "Clinical Data",
       "description": "TCIA current download record 54678 for UCSD-VS-Longitudinal.",
@@ -622,7 +928,7 @@
       "data": [
         {
           "download-54678/download_id": "54678",
-          "download-54678/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/UCSD-VS-Longitudinal_clinical_information-2.tsv",
+          "download-54678/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/UCSD_VS_Longitudinal_clinical_information_v2_20261216.tsv",
           "download-54678/file_object_id": "file-54678",
           "download-54678/download_types": [
             "Clinical Data"
@@ -630,7 +936,8 @@
           "download-54678/data_types": [
             "Demographic",
             "Treatment",
-            "Follow-Up"
+            "Follow-Up",
+            "Diagnosis"
           ],
           "download-54678/file_types": [
             "TSV"
@@ -645,6 +952,122 @@
           "download-54678/external_resources": [
             "Clinical"
           ]
+        }
+      ],
+      "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
+      "usageInfo": [
+        {
+          "@type": "CreativeWork",
+          "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+          "name": "TCIA Data Usage Policies and Restrictions",
+          "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://creativecommons.org/licenses/by/4.0/",
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ucsd-vs-longitudinal/croissant.jsonld#metadata-generation"
+      }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "download-56790",
+      "name": "Imaging Acquisition Data",
+      "description": "TCIA current download record 56790 for UCSD-VS-Longitudinal.",
+      "dataType": "sc:DataDownload",
+      "key": {
+        "@id": "download-56790/download_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "download-56790/download_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56790/download_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56790/file_object_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56790/download_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56790/data_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56790/file_types",
+          "dataType": "sc:Text",
+          "isArray": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56790/download_artifact_role",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56790/access_mechanism",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56790/access_level",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56790/license_label",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56790/license_url",
+          "dataType": "sc:URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "download-56790/subjects",
+          "dataType": "sc:Integer"
+        }
+      ],
+      "data": [
+        {
+          "download-56790/download_id": "56790",
+          "download-56790/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/UCSD-VS-Longitudinal_imaging_acq.tsv",
+          "download-56790/file_object_id": "file-56790",
+          "download-56790/download_types": [
+            "Other"
+          ],
+          "download-56790/data_types": [
+            "Acquisition Metadata",
+            "Other"
+          ],
+          "download-56790/file_types": [
+            "TSV"
+          ],
+          "download-56790/download_artifact_role": "data file",
+          "download-56790/access_mechanism": "direct download",
+          "download-56790/access_level": "open",
+          "download-56790/license_label": "CC BY 4.0",
+          "download-56790/license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "download-56790/subjects": 191
         }
       ],
       "conditionsOfAccess": "Open-access TCIA data. Users must follow the listed license and TCIA Data Usage Policies and Restrictions.",
@@ -749,7 +1172,7 @@
       "data": [
         {
           "download-54672/download_id": "54672",
-          "download-54672/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/UCSD-VS-Longitudinal_clinical_information-DataDictionary.tsv",
+          "download-54672/download_url": "https://www.cancerimagingarchive.net/wp-content/uploads/UCSD-VS-Longitudinal_clinical_information_DataDictionaary_v2_20261216.tsv",
           "download-54672/file_object_id": "file-54672",
           "download-54672/download_types": [
             "Other"
@@ -811,9 +1234,9 @@
       "value": "10.7937/wefa-cp23"
     }
   ],
-  "dateModified": "2026-04-21",
+  "dateModified": "2026-12-16",
   "datePublished": "2026-04-21",
-  "version": "1",
+  "version": "2",
   "additionalProperty": [
     {
       "@type": "PropertyValue",

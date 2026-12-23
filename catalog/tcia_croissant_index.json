@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-16T06:36:49.427624+00:00",
+  "generated_at_utc": "2026-12-23T17:25:07.946556+00:00",
   "generator": "tcia-croissant-prototype/0.1.0",
   "dataset_count": 293,
-  "download_recordset_count": 721,
+  "download_recordset_count": 723,
   "datasets": [
     {
       "short_title": "4D-Lung",
@@ -5433,14 +5433,14 @@
       "licenses": [
         "https://creativecommons.org/licenses/by/4.0/"
       ],
-      "download_recordsets": 3,
+      "download_recordsets": 5,
       "source_collections": 0,
       "source_image_access_rows": 0,
       "source": "collections",
       "wordpress_id": "54006",
       "path": "collections/ucsd-vs-longitudinal/croissant.jsonld",
       "metadata_url": "https://raw.githubusercontent.com/kirbyju/tcia-croissant-odrl/main/catalog/collections/ucsd-vs-longitudinal/croissant.jsonld",
-      "sha256": "6251dd8ccb54722b1d3a7b35de9173a1b3977b3e2ba6b49194acc12a738e915e"
+      "sha256": "3870088226338cac54de0d0adbac176da234258a65d6cc025255bd02de5387eb"
     },
     {
       "short_title": "UCSF-PDGM",

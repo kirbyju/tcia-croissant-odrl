@@ -4,51 +4,9 @@
   "updated": [
     {
       "source": "collections",
-      "wordpress_id": "41481",
-      "short_title": "S0819",
-      "path": "collections/s0819/croissant.jsonld"
-    },
-    {
-      "source": "collections",
-      "wordpress_id": "41853",
-      "short_title": "AHOD0831",
-      "path": "collections/ahod0831/croissant.jsonld"
-    },
-    {
-      "source": "collections",
-      "wordpress_id": "42449",
-      "short_title": "HER2 tumor ROIs",
-      "path": "collections/her2-tumor-rois/croissant.jsonld"
-    },
-    {
-      "source": "collections",
-      "wordpress_id": "43509",
-      "short_title": "AHEP0731",
-      "path": "collections/ahep0731/croissant.jsonld"
-    },
-    {
-      "source": "collections",
-      "wordpress_id": "43523",
-      "short_title": "NSCLC-Cetuximab",
-      "path": "collections/nsclc-cetuximab/croissant.jsonld"
-    },
-    {
-      "source": "collections",
-      "wordpress_id": "45249",
-      "short_title": "CPTAC-SAR",
-      "path": "collections/cptac-sar/croissant.jsonld"
-    },
-    {
-      "source": "collections",
-      "wordpress_id": "45441",
-      "short_title": "AREN0532",
-      "path": "collections/aren0532/croissant.jsonld"
-    },
-    {
-      "source": "collections",
-      "wordpress_id": "50047",
-      "short_title": "VAREPOP-APOLLO",
-      "path": "collections/varepop-apollo/croissant.jsonld"
+      "wordpress_id": "54006",
+      "short_title": "UCSD-VS-Longitudinal",
+      "path": "collections/ucsd-vs-longitudinal/croissant.jsonld"
     }
   ]
 }
