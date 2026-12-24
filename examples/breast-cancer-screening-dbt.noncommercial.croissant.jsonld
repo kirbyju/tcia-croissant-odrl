@@ -55,6 +55,7 @@
     "subField": "cr:subField",
     "transform": "cr:transform",
     "odrl": "http://www.w3.org/ns/odrl/2/",
+    "cc": "http://creativecommons.org/ns#",
     "sdVersion": "cr:sdVersion",
     "prov": "http://www.w3.org/ns/prov#"
   },
@@ -119,21 +120,106 @@
         "CreativeWork",
         "odrl:Offer"
       ],
+      "@id": "https://www.cancerimagingarchive.net/collection/breast-cancer-screening-dbt/croissant.jsonld#policy-cc-by-nc-4.0",
       "name": "Noncommercial use condition",
-      "description": "This license includes a noncommercial-use condition.",
+      "description": "CC BY-NC 4.0 includes a noncommercial-use condition. Applies to every file and download recordset of this collection.",
+      "isBasedOn": {
+        "@id": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "odrl:assigner": {
+        "@id": "https://www.cancerimagingarchive.net/"
+      },
+      "odrl:target": [
+        {
+          "@id": "file-41541"
+        },
+        {
+          "@id": "file-41543"
+        },
+        {
+          "@id": "file-41545"
+        },
+        {
+          "@id": "file-41547"
+        },
+        {
+          "@id": "file-41549"
+        },
+        {
+          "@id": "file-41551"
+        },
+        {
+          "@id": "file-47767"
+        },
+        {
+          "@id": "file-47787"
+        },
+        {
+          "@id": "file-41553"
+        },
+        {
+          "@id": "file-41555"
+        },
+        {
+          "@id": "file-47825"
+        },
+        {
+          "@id": "file-47835"
+        },
+        {
+          "@id": "file-47655"
+        },
+        {
+          "@id": "download-41541"
+        },
+        {
+          "@id": "download-41543"
+        },
+        {
+          "@id": "download-41545"
+        },
+        {
+          "@id": "download-41547"
+        },
+        {
+          "@id": "download-41549"
+        },
+        {
+          "@id": "download-41551"
+        },
+        {
+          "@id": "download-47767"
+        },
+        {
+          "@id": "download-47787"
+        },
+        {
+          "@id": "download-41553"
+        },
+        {
+          "@id": "download-41555"
+        },
+        {
+          "@id": "download-47825"
+        },
+        {
+          "@id": "download-47835"
+        },
+        {
+          "@id": "download-47655"
+        }
+      ],
       "odrl:permission": {
         "@type": "odrl:Permission",
         "odrl:action": {
           "@id": "odrl:use",
           "name": "Use"
-        },
-        "odrl:constraint": {
-          "@type": "odrl:Constraint",
-          "name": "Non-commercial use only",
-          "odrl:operator": {
-            "@id": "odrl:eq"
-          },
-          "odrl:rightOperand": "noncommercial"
+        }
+      },
+      "odrl:prohibition": {
+        "@type": "odrl:Prohibition",
+        "odrl:action": {
+          "@id": "cc:CommercialUse"
         }
       }
     }
@@ -154,29 +240,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -284,29 +347,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
           "name": "CC BY-NC 4.0",
@@ -386,29 +426,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -492,29 +509,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
           "name": "CC BY-NC 4.0",
@@ -594,29 +588,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -724,29 +695,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
           "name": "CC BY-NC 4.0",
@@ -826,29 +774,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -932,29 +857,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
           "name": "CC BY-NC 4.0",
@@ -1034,29 +936,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -1164,29 +1043,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
           "name": "CC BY-NC 4.0",
@@ -1266,29 +1122,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -1373,29 +1206,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
           "name": "CC BY-NC 4.0",
@@ -1475,29 +1285,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -1727,29 +1514,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
           "name": "CC BY-NC 4.0",
@@ -1869,29 +1633,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -2015,29 +1756,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
           "name": "CC BY-NC 4.0",
@@ -2157,29 +1875,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -2345,29 +2040,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
           "name": "CC BY-NC 4.0",
@@ -2487,29 +2159,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -2633,29 +2282,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
           "name": "CC BY-NC 4.0",
@@ -2775,29 +2401,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -2963,29 +2566,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
           "name": "CC BY-NC 4.0",
@@ -3105,29 +2685,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -3252,29 +2809,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
           "name": "CC BY-NC 4.0",
@@ -3396,29 +2930,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://creativecommons.org/licenses/by-nc/4.0/",
           "name": "CC BY-NC 4.0",
@@ -3536,29 +3047,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 4.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
         },
         {
           "@type": "CreativeWork",

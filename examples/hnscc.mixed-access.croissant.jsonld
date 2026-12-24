@@ -121,6 +121,55 @@
       "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
       "name": "TCIA Data Usage Policies and Restrictions",
       "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "odrl:Offer"
+      ],
+      "@id": "https://www.cancerimagingarchive.net/collection/hnscc/croissant.jsonld#policy-nih-controlled-access",
+      "name": "TCIA NIH Controlled Data Access Policy (controlled downloads)",
+      "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy. Applies only to the targeted controlled-access files and recordsets.",
+      "isBasedOn": {
+        "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+      },
+      "odrl:assigner": {
+        "@id": "https://www.cancerimagingarchive.net/"
+      },
+      "odrl:target": [
+        {
+          "@id": "file-42477"
+        },
+        {
+          "@id": "file-45821"
+        },
+        {
+          "@id": "file-45785"
+        },
+        {
+          "@id": "download-42477"
+        },
+        {
+          "@id": "download-45821"
+        },
+        {
+          "@id": "download-45785"
+        }
+      ],
+      "odrl:permission": {
+        "@type": "odrl:Permission",
+        "odrl:action": {
+          "@id": "odrl:use",
+          "name": "Use"
+        },
+        "odrl:duty": {
+          "@type": "odrl:Duty",
+          "odrl:action": {
+            "@id": "odrl:obtainConsent",
+            "name": "Obtain required access approval"
+          }
+        }
+      }
     }
   ],
   "distribution": [
@@ -139,30 +188,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
-          "name": "TCIA NIH Controlled Data Access Policy",
-          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
-          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:duty": {
-              "@type": "odrl:Duty",
-              "odrl:action": {
-                "@id": "odrl:obtainConsent",
-                "name": "Obtain required access approval"
-              }
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -273,30 +298,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
-          "name": "TCIA NIH Controlled Data Access Policy",
-          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
-          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:duty": {
-              "@type": "odrl:Duty",
-              "odrl:action": {
-                "@id": "odrl:obtainConsent",
-                "name": "Obtain required access approval"
-              }
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -561,30 +562,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
-          "name": "TCIA NIH Controlled Data Access Policy",
-          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
-          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:duty": {
-              "@type": "odrl:Duty",
-              "odrl:action": {
-                "@id": "odrl:obtainConsent",
-                "name": "Obtain required access approval"
-              }
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -911,30 +888,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
-          "name": "TCIA NIH Controlled Data Access Policy",
-          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
-          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:duty": {
-              "@type": "odrl:Duty",
-              "odrl:action": {
-                "@id": "odrl:obtainConsent",
-                "name": "Obtain required access approval"
-              }
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
           "name": "NIH Controlled Data Access Policy",
@@ -1089,30 +1042,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
-          "name": "TCIA NIH Controlled Data Access Policy",
-          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
-          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:duty": {
-              "@type": "odrl:Duty",
-              "odrl:action": {
-                "@id": "odrl:obtainConsent",
-                "name": "Obtain required access approval"
-              }
-            }
-          }
         },
         {
           "@type": "CreativeWork",
@@ -1491,30 +1420,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
-          "name": "TCIA NIH Controlled Data Access Policy",
-          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
-          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:duty": {
-              "@type": "odrl:Duty",
-              "odrl:action": {
-                "@id": "odrl:obtainConsent",
-                "name": "Obtain required access approval"
-              }
-            }
-          }
         },
         {
           "@type": "CreativeWork",

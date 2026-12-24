@@ -55,6 +55,7 @@
     "subField": "cr:subField",
     "transform": "cr:transform",
     "odrl": "http://www.w3.org/ns/odrl/2/",
+    "cc": "http://creativecommons.org/ns#",
     "sdVersion": "cr:sdVersion",
     "prov": "http://www.w3.org/ns/prov#"
   },
@@ -142,6 +143,73 @@
       "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
       "name": "TCIA Data Usage Policies and Restrictions",
       "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "odrl:Offer"
+      ],
+      "@id": "https://www.cancerimagingarchive.net/analysis-result/saros/croissant.jsonld#policy-source-nih-controlled-access",
+      "name": "TCIA NIH Controlled Data Access Policy (restricted source images)",
+      "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy. Applies only to the targeted restricted source-image download, not to the SAROS segmentations.",
+      "isBasedOn": {
+        "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/"
+      },
+      "odrl:assigner": {
+        "@id": "https://www.cancerimagingarchive.net/"
+      },
+      "odrl:target": [
+        {
+          "@id": "source-image-access-46293"
+        }
+      ],
+      "odrl:permission": {
+        "@type": "odrl:Permission",
+        "odrl:action": {
+          "@id": "odrl:use",
+          "name": "Use"
+        },
+        "odrl:duty": {
+          "@type": "odrl:Duty",
+          "odrl:action": {
+            "@id": "odrl:obtainConsent",
+            "name": "Obtain required access approval"
+          }
+        }
+      }
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "odrl:Offer"
+      ],
+      "@id": "https://www.cancerimagingarchive.net/analysis-result/saros/croissant.jsonld#policy-source-cc-by-nc-3.0",
+      "name": "Noncommercial use condition (CC BY-NC 3.0 source images)",
+      "description": "CC BY-NC 3.0 includes a noncommercial-use condition. Applies only to the targeted CC BY-NC 3.0 source-image download, not to the SAROS segmentations.",
+      "isBasedOn": {
+        "@id": "https://creativecommons.org/licenses/by-nc/3.0/"
+      },
+      "odrl:assigner": {
+        "@id": "https://www.cancerimagingarchive.net/"
+      },
+      "odrl:target": [
+        {
+          "@id": "source-image-access-46297"
+        }
+      ],
+      "odrl:permission": {
+        "@type": "odrl:Permission",
+        "odrl:action": {
+          "@id": "odrl:use",
+          "name": "Use"
+        }
+      },
+      "odrl:prohibition": {
+        "@type": "odrl:Prohibition",
+        "odrl:action": {
+          "@id": "cc:CommercialUse"
+        }
+      }
     }
   ],
   "distribution": [
@@ -1355,30 +1423,6 @@
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
         },
         {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
-          "name": "TCIA NIH Controlled Data Access Policy",
-          "url": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
-          "description": "Access requires authorization under the TCIA NIH Controlled Data Access Policy.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:duty": {
-              "@type": "odrl:Duty",
-              "odrl:action": {
-                "@id": "odrl:obtainConsent",
-                "name": "Obtain required access approval"
-              }
-            }
-          }
-        },
-        {
           "@type": "CreativeWork",
           "@id": "https://www.cancerimagingarchive.net/nih-controlled-data-access-policy/",
           "name": "NIH Controlled Data Access Policy",
@@ -1591,29 +1635,6 @@
           "@id": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
           "name": "TCIA Data Usage Policies and Restrictions",
           "url": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/"
-        },
-        {
-          "@type": [
-            "CreativeWork",
-            "odrl:Offer"
-          ],
-          "name": "Noncommercial use condition",
-          "description": "CC BY-NC 3.0 includes a noncommercial-use condition.",
-          "odrl:permission": {
-            "@type": "odrl:Permission",
-            "odrl:action": {
-              "@id": "odrl:use",
-              "name": "Use"
-            },
-            "odrl:constraint": {
-              "@type": "odrl:Constraint",
-              "name": "Non-commercial use only",
-              "odrl:operator": {
-                "@id": "odrl:eq"
-              },
-              "odrl:rightOperand": "noncommercial"
-            }
-          }
         },
         {
           "@type": "CreativeWork",
